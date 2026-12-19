@@ -488,8 +488,12 @@ def crawl_listing_pages(
     """Sayfalamalı liste üzerinden tüm /4008/<kod> adreslerini toplar."""
     collected: Dict[str, str] = {}
     empty_streak = 0
+    detected_last_page: Optional[int] = None
 
     for page in range(max_pages):
+        if detected_last_page is not None and page > detected_last_page:
+            break
+
         q = dict(base_params)
         q["page"] = str(page)
         url = f"{BASE_URL}{base_path}?{urlencode(q)}"
@@ -500,6 +504,7 @@ def crawl_listing_pages(
                 break
             continue
 
+        soup = BeautifulSoup(html, "html.parser")
         links = extract_4008_links_from_listing(html)
         new_in_page = 0
         for code, link in links:
@@ -507,12 +512,28 @@ def crawl_listing_pages(
                 collected[code] = link
                 new_in_page += 1
 
-        print(f"[{label}] Sayfa {page + 1:02d}: {len(links)} kart bulundu, {new_in_page} yeni (Toplam: {len(collected)})")
+        # Gerçek toplam sayfa sayısını pager metninden veya linklerinden tespit et
+        pager_info = soup.select_one(".pager-info")
+        if pager_info:
+            pm = re.search(r"Sayfa\s+\d+\s*/\s*(\d+)", pager_info.get_text(" ", strip=True), re.IGNORECASE)
+            if pm:
+                total_p = int(pm.group(1))
+                detected_last_page = max(detected_last_page or 0, total_p - 1)
+        for a in soup.select(".pager a[href], nav[aria-label*='Sayfa'] a[href], .pagination a[href]"):
+            qs = parse_qs(urlparse(a["href"]).query)
+            if "page" in qs and qs["page"][0].isdigit():
+                pg_idx = int(qs["page"][0])
+                detected_last_page = max(detected_last_page or 0, pg_idx)
+
+        total_str = f"/{detected_last_page + 1}" if detected_last_page is not None else ""
+        print(f"[{label}] Sayfa {page + 1:02d}{total_str}: {len(links)} kart bulundu, {new_in_page} yeni (Toplam: {len(collected)})")
+
+        has_next = bool(
+            soup.select_one("li.pager__item--next a, a[rel='next']")
+            or (detected_last_page is not None and page < detected_last_page)
+        )
 
         if len(links) == 0:
-            # /arsiv genel sayfasında 4004/4005/4007 kartları da olabileceğinden tamamen boş değilse devam edebilir
-            soup = BeautifulSoup(html, "html.parser")
-            has_next = soup.select_one("li.pager__item--next a, a[rel='next']")
             if not has_next:
                 break
             empty_streak += 1
@@ -520,11 +541,8 @@ def crawl_listing_pages(
                 break
         else:
             empty_streak = 0
-            # Son sayfa kontrolü: aynı kartlar tekrarlanıyorsa dur
-            if new_in_page == 0 and page > 0:
-                soup = BeautifulSoup(html, "html.parser")
-                if not soup.select_one("li.pager__item--next a, a[rel='next']"):
-                    break
+            if new_in_page == 0 and page > 0 and not has_next:
+                break
 
         time.sleep(delay)
 
@@ -551,6 +569,16 @@ def parse_project_detail_page(code: str, url: str, html: str) -> Dict[str, Any]:
     main = soup.select_one("main, article, .region-content, #content") or soup
     fields: Dict[str, str] = {}
 
+    # Drupal .project-fact (4000.tubitak.gov.tr güncel kart şablonu)
+    for fact in soup.select(".project-fact"):
+        lbl_el = fact.find("span")
+        val_el = fact.find("strong")
+        if lbl_el and val_el:
+            k = tr_lower(clean_whitespace(lbl_el.get_text())).rstrip(":")
+            v = clean_whitespace(val_el.get_text(" ", strip=True))
+            if k and v:
+                fields[k] = v
+
     # Drupal .field__label + .field__item veya tablo satırlarını oku
     for field_div in main.select(".field"):
         lbl_el = field_div.select_one(".field__label")
@@ -558,7 +586,7 @@ def parse_project_detail_page(code: str, url: str, html: str) -> Dict[str, Any]:
         if lbl_el and val_els:
             k = tr_lower(clean_whitespace(lbl_el.get_text())).rstrip(":")
             v = clean_whitespace(" ".join(x.get_text(" ", strip=True) for x in val_els))
-            if k and v:
+            if k and v and k not in fields:
                 fields[k] = v
 
     for tr in main.select("tr"):
@@ -576,15 +604,45 @@ def parse_project_detail_page(code: str, url: str, html: str) -> Dict[str, Any]:
                 return v
         return ""
 
-    lead = pick_field(["yürütücü", "proje yürütücüsü"])
-    inst = pick_field(["kurum", "kuruluş", "üniversite", "okul"])
+    # Proje ekibi tablosundan gerçek yürütücü adını çek
+    lead = pick_field(["proje yürütücüsü"])
+    if not lead:
+        for strong_el in soup.find_all("strong"):
+            if tr_lower(clean_whitespace(strong_el.get_text())) == "yürütücü":
+                row = strong_el.find_parent("div", class_="row")
+                if row:
+                    cols = row.find_all("div", recursive=False)
+                    if len(cols) >= 2:
+                        cand_lead = clean_whitespace(cols[1].get_text(" ", strip=True))
+                        if cand_lead:
+                            lead = cand_lead
+                            break
+
+    inst = pick_field(["yürütücü kurum", "kurum adı", "kuruluş", "üniversite", "okul"])
     city = pick_field(["il", "şehir", "ilçe"])
-    dates = pick_field(["tarih", "dönem", "başlangıç", "bitiş"])
-    target = pick_field(["hedef kitle", "katılımcı"])
-    summary = pick_field(["özet", "amaç", "kapsam", "açıklama", "hakkında", "proje özeti"])
+    start_date = pick_field(["başlangıç"])
+    end_date = pick_field(["bitiş"])
+    if start_date and end_date:
+        dates = f"{start_date} – {end_date}"
+    else:
+        dates = pick_field(["tarih", "dönem"])
+
+    # Gerçek proje özeti (4000.tubitak.gov.tr özel sınıfları)
+    summary_el = soup.select_one(".field--name-field-proje-ozeti, .project-summary-content")
+    summary = clean_whitespace(summary_el.get_text(" ", strip=True)) if summary_el else pick_field(["özet", "amaç", "kapsam", "açıklama", "hakkında", "proje özeti"])
+
+    # Gerçek hedef kitle
+    target_el = soup.select_one(".field--name-field-hedef-kitle, .project-target-content")
+    target = clean_whitespace(target_el.get_text(" ", strip=True)) if target_el else pick_field(["hedef kitle", "katılımcı"])
+
+    # Anahtar kelimeler (sınıflandırmaya yardımcı olmak için ayrı döndürülür)
+    kw_el = soup.select_one(".field--name-field-anahtar-kelimeler")
+    keywords_text = clean_whitespace(kw_el.get_text(" ", strip=True)) if kw_el else ""
+    keywords_text = re.sub(r"^Anahtar\s+Kelimeler\s*", "", keywords_text, flags=re.IGNORECASE).strip()
+
     website = pick_field(["web", "internet", "site", "sosyal"])
 
-    # Ek web bağlantıları (proje kendi web sitesi veya sosyal medya)
+    # Ek web bağlantıları (proje kendi web sitesi veya basın haberleri)
     extra_urls: List[Dict[str, str]] = [
         {
             "label": f"TÜBİTAK 4008 Proje Kartı ({code})",
@@ -596,33 +654,43 @@ def parse_project_detail_page(code: str, url: str, html: str) -> Dict[str, Any]:
         href = a["href"].strip()
         if href.startswith(("http://", "https://")) and "4000.tubitak.gov.tr" not in href:
             if not any(skip in href.lower() for skip in ["facebook.com/tubitak", "twitter.com/tubitak", "x.com/tubitak", "instagram.com/tubitak", "youtube.com/tubitak"]):
-                lbl = clean_whitespace(a.get_text()) or "Proje Dış Bağlantısı"
+                lbl = clean_whitespace(a.get_text()) or "Basın / Proje Bağlantısı"
                 if len(lbl) > 60:
                     lbl = "Proje Web / Kaynak Bağlantısı"
+                u_type = "Haber / Duyuru" if any(k in href.lower() for k in ["haber", "press", "duyuru", "meb.k12.tr"]) else "Proje Web Sitesi"
                 if not any(u["url"] == href for u in extra_urls):
-                    extra_urls.append({"label": lbl, "url": href, "type": "Proje Web Sitesi"})
+                    extra_urls.append({"label": lbl, "url": href, "type": u_type})
 
-    # Eğer summary hâlâ boşsa anlamlı paragrafları topla
+    # Boilerplate cümleleri temizle
+    boilerplate_phrases = [
+        "Projenin amacı, kapsamı ve güncel bilgilerine aşağıdan ulaşabilirsiniz.",
+        "Proje kapsamında gerçekleştirilen etkinliklerden kareler.",
+        "İnternette yer alan projemizle ilgili haberlere ulaşmak için resimlere tıklayınız:",
+    ]
+    for bp in boilerplate_phrases:
+        summary = summary.replace(bp, "").strip()
+
     full_text = clean_whitespace(main.get_text(" ", strip=True))
     if not summary:
         paras = [
             clean_whitespace(p.get_text(" ", strip=True))
             for p in main.find_all("p")
-            if len(clean_whitespace(p.get_text())) > 45
+            if len(clean_whitespace(p.get_text())) > 60
+            and not any(bp in p.get_text() for bp in boilerplate_phrases)
         ]
-        summary = " ".join(paras[:3])
+        summary = " ".join(paras[:2])
 
     if dates and dates not in summary:
         summary = f"({dates}) {summary}".strip()
-    if target and target not in summary and len(summary) < 420:
+    if target and tr_lower(target) not in tr_lower(summary) and len(summary) < 520:
         summary = f"{summary} Hedef kitle: {target}.".strip()
-    if len(summary) > 600:
-        summary = summary[:597].rstrip() + "..."
+    if len(summary) > 650:
+        summary = summary[:647].rstrip() + "..."
     if not summary:
         summary = "TÜBİTAK 4008 resmî proje kartından aktarılan kayıt; ayrıntılar proje kartı bağlantısındadır."
 
     lead_and_inst = " — ".join([x for x in [lead, inst] if x]) or "TÜBİTAK 4008 Portal Kaydı"
-    detected_city = extract_city(city) if city else extract_city(f"{lead_and_inst} {title} {full_text[:500]}")
+    detected_city = extract_city(city) if city else extract_city(f"{lead_and_inst} {title} {summary}")
     call_label, call_year = infer_call_from_code(code, f"{dates} {full_text[:400]}")
 
     return {
@@ -633,6 +701,8 @@ def parse_project_detail_page(code: str, url: str, html: str) -> Dict[str, Any]:
         "call_period": call_label,
         "call_year": call_year,
         "summary": summary,
+        "target_audience": target,
+        "keywords": keywords_text,
         "urls": extra_urls,
         "website_text": website,
     }
@@ -658,6 +728,15 @@ def find_existing_match(existing: List[Dict[str, Any]], scraped: Dict[str, Any])
             continue
         if e_norm == s_norm:
             return i
+        # Alt başlık eklenmiş kodsuz kayıt eşleşmesi (ör. T4008-152 ↔ 325B435)
+        if not item.get("project_code"):
+            short_len = min(len(e_norm), len(s_norm))
+            if short_len >= 32 and (s_norm.startswith(e_norm) or e_norm.startswith(s_norm)):
+                return i
+            e_head = normalize_title(item.get("title", "").split(":")[0])
+            s_head = normalize_title(scraped.get("title", "").split(":")[0])
+            if len(e_head) >= 28 and e_head == s_head:
+                return i
         ratio = difflib.SequenceMatcher(None, e_norm, s_norm).ratio()
         if ratio > best_ratio:
             best_ratio = ratio
@@ -873,6 +952,7 @@ def main() -> None:
             if changed:
                 enriched_count += 1
         else:
+            extra_classify_text = " ".join(filter(None, [parsed["summary"], parsed.get("target_audience", ""), parsed.get("keywords", "")]))
             new_rec = classify_record(
                 call_label=parsed["call_period"],
                 year=parsed["call_year"],
@@ -880,15 +960,16 @@ def main() -> None:
                 title=parsed["title"],
                 inst=parsed["lead_and_institution"],
                 city=parsed["city"],
-                summary=parsed["summary"],
+                summary=extra_classify_text,
                 urls=parsed["urls"],
             )
+            new_rec["summary_and_outputs"] = clean_whitespace(parsed["summary"])
             new_rec["id"] = f"T4008-{len(records) + 1:03d}"
             records.append(new_rec)
             added_count += 1
             if new_rec["is_ai_focused"]:
                 newly_added_ai.append({"code": new_rec["project_code"], "title": new_rec["title"], "call": new_rec["call_period"]})
-            print(f"  + [{new_rec['call_period']}] {new_rec['project_code']} | {new_rec['title'][:72]}")
+            print(f"  + [{new_rec['call_period']}] {new_rec['project_code']} | {new_rec['city']} | {new_rec['title'][:64]}")
 
         if idx % 20 == 0:
             print(f"  ... ilerleme: {idx}/{len(sorted_codes)} kart işlendi (Yeni: {added_count}, Zenginleştirilen: {enriched_count})")
