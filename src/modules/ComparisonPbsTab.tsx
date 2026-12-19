@@ -289,7 +289,7 @@ export function ComparisonPbsTab({
             htmlFor="quick-add-project"
             className="block text-xs font-bold uppercase tracking-wide text-slate-600 mb-1.5"
           >
-            Sepete Hızlı Proje Ekle (215 Proje İçinden Ara)
+            Sepete Hızlı Proje Ekle ({PROJECTS.length} Proje İçinden Ara)
           </label>
           <input
             id="quick-add-project"

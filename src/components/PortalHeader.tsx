@@ -45,6 +45,11 @@ export function PortalHeader({
               <span className="rounded-full border border-indigo-400/40 bg-indigo-500/20 px-2.5 py-0.5 text-indigo-200">
                 5. Çağrı (2026) Hazır
               </span>
+              {coverage.last_synced_at && (
+                <span className="rounded-full border border-teal-400/40 bg-teal-500/15 px-2.5 py-0.5 text-teal-200 normal-case font-medium">
+                  Son eşitleme: {coverage.last_synced_at}
+                </span>
+              )}
             </div>
             <h1 className="mt-2 text-xl font-bold tracking-tight text-white sm:text-2xl lg:text-[1.75rem]">
               TÜBİTAK 4008 Stratejik Proje Analiz ve İlham Portalı{' '}

@@ -1,22 +1,37 @@
 {
-  "synced_at": "2026-12-19T21:43:47",
+  "synced_at": "2026-12-19T21:53:49",
   "initial_count": 215,
-  "newly_added_count": 52,
-  "enriched_existing_count": 76,
-  "final_total_count": 267,
-  "total_ai_focused_count": 15,
+  "newly_added_count": 70,
+  "enriched_existing_count": 10,
+  "final_total_count": 285,
+  "total_ai_focused_count": 18,
   "newly_added_ai_projects": [
     {
       "code": "125B579",
       "title": "Sessiz Mucitler - Yapay Zeka",
       "call": "3. Çağrı (2024/1)"
+    },
+    {
+      "code": "126B528",
+      "title": "Dijital İz'imin Farkındayım 2.0",
+      "call": "4. Çağrı (2025/1)"
+    },
+    {
+      "code": "325B467",
+      "title": "Özel Öğrenme Güçlüğü: Fark Et, Uygula, Geliştir-3",
+      "call": "4. Çağrı (2025/1)"
+    },
+    {
+      "code": "325B469",
+      "title": "STEM İle Engelleri Aşıyoruz-3",
+      "call": "4. Çağrı (2025/1)"
     }
   ],
   "counts_by_call": {
     "1. Çağrı (2022/1)": 42,
-    "2. Çağrı (2023/1)": 64,
-    "3. Çağrı (2024/1)": 81,
-    "4. Çağrı (2025/1)": 80
+    "2. Çağrı (2023/1)": 67,
+    "3. Çağrı (2024/1)": 80,
+    "4. Çağrı (2025/1)": 96
   },
   "failed_urls": []
 }

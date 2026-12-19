@@ -35,6 +35,8 @@ import {
   CALL_PERIODS,
   DEFAULT_FILTERS,
   HIGH_SIMILARITY_PROJECTS,
+  isNewlySyncedProject,
+  NEWLY_SYNCED_PROJECTS,
   PROJECTS,
   PUBLICATION_PROJECTS,
   SERIES_PROJECTS,
@@ -216,6 +218,7 @@ export function ProjectExplorerTab({
       if (filters.onlyPublications && !p.has_academic_publication) return false;
       if (filters.onlySeries && !p.is_recurring_series) return false;
       if (filters.onlyBonusPotential && !p.only_special_needs_bonus_potential) return false;
+      if (filters.onlyNewlySynced && !isNewlySyncedProject(p)) return false;
 
       if (filters.callPeriods.length > 0 && !filters.callPeriods.includes(p.call_period))
         return false;
@@ -318,6 +321,7 @@ export function ProjectExplorerTab({
     (filters.onlyPublications ? 1 : 0) +
     (filters.onlySeries ? 1 : 0) +
     (filters.onlyBonusPotential ? 1 : 0) +
+    (filters.onlyNewlySynced ? 1 : 0) +
     filters.callPeriods.length +
     filters.themes.length +
     filters.callAreas.length +
@@ -331,7 +335,7 @@ export function ProjectExplorerTab({
 
   const resetFilters = () => {
     onChangeFilters(DEFAULT_FILTERS);
-    onNotify('Tüm filtreler temizlendi. 215 proje gösteriliyor.');
+    onNotify(`Tüm filtreler temizlendi. ${PROJECTS.length} proje gösteriliyor.`);
   };
 
   const basketSet = useMemo(() => new Set(basketIds), [basketIds]);
@@ -366,6 +370,11 @@ export function ProjectExplorerTab({
     filterChips.push({
       label: '+1 Ek Puan Potansiyeli',
       onRemove: () => onChangeFilters({ ...filters, onlyBonusPotential: false }),
+    });
+  if (filters.onlyNewlySynced)
+    filterChips.push({
+      label: 'Yeni Eklenenler (Canlı Arşiv)',
+      onRemove: () => onChangeFilters({ ...filters, onlyNewlySynced: false }),
     });
   for (const v of filters.callPeriods)
     filterChips.push({
@@ -593,6 +602,25 @@ export function ProjectExplorerTab({
           >
             <Award className="h-3.5 w-3.5" aria-hidden="true" />
             <span>+1 Ek Puan Potansiyeli ({BONUS_POTENTIAL_PROJECTS.length})</span>
+          </button>
+
+          <button
+            type="button"
+            aria-pressed={filters.onlyNewlySynced}
+            onClick={() =>
+              onChangeFilters({
+                ...filters,
+                onlyNewlySynced: !filters.onlyNewlySynced,
+              })
+            }
+            className={`inline-flex min-h-[38px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+              filters.onlyNewlySynced
+                ? 'border-teal-700 bg-teal-600 text-white'
+                : 'border-teal-300 bg-teal-50 text-teal-950 hover:bg-teal-100'
+            }`}
+          >
+            <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>Yeni Eklenenler ({NEWLY_SYNCED_PROJECTS.length})</span>
           </button>
         </div>
 
@@ -992,6 +1020,11 @@ export function ProjectExplorerTab({
 
                     {/* Strategic flags */}
                     <div className="mt-2 flex flex-wrap gap-1">
+                      {isNewlySyncedProject(project) && (
+                        <span className="rounded-full bg-teal-100 px-2 py-0.5 text-[11px] font-bold text-teal-900">
+                          🆕 Yeni
+                        </span>
+                      )}
                       {project.is_ai_focused && (
                         <span className="rounded-full bg-indigo-100 px-2 py-0.5 text-[11px] font-bold text-indigo-800">
                           🤖 YZ Merkezli
@@ -1259,6 +1292,11 @@ export function ProjectExplorerTab({
                         </td>
                         <td className="px-3 py-2.5">
                           <div className="flex flex-wrap gap-1 mb-1">
+                            {isNewlySyncedProject(project) && (
+                              <span className="rounded bg-teal-100 px-1.5 py-0.5 text-[10px] font-bold text-teal-900">
+                                Yeni
+                              </span>
+                            )}
                             {project.is_ai_focused && (
                               <span className="rounded bg-indigo-100 px-1.5 py-0.5 text-[10px] font-bold text-indigo-800">
                                 YZ

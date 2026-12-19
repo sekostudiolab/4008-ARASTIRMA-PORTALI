@@ -1,4 +1,4 @@
-import rawProjects from '@data/projects_215.json';
+import rawProjects from '@data/projects_complete.json';
 import rawMeta from '@data/program_meta_2026.json';
 import type { ExplorerFilters, ProgramMeta, Project } from '@/types/portal';
 import { trCollator } from '@/utils/turkish';
@@ -20,6 +20,14 @@ export const BONUS_POTENTIAL_PROJECTS: Project[] = PROJECTS.filter(
   (p) => p.only_special_needs_bonus_potential,
 );
 
+export function isNewlySyncedProject(project: Project): boolean {
+  const parts = project.id.split('-');
+  const num = Number.parseInt(parts[1] ?? '', 10);
+  return Number.isFinite(num) && num > 215;
+}
+
+export const NEWLY_SYNCED_PROJECTS: Project[] = PROJECTS.filter(isNewlySyncedProject);
+
 export const RECOMMENDED_BENCHMARK_CODES = [
   '124B251',
   '125B607',
@@ -31,12 +39,9 @@ export const RECOMMENDED_BENCHMARK_CODES = [
   '124B571',
 ] as const;
 
-export const CALL_PERIODS: string[] = [
-  '1. Çağrı (2022/1)',
-  '2. Çağrı (2023/1)',
-  '3. Çağrı (2024/1)',
-  '4. Çağrı (2025/1)',
-];
+export const CALL_PERIODS: string[] = [...new Set(PROJECTS.map((p) => p.call_period))].sort(
+  (a, b) => trCollator.compare(a, b),
+);
 
 function uniqueSorted(values: string[]): string[] {
   return [...new Set(values.filter(Boolean))].sort((a, b) => trCollator.compare(a, b));
@@ -63,6 +68,7 @@ export const DEFAULT_FILTERS: ExplorerFilters = {
   onlyPublications: false,
   onlySeries: false,
   onlyBonusPotential: false,
+  onlyNewlySynced: false,
   callPeriods: [],
   themes: [],
   callAreas: [],

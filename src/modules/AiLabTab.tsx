@@ -20,7 +20,7 @@ import {
   XAxis,
   YAxis,
 } from 'recharts';
-import { AI_PROJECTS, ALL_AI_ROLES, PROGRAM_META } from '@/data/dataset';
+import { AI_PROJECTS, ALL_AI_ROLES, PROGRAM_META, PROJECTS } from '@/data/dataset';
 import type { Project } from '@/types/portal';
 import { getDisplayCode } from '@/utils/turkish';
 import { AccessibleChartCard } from '@/components/AccessibleChartCard';
@@ -70,6 +70,11 @@ export function AiLabTab({
     }));
   }, []);
 
+  const yearlyArrow = useMemo(
+    () => yearlyTrendData.map((d) => d.count).join(' → '),
+    [yearlyTrendData],
+  );
+
   const roleBreakdownData = useMemo(() => {
     return ALL_AI_ROLES.map((role) => ({
       role,
@@ -98,17 +103,19 @@ export function AiLabTab({
               Yapay Zekâ Ekosistemi Analizi
             </span>
             <h2 className="mt-2 text-xl font-bold text-slate-900">
-              14 Doğrulanmış YZ Merkezli Proje &amp; Yeni Nesil Araç Laboratuvarı
+              {AI_PROJECTS.length} Doğrulanmış YZ Merkezli Proje &amp; Yeni Nesil Araç Laboratuvarı
             </h2>
             <p className="mt-1 max-w-4xl text-sm text-slate-700">
               TÜBİTAK 4008&apos;de yapay zekâ merkezli projeler 1. çağrıdan 4. çağrıya{' '}
-              <strong>1 → 1 → 2 → 10</strong> sıçraması yaptı. Aşağıda her projenin YZ rolünü
+              <strong>{yearlyArrow}</strong> sıçraması yaptı. Aşağıda her projenin YZ rolünü
               inceleyip kişisel farklılaşma notlarınızı kaydedebilir ve Türkçe/ücretsiz araç
               uygunluk matrisini kontrol edebilirsiniz.
             </p>
           </div>
           <div className="shrink-0 rounded-xl border border-indigo-200 bg-white px-4 py-3 text-center shadow-xs">
-            <div className="text-2xl font-extrabold text-indigo-700 tabular-nums">14</div>
+            <div className="text-2xl font-extrabold text-indigo-700 tabular-nums">
+              {AI_PROJECTS.length}
+            </div>
             <div className="text-[11px] font-semibold text-slate-600 uppercase">
               Doğrulanmış YZ Projesi
             </div>
@@ -120,7 +127,7 @@ export function AiLabTab({
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
         <AccessibleChartCard
           title="Çağrılara Göre YZ Merkezli Proje Yükselişi"
-          subtitle="2022–2025 yılları arasında desteklenen 14 doğrulanmış YZ projesinin dağılımı"
+          subtitle={`2022–2025 yılları arasında desteklenen ${AI_PROJECTS.length} doğrulanmış YZ projesinin dağılımı`}
           columns={[
             { key: 'call', label: 'Çağrı Dönemi' },
             { key: 'count', label: 'YZ Projesi Sayısı', align: 'right' },
@@ -158,7 +165,7 @@ export function AiLabTab({
         <AccessibleChartCard
           title="YZ Kullanım Rolü Kırılımı"
           subtitle="OPUS H10 uyarısı kapsamında doğrudan ÖG birey kullanımı vs. öğretmen/materyal ayrımı"
-          interactiveHint="Bir çubuğa tıklayarak aşağıdaki 14 kartı o role göre filtreleyin"
+          interactiveHint={`Bir çubuğa tıklayarak aşağıdaki ${AI_PROJECTS.length} kartı o role göre filtreleyin`}
           columns={[
             { key: 'role', label: 'YZ Kullanım Rolü' },
             { key: 'count', label: 'Proje Sayısı', align: 'right' },
@@ -472,20 +479,44 @@ export function AiLabTab({
         </div>
 
         <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-          {benchmark.previously_cited_extra_ai_projects.map((ref) => (
-            <div key={ref.code} className="rounded-xl border border-amber-300 bg-white p-4">
-              <div className="flex items-center gap-2">
-                <span className="rounded bg-slate-900 px-2 py-0.5 text-xs font-bold text-white">
-                  {ref.code}
-                </span>
-                <span className="text-[11px] font-semibold text-amber-800">
-                  Arşivden Ek Referans
-                </span>
+          {benchmark.previously_cited_extra_ai_projects.map((ref) => {
+            const matched = PROJECTS.find(
+              (p) => p.project_code?.toUpperCase() === ref.code.toUpperCase(),
+            );
+            return (
+              <div key={ref.code} className="rounded-xl border border-amber-300 bg-white p-4 flex flex-col gap-2">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2">
+                    <span className="rounded bg-slate-900 px-2 py-0.5 text-xs font-bold text-white">
+                      {ref.code}
+                    </span>
+                    {matched ? (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-900">
+                        <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
+                        Portalda Doğrulandı
+                      </span>
+                    ) : (
+                      <span className="text-[11px] font-semibold text-amber-800">
+                        Arşivden Ek Referans
+                      </span>
+                    )}
+                  </div>
+                  {matched && (
+                    <button
+                      type="button"
+                      onClick={() => onOpenDetail(matched)}
+                      className="inline-flex items-center gap-1 rounded-md border border-emerald-600 bg-emerald-50 px-2.5 py-1 text-[11px] font-semibold text-emerald-900 hover:bg-emerald-100 cursor-pointer"
+                    >
+                      <Eye className="h-3.5 w-3.5" aria-hidden="true" />
+                      Proje Kartını Aç
+                    </button>
+                  )}
+                </div>
+                <h3 className="text-sm font-bold text-slate-950">{ref.title}</h3>
+                <p className="text-xs text-slate-700">{ref.note}</p>
               </div>
-              <h3 className="mt-2 text-sm font-bold text-slate-950">{ref.title}</h3>
-              <p className="mt-1 text-xs text-slate-700">{ref.note}</p>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
     </div>

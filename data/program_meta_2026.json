@@ -2,9 +2,9 @@
   "program_title": "TÜBİTAK 4008 – Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programı",
   "dataset_coverage": {
     "total_supported_projects_2022_2025": 287,
-    "verified_projects_in_portal": 267,
-    "coverage_percent": 93.0,
-    "unindexed_archive_projects": 20,
+    "verified_projects_in_portal": 285,
+    "coverage_percent": 99.3,
+    "unindexed_archive_projects": 2,
     "archive_access_urls": [
       {
         "label": "TÜBİTAK 4008 Güncel Portal (4. Çağrı - 17 Sayfa)",
@@ -19,7 +19,7 @@
         "url": "https://tubitak.gov.tr/tr/destekler/bilim-toplum/ulusal-destek-programlari/4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari-destekleme-programi"
       }
     ],
-    "last_synced_at": "2026-12-19 21:43"
+    "last_synced_at": "2026-12-19 21:53"
   },
   "call_statistics": [
     {
@@ -38,7 +38,7 @@
       "year": 2023,
       "applications": 618,
       "supported": 68,
-      "verified": 64,
+      "verified": 67,
       "acceptance_rate": 11.0,
       "budget_limit_tl": 280000,
       "max_duration_months": 12,
@@ -49,7 +49,7 @@
       "year": 2024,
       "applications": 600,
       "supported": 80,
-      "verified": 81,
+      "verified": 80,
       "acceptance_rate": 13.33,
       "budget_limit_tl": 360000,
       "max_duration_months": 12,
@@ -60,11 +60,11 @@
       "year": 2025,
       "applications": 620,
       "supported": 97,
-      "verified": 80,
+      "verified": 96,
       "acceptance_rate": 15.65,
       "budget_limit_tl": 425000,
       "max_duration_months": 9,
-      "notes": "YZ projelerinde 6 kat sıçrama (10 proje); web sitesi hizmeti kaldırıldı."
+      "notes": "YZ projelerinde büyük sıçrama (13 doğrulanmış proje); web sitesi hizmeti kaldırıldı."
     },
     {
       "call": "5. Çağrı (2026/1)",
@@ -347,7 +347,7 @@
       {
         "code": "125B579",
         "title": "Sessiz Mucitler – Yapay Zekâ",
-        "note": "İşitme engelli öğrencilere yönelik YZ eğitimi (önceki başvuruda incelenen ek referans)."
+        "note": "İşitme engelli öğrencilere yönelik YZ eğitimi — canlı senkronizasyonla portal veri setine (Konya, 3. Çağrı) tam proje kartı olarak eklendi."
       },
       {
         "code": "124B115",

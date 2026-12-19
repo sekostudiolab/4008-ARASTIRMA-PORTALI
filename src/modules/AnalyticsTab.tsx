@@ -88,6 +88,15 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
   const coverage = PROGRAM_META.dataset_coverage;
   const rules = PROGRAM_META.rules_2026;
 
+  const aiCallTrend = useMemo(() => {
+    const years = [2022, 2023, 2024, 2025];
+    const counts = years.map((yr) => AI_PROJECTS.filter((p) => p.call_year === yr).length);
+    return {
+      arrow: counts.join(' → '),
+      call4Count: counts[3],
+    };
+  }, []);
+
   const callTrendData = useMemo(
     () =>
       PROGRAM_META.call_statistics.map((stat) => ({
@@ -213,7 +222,7 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
             {AI_PROJECTS.length} Proje
           </div>
           <div className="mt-1 text-xs text-indigo-900">
-            4. Çağrıda 10 proje (1 → 1 → 2 → 10)
+            4. Çağrıda {aiCallTrend.call4Count} proje ({aiCallTrend.arrow})
           </div>
         </div>
       </section>
@@ -316,7 +325,7 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
         </AccessibleChartCard>
 
         <AccessibleChartCard
-          title="Konu / Tema Dağılımı (Çoklu Etiketli 215 Proje)"
+          title={`Konu / Tema Dağılımı (Çoklu Etiketli ${PROJECTS.length} Proje)`}
           subtitle="Projeler birden fazla tema etiketi taşıyabilir"
           interactiveHint="Tema çubuğuna tıklayarak Proje Kaşifi'ni o temaya filtreleyin"
           columns={[
@@ -384,7 +393,7 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
         columns={[
           { key: 'name', label: 'Tanı Grubu' },
           { key: 'count', label: 'Proje Sayısı', align: 'right' },
-          { key: 'share', label: 'Oran (215 içinde)', align: 'right' },
+          { key: 'share', label: `Oran (${PROJECTS.length} içinde)`, align: 'right' },
         ]}
         rows={disabilityData.map((d) => ({
           name: d.name,
@@ -563,7 +572,7 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
             6 Stratejik Boşluk &amp; Yüksek Özgünlük Fırsat Haritası
           </h2>
           <p className="mt-0.5 text-sm text-slate-600">
-            215 doğrulanmış projenin dağılımından tespit edilen, C.1.h özgünlük değerlendirmesinde
+            {PROJECTS.length} doğrulanmış projenin dağılımından tespit edilen, C.1.h özgünlük değerlendirmesinde
             rekabet avantajı sunan boşluk alanları.
           </p>
         </div>

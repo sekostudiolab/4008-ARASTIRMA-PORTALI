@@ -680,6 +680,7 @@ def parse_project_detail_page(code: str, url: str, html: str) -> Dict[str, Any]:
         ]
         summary = " ".join(paras[:2])
 
+    raw_summary_full = summary
     if dates and dates not in summary:
         summary = f"({dates}) {summary}".strip()
     if target and tr_lower(target) not in tr_lower(summary) and len(summary) < 520:
@@ -690,7 +691,7 @@ def parse_project_detail_page(code: str, url: str, html: str) -> Dict[str, Any]:
         summary = "TÜBİTAK 4008 resmî proje kartından aktarılan kayıt; ayrıntılar proje kartı bağlantısındadır."
 
     lead_and_inst = " — ".join([x for x in [lead, inst] if x]) or "TÜBİTAK 4008 Portal Kaydı"
-    detected_city = extract_city(city) if city else extract_city(f"{lead_and_inst} {title} {summary}")
+    detected_city = extract_city(city) if city else extract_city(f"{lead_and_inst} {title} {raw_summary_full}")
     call_label, call_year = infer_call_from_code(code, f"{dates} {full_text[:400]}")
 
     return {
@@ -862,21 +863,46 @@ def main() -> None:
         label="4008-Güncel",
     )
 
-    # 2. Geçmiş Çağrılar Arşivini (/arsiv) tara
+    # 1b. /projeler?destek_programi=9 (1 tabanlı sayfalama, 20 kart/sayfa)
+    print("\n--- 1B. ADIM: Genel Projeler Listesi Taranıyor (/projeler?destek_programi=9) ---")
+    projeler_links: Dict[str, str] = {}
+    for pg in range(1, 7):
+        p_url = f"{BASE_URL}/projeler?{urlencode({'destek_programi': '9', 'page': str(pg)})}"
+        p_html = fetch_html(session, p_url, verify_ssl=verify_ssl)
+        if not p_html:
+            continue
+        p_found = extract_4008_links_from_listing(p_html)
+        p_new = 0
+        for code, link in p_found:
+            if code not in projeler_links:
+                projeler_links[code] = link
+                p_new += 1
+        print(f"[4008-Projeler] Sayfa {pg:02d}: {len(p_found)} kart bulundu, {p_new} yeni (Toplam: {len(projeler_links)})")
+        time.sleep(args.delay)
+    discovered.update(projeler_links)
+
+    # 2. Geçmiş Çağrılar Arşivini (/arsiv) tara (1 tabanlı, sayfa 12'ye kadar)
     print("\n--- 2. ADIM: Geçmiş Çağrılar Arşivi Taranıyor (/arsiv) ---")
     arsiv_home = fetch_html(session, f"{BASE_URL}/arsiv", verify_ssl=verify_ssl)
     archive_params = discover_archive_4008_filter(arsiv_home) if arsiv_home else {"destek_programi": "9"}
     print(f"Arşiv 4008 filtre parametresi tespit edildi: {archive_params}")
 
-    archive_links = crawl_listing_pages(
-        session=session,
-        base_path="/arsiv",
-        base_params=archive_params,
-        max_pages=args.max_pages,
-        delay=args.delay,
-        verify_ssl=verify_ssl,
-        label="4008-Arşiv-Filtreli",
-    )
+    archive_links: Dict[str, str] = {}
+    for pg in range(1, 13):
+        aq = dict(archive_params)
+        aq["page"] = str(pg)
+        a_url = f"{BASE_URL}/arsiv?{urlencode(aq)}"
+        a_html = fetch_html(session, a_url, verify_ssl=verify_ssl)
+        if not a_html:
+            continue
+        a_found = extract_4008_links_from_listing(a_html)
+        a_new = 0
+        for code, link in a_found:
+            if code not in archive_links:
+                archive_links[code] = link
+                a_new += 1
+        print(f"[4008-Arşiv-Filtreli] Sayfa {pg:02d}: {len(a_found)} kart bulundu, {a_new} yeni (Toplam: {len(archive_links)})")
+        time.sleep(args.delay)
     discovered.update(archive_links)
 
     # Eğer filtreli arşiv az döndürdüyse genel arşivi tarayıp /4008/ linklerini ayıkla

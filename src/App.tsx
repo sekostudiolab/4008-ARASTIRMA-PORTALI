@@ -20,8 +20,8 @@ import { ComparisonPbsTab } from '@/modules/ComparisonPbsTab';
 import { ComplianceShieldTab } from '@/modules/ComplianceShieldTab';
 
 const TAB_TITLES: Record<PortalTabId, string> = {
-  explorer: 'Proje Kaşifi (215)',
-  'ai-lab': 'YZ Laboratuvarı (14)',
+  explorer: `Proje Kaşifi (${PROJECTS.length})`,
+  'ai-lab': `YZ Laboratuvarı (${AI_PROJECTS.length})`,
   analytics: 'Analitik & Fırsat Haritası',
   'series-pubs': 'Seri & Akademik Yayınlar',
   comparison: 'Karşılaştırma & PBS Üretici',
@@ -206,7 +206,7 @@ export default function App() {
               {PROGRAM_META.program_title}
             </p>
             <p className="mt-0.5">
-              Doğrulanmış Veri Kaynağı: <code>data/projects_215.json</code> ({coverage.verified_projects_in_portal}/{coverage.total_supported_projects_2022_2025}, {formatPercentTr(coverage.coverage_percent)}) ve <code>data/program_meta_2026.json</code> · %100 istemci tarafı (tarayıcı içi depolama).
+              Doğrulanmış Veri Kaynağı: <code>data/projects_complete.json</code> ({coverage.verified_projects_in_portal}/{coverage.total_supported_projects_2022_2025}, {formatPercentTr(coverage.coverage_percent)}) ve <code>data/program_meta_2026.json</code>{coverage.last_synced_at ? ` · Son eşitleme: ${coverage.last_synced_at}` : ''} · %100 istemci tarafı (tarayıcı içi depolama).
             </p>
           </div>
           <div className="flex flex-wrap gap-3">

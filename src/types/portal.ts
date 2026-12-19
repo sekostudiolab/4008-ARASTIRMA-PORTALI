@@ -129,6 +129,7 @@ export interface ProgramMeta {
     verified_projects_in_portal: number;
     coverage_percent: number;
     unindexed_archive_projects: number;
+    last_synced_at?: string;
     archive_access_urls: ArchiveAccessUrl[];
   };
   call_statistics: CallStatistic[];
@@ -159,6 +160,7 @@ export interface ExplorerFilters {
   onlyPublications: boolean;
   onlySeries: boolean;
   onlyBonusPotential: boolean;
+  onlyNewlySynced: boolean;
   callPeriods: string[];
   themes: string[];
   callAreas: string[];
