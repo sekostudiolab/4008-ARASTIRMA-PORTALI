@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+.env.*
+
+# Dependencies & build output
+node_modules/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python cache & sync backups
+__pycache__/
+*.pyc
+data/*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
