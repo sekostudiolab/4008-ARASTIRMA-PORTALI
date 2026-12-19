@@ -1,0 +1,22 @@
+{
+  "synced_at": "2026-12-19T21:43:47",
+  "initial_count": 215,
+  "newly_added_count": 52,
+  "enriched_existing_count": 76,
+  "final_total_count": 267,
+  "total_ai_focused_count": 15,
+  "newly_added_ai_projects": [
+    {
+      "code": "125B579",
+      "title": "Sessiz Mucitler - Yapay Zeka",
+      "call": "3. Çağrı (2024/1)"
+    }
+  ],
+  "counts_by_call": {
+    "1. Çağrı (2022/1)": 42,
+    "2. Çağrı (2023/1)": 64,
+    "3. Çağrı (2024/1)": 81,
+    "4. Çağrı (2025/1)": 80
+  },
+  "failed_urls": []
+}

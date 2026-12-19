@@ -1,0 +1,274 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --bg-header: #0f172a;
+  --bg-header-end: #1e3a5f;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --brand-navy: #0f172a;
+  --brand-blue: #1e3a5f;
+  --accent-ai: #4f46e5;
+  --accent-gap: #059669;
+  --accent-warn: #d97706;
+  --accent-danger: #dc2626;
+  --focus-ring: #2563eb;
+  color-scheme: light;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+html[data-font-scale="large"] {
+  font-size: 18.5px;
+}
+
+html[data-font-scale="xlarge"] {
+  font-size: 21px;
+}
+
+html[data-contrast="high"] {
+  --bg-page: #ffffff;
+  --bg-card: #ffffff;
+  --bg-subtle: #f5f5f5;
+  --bg-header: #000000;
+  --bg-header-end: #000000;
+  --text-primary: #000000;
+  --text-secondary: #000000;
+  --text-muted: #000000;
+  --border-color: #000000;
+  --border-strong: #000000;
+  --brand-navy: #000000;
+  --brand-blue: #000000;
+  --accent-ai: #0000cc;
+  --accent-gap: #006600;
+  --accent-warn: #7a4100;
+  --accent-danger: #990000;
+  --focus-ring: #000000;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* High contrast mode overrides (WCAG AAA 7:1+) */
+html[data-contrast="high"] .portal-card,
+html[data-contrast="high"] .portal-surface {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+html[data-contrast="high"] .portal-header {
+  background: #000000 !important;
+  border-bottom: 3px solid #ffe600 !important;
+}
+
+html[data-contrast="high"] input,
+html[data-contrast="high"] select,
+html[data-contrast="high"] textarea {
+  border: 2px solid #000000 !important;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+html[data-contrast="high"] button[aria-pressed="true"],
+html[data-contrast="high"] [role="tab"][aria-selected="true"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border-color: #000000 !important;
+}
+
+html[data-contrast="high"] [role="tab"][aria-selected="true"]::after {
+  border-block-end-color: #ffe600 !important;
+  border-block-end-width: 4px !important;
+}
+
+html[data-contrast="high"] .text-slate-400,
+html[data-contrast="high"] .text-slate-500,
+html[data-contrast="high"] .text-slate-600,
+html[data-contrast="high"] .text-slate-700 {
+  color: #000000 !important;
+}
+
+html[data-contrast="high"] :focus-visible {
+  outline: 3px solid #000000 !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 5px #ffe600 !important;
+}
+
+html[data-contrast="high"] .portal-header :focus-visible {
+  outline: 3px solid #ffe600 !important;
+  box-shadow: none !important;
+}
+
+/* Global accessible focus ring */
+:where(a:any-link, button, input, select, textarea, [tabindex="0"]):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Portal reusable surfaces */
+.portal-header {
+  background: linear-gradient(125deg, var(--bg-header) 0%, var(--bg-header-end) 100%);
+  color: #ffffff;
+}
+
+.portal-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.portal-surface {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+/* Visually hidden utility (Modern Web Guidance) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Skip link when focused */
+.skip-link:focus-visible {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.65rem 1rem;
+  border-radius: 0.5rem;
+  background-color: #ffe600;
+  color: #000000;
+  font-weight: 700;
+  outline: 3px solid #000000;
+}
+
+/* Accessible Tabs Underline (Modern Web Guidance) */
+[role="tab"] {
+  position: relative;
+}
+
+[role="tab"][aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--accent-ai);
+}
+
+/* Native <dialog> Slide-Over Drawer (Modern Web Guidance) */
+dialog.project-drawer {
+  margin: 0 0 0 auto;
+  padding: 0;
+  height: 100dvh;
+  max-height: 100dvh;
+  width: min(720px, 100vw);
+  max-width: 100vw;
+  border: none;
+  border-inline-start: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  box-shadow: -12px 0 40px rgb(15 23 42 / 0.2);
+}
+
+dialog.project-drawer[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgb(15 23 42 / 0.55);
+  backdrop-filter: blur(2px);
+}
+
+/* Responsive table wrapper */
+.table-scroll-region {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Sortable header button reset */
+th:has(> button.sort-btn) {
+  padding: 0;
+}
+
+button.sort-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.375rem;
+  width: 100%;
+  min-block-size: 2.5rem;
+  padding: 0.625rem 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
+button.sort-btn:hover {
+  background-color: rgb(15 23 42 / 0.05);
+}
+
+/* Single-row scrollbar hiding for tablist */
+.tabs-scroller {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scroll-snap-type: inline proximity;
+}
+
+.tabs-scroller > button {
+  flex: none;
+  scroll-snap-align: start;
+}
+
+@media (forced-colors: active) {
+  [role="tab"][aria-selected="true"]::after {
+    border-block-end-color: Highlight;
+  }
+
+  :where(a:any-link, button, input, select, textarea, [tabindex="0"]):focus-visible {
+    outline: 3px solid Highlight;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

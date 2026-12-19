@@ -1,0 +1,359 @@
+{
+  "program_title": "TÜBİTAK 4008 – Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programı",
+  "dataset_coverage": {
+    "total_supported_projects_2022_2025": 287,
+    "verified_projects_in_portal": 267,
+    "coverage_percent": 93.0,
+    "unindexed_archive_projects": 20,
+    "archive_access_urls": [
+      {
+        "label": "TÜBİTAK 4008 Güncel Portal (4. Çağrı - 17 Sayfa)",
+        "url": "https://4000.tubitak.gov.tr/4008"
+      },
+      {
+        "label": "TÜBİTAK 4008 Geçmiş Çağrılar Arşivi",
+        "url": "https://4000.tubitak.gov.tr/arsiv"
+      },
+      {
+        "label": "TÜBİTAK 4008 Resmî Program & 2026 Kılavuzlar Sayfası",
+        "url": "https://tubitak.gov.tr/tr/destekler/bilim-toplum/ulusal-destek-programlari/4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari-destekleme-programi"
+      }
+    ],
+    "last_synced_at": "2026-12-19 21:43"
+  },
+  "call_statistics": [
+    {
+      "call": "1. Çağrı (2022/1)",
+      "year": 2022,
+      "applications": null,
+      "supported": 42,
+      "verified": 42,
+      "acceptance_rate": null,
+      "budget_limit_tl": 150000,
+      "max_duration_months": 12,
+      "notes": "Program açılışı; toplu PDF kabul listesi; tezli YL şartı."
+    },
+    {
+      "call": "2. Çağrı (2023/1)",
+      "year": 2023,
+      "applications": 618,
+      "supported": 68,
+      "verified": 64,
+      "acceptance_rate": 11.0,
+      "budget_limit_tl": 280000,
+      "max_duration_months": 12,
+      "notes": "Tezsiz YL yürütücülüğü açıldı; +1 ek puan teşviki."
+    },
+    {
+      "call": "3. Çağrı (2024/1)",
+      "year": 2024,
+      "applications": 600,
+      "supported": 80,
+      "verified": 81,
+      "acceptance_rate": 13.33,
+      "budget_limit_tl": 360000,
+      "max_duration_months": 12,
+      "notes": "4004/4005/4007 ile eş zamanlı başvuru olanağı."
+    },
+    {
+      "call": "4. Çağrı (2025/1)",
+      "year": 2025,
+      "applications": 620,
+      "supported": 97,
+      "verified": 80,
+      "acceptance_rate": 15.65,
+      "budget_limit_tl": 425000,
+      "max_duration_months": 9,
+      "notes": "YZ projelerinde 6 kat sıçrama (10 proje); web sitesi hizmeti kaldırıldı."
+    },
+    {
+      "call": "5. Çağrı (2026/1)",
+      "year": 2026,
+      "applications": null,
+      "supported": null,
+      "verified": 0,
+      "acceptance_rate": null,
+      "budget_limit_tl": 545000,
+      "max_duration_months": 7,
+      "notes": "Başvuru: 3 Ara 2026 – 15 Oca 2027; .docx formu kalktı, PBS adım entegrasyonu; ÜYZ Rehberi."
+    }
+  ],
+  "official_call_areas": [
+    "Doğa Bilimleri",
+    "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "Sosyal ve Beşeri Bilimler",
+    "Tarımsal Bilimler",
+    "Tıbbi Bilimler"
+  ],
+  "official_call_objectives": [
+    {
+      "code": "ÇA-1",
+      "text": "Özel gereksinimli bireylerin bilimsel olguları fark etmeleri, merak, araştırma, sorgulama ile bilişsel, sosyal, görsel, motor ve iletişim becerilerini geliştirmek."
+    },
+    {
+      "code": "ÇA-2",
+      "text": "Özel gereksinimli bireylere ve hizmet verenlere yönelik bilimsel veriyle desteklenen özgün veya bilinen yöntem, teknik, materyal ve uygulamaları yaygınlaştırmak."
+    },
+    {
+      "code": "ÇA-3",
+      "text": "Bilimsel veriyle desteklenen nitelikli örnekleri özel gereksinimli bireylere uyarlamak ve/veya yaygınlaştırmak."
+    },
+    {
+      "code": "ÇA-4",
+      "text": "Özel gereksinimli bireylerin bağımsız ve aktif yaşamı destekleyen fiziksel ve sosyal ortamlara katılımını kolaylaştıran uygulamaları yaygınlaştırmak."
+    },
+    {
+      "code": "ÇA-5",
+      "text": "Özel gereksinimli bireylerin kişisel ve mesleki olarak gelişimlerini sağlayan çalışmaları desteklemek."
+    },
+    {
+      "code": "ÇA-6",
+      "text": "Özel gereksinimli bireylerin yetişkinlik ve yaşlılık sürecini sürdürme konusunda hazırlık yapmalarına yönelik çalışmaları gerçekleştirmek."
+    },
+    {
+      "code": "ÇA-7",
+      "text": "Özel gereksinimli bireylere yönelik acil durum, güvenlik ve barınma hizmetlerinin çeşitlerini ve niteliklerini artırmaya yönelik çalışmaları desteklemek."
+    }
+  ],
+  "strategic_gaps": [
+    {
+      "area": "Yetişkinlik ve Yaşlılık Sürecine Hazırlık",
+      "share_percent": 0.9,
+      "opportunity_level": "Çok Yüksek",
+      "detail": "Demans, yaşlılıkta işitme/görme kaybı ve yetişkin otizmlilerin bağımsız barınma/yaşam geçişi yalnızca 2 projede ele alınmıştır (ÇA-6)."
+    },
+    {
+      "area": "Dil ve Konuşma Bozuklukları & AAC",
+      "share_percent": 0.9,
+      "opportunity_level": "Çok Yüksek",
+      "detail": "Kekemelikte BDT ve Angelman/GoKid dışında alternatif ve destekleyici iletişim (ADİS/AAC) ile Türkçe sesli YZ desteği neredeyse boştur."
+    },
+    {
+      "area": "Çoklu Yetersizlik & Nadir Hastalıklar",
+      "share_percent": 1.9,
+      "opportunity_level": "Yüksek",
+      "detail": "Angelman, MSUD/ÜDB ve pulmoner hipertansiyon dışında nadir tanılara yönelik erişilebilir yaşam becerisi uygulamaları çok sınırlıdır."
+    },
+    {
+      "area": "Fiziksel (%3,3), Görme (%4,7) ve İşitme (%5,1) Odaklı YZ",
+      "share_percent": 4.4,
+      "opportunity_level": "Yüksek",
+      "detail": "Zihinsel yetersizlik (%24,7) ve OSB (%18,6) yığılmasına kıyasla duyusal ve fiziksel engellilere yönelik Türkçe erişilebilir YZ çözümleri azdır."
+    },
+    {
+      "area": "Acil Durum, Afet, Dijital Güvenlik ve Mahremiyet",
+      "share_percent": 5.1,
+      "opportunity_level": "Yüksek",
+      "detail": "Yangın, sel, tahliye protokolleri ile üretken YZ güvenliği ve dijital mahremiyet eğitimi yüksek özgünlük sunar (ÇA-7)."
+    },
+    {
+      "area": "Belediye Yürütücülüğü (%1,1) ve Doğu/Güneydoğu (%11,4)",
+      "share_percent": 1.1,
+      "opportunity_level": "Orta-Yüksek",
+      "detail": "TS9111 erişilebilir kent altyapısına sahip belediyeler ve kırsal çifte dezavantaj bölgeleri ekosistemde en az temsil edilen alanlardır."
+    }
+  ],
+  "rules_2026": {
+    "application_window": "3 Aralık 2026 – 15 Ocak 2027 (Saat 17:30)",
+    "activity_window": "17 Mayıs – 30 Kasım 2027",
+    "max_duration_months": 7,
+    "min_event_days_per_period": 4,
+    "max_residential_days": "7 gün (6 gece)",
+    "budget_limit_tl": 545000,
+    "machinery_limit_tl": 81750,
+    "machinery_limit_percent": 15,
+    "print_promotion_limit_tl": 16350,
+    "print_promotion_limit_percent": 3,
+    "misc_stationery_limit_tl": 50000,
+    "online_activity_max_percent": 15,
+    "pti_lead_single_period_tl": 30000,
+    "pti_lead_multi_period_tl": 40000,
+    "meal_limit_daily_tl": 1230,
+    "accommodation_limit_daily_tl": 2460,
+    "max_experts": 5,
+    "expert_min_contribution_percent": 20,
+    "role_quota_max_points": 8,
+    "mandatory_health_staff": true,
+    "plus_one_bonus_rule": "Katılımcılarının tamamı yalnızca özel gereksinimli bireylerden oluşan projelere panel sonrası +1 ek puan verilir; bu projelerde katkı payı alınamaz.",
+    "critical_2026_warning": "1 günlük yoğun eğitim tasarımı 4008 kuralıyla (her etkinlik dönemi en az 4 gün) çelişir; uygulama mutlaka en az 4 gün planlanmalıdır.",
+    "pbs_word_limits": [
+      {
+        "section": "Proje Özeti (Türkçe)",
+        "limit": 400,
+        "target": "340–385"
+      },
+      {
+        "section": "Project Summary (İngilizce)",
+        "limit": 450,
+        "target": "360–430"
+      },
+      {
+        "section": "Amaç",
+        "limit": 750,
+        "target": "640–720"
+      },
+      {
+        "section": "Yararlanılan (İncelenen) Kaynaklar",
+        "limit": 700,
+        "target": "600–675"
+      },
+      {
+        "section": "Yararlanılan (İncelenen) Projeler",
+        "limit": 600,
+        "target": "510–575"
+      },
+      {
+        "section": "Hedef Kitle",
+        "limit": 900,
+        "target": "765–860"
+      },
+      {
+        "section": "Pilot Çalışma",
+        "limit": 500,
+        "target": "420–480"
+      },
+      {
+        "section": "Ölçme Değerlendirme",
+        "limit": 750,
+        "target": "640–720"
+      },
+      {
+        "section": "Etkinlikte Kullanılacak Yöntemler ve Teknikler",
+        "limit": 1500,
+        "target": "1280–1440"
+      },
+      {
+        "section": "Projenin Yaygın Etkisi",
+        "limit": 1200,
+        "target": "1020–1150"
+      },
+      {
+        "section": "Projenin Yapılabilirliği",
+        "limit": 2500,
+        "target": "2125–2400"
+      },
+      {
+        "section": "Proje Planı",
+        "limit": 500,
+        "target": "420–480"
+      },
+      {
+        "section": "Olası Riskler ve Alınacak Tedbirler (B Planı)",
+        "limit": 800,
+        "target": "680–770"
+      }
+    ]
+  },
+  "six_red_alarms": [
+    {
+      "id": "ALARM-1",
+      "title": "Eski Şablon İzleri ve Çapraz Tutarsızlık",
+      "risk": "Önceki başvurudan veya 4004/4005 şablonundan kalma terimler, tutarsız katılımcı/gün/süre/isim kayıtları.",
+      "guardrail": "Tek Merkezi Veri Kartı kullan; her PBS adımı ve etkinlik programında rakam/isim/süre eşlemesi yap."
+    },
+    {
+      "id": "ALARM-2",
+      "title": "Hedef Kitle, Yaş Bandı ve Alt Grup Belirsizliği",
+      "risk": "Yaş bandının yazılmaması, farklı engel türlerinin aynı anda yönetilememesi, alt grup stratejisi olmaması.",
+      "guardrail": "Net yaş aralığı (örn. 14–18), RAM raporu ölçütü, Ön Profil Formu ile A/B alt grubu ve paralel kulvar akışı tanımla."
+    },
+    {
+      "id": "ALARM-3",
+      "title": "Pedagojik Gerekçesiz YZ Aracı ve Zayıf Nicel Ölçme",
+      "risk": "YZ araçlarının 'uygulama tanıtımı' düzeyinde kalması, Türkçe/ücret doğrulaması yapılmaması, nicel eşik eksikliği.",
+      "guardrail": "Her aracı UDL 3.0 / SETT / HAAT ve SMART nicel eşikle bağla; kontrol grupsuz Wilcoxon + 0–3 bağımsızlık kontrol listesi ekle."
+    },
+    {
+      "id": "ALARM-4",
+      "title": "Ekip Yetkinliği, TİD ve ARBİS Boşluğu",
+      "risk": "Özel gereksinim alanı uzmanı, YZ/yardımcı teknoloji uzmanı ve işitme grubunda TİD tercümanı eksikliği; kopya rehber metinleri.",
+      "guardrail": "Kişiye özgü RACI görev tanımları yaz; en az bir özel eğitim uzmanı ve YZ uzmanı ekle, tüm ARBİS özgeçmişlerini güncelle."
+    },
+    {
+      "id": "ALARM-5",
+      "title": "Soyut Yaygın Etki ve Aile/Vasi Rolü Belirsizliği",
+      "risk": "Ailelerin katılımcı mı vasi mi olduğunun belirsizliği; dijital yaygınlaştırmanın takvimsiz bırakılması.",
+      "guardrail": "Vasi rolü (+1 ek puan koruması) vs. katılımcı rolü kararını netleştir; kanal-içerik-sıklık-gösterge tablosu sun."
+    },
+    {
+      "id": "ALARM-6",
+      "title": "7 Ay Takvim, Cihaz Envanteri, Bütçe ve Etik/KVKK Zafiyeti",
+      "risk": "Takvimin 7 ayı aşması, cihaz/yedek oranının yazılmaması, kişisel hesap açtırma ve Etik Kurul/ÜYZ Rehberi atfı eksikliği.",
+      "guardrail": "Max 7 ay + min 4 gün kuralına uy; 1:1 cihaz + %15 yedek envanteri, demo hesap politikası, KVKK ve ÜYZ Rehberi (2026) atfını ekle."
+    }
+  ],
+  "ai_tool_suitability_matrix": [
+    {
+      "group": "Görme Yetersizliği",
+      "recommended_tools": [
+        "Envision AI (Türkçe OCR, el yazısı, nesne tanıma)",
+        "Be My AI (anlık fotoğraf betimleme)",
+        "Seeing AI (çok amaçlı ücretsiz betimleme)",
+        "TalkBack / VoiceOver (yerleşik ekran okuyucu)"
+      ],
+      "avoid_or_caution": [
+        "Lazarillo (YZ değil; yerel harita sınırlılığı)"
+      ]
+    },
+    {
+      "group": "İşitme Yetersizliği",
+      "recommended_tools": [
+        "Google Live Transcribe (çevrimdışı Türkçe dil paketi)",
+        "OpenAI Whisper (yerel/çevrimdışı yüksek doğruluklu Türkçe STT)",
+        "Ses Bildirimleri (yerleşik Android/iOS)"
+      ],
+      "avoid_or_caution": [
+        "Signapse / SignSchool (TİD değil, ASL/BSL)",
+        "Otter.ai (Türkçe transkripsiyon sınırlılığı)",
+        "Nagish (ABD odaklı)"
+      ]
+    },
+    {
+      "group": "Zihin Yetersizliği & ÖÖG",
+      "recommended_tools": [
+        "Microsoft Immersive Reader (heceleme, resimli sözlük, satır odaklama)",
+        "Eğitmen kontrollü 'Kolay Okur' YZ komut şablonları",
+        "Sesli okuma/dikte erişilebilirlik araçları"
+      ],
+      "avoid_or_caution": [
+        "Co:Writer / Read&Write / Inspiration Maps (ücretli/İngilizce)",
+        "Ham ChatGPT/Gemini kişisel hesap açtırma (yaş/KVKK riski)",
+        "LetMeTalk / Microsoft To Do (YZ değil, yardımcı araç)"
+      ]
+    },
+    {
+      "group": "Otizm Spektrum Bozukluğu (OSB)",
+      "recommended_tools": [
+        "Google Teachable Machine (nesne/duygu/hareket modelleme)",
+        "Görsel zamanlayıcı & duyusal düzenleme araçları",
+        "Ebeveyn/öğretmen için kontrollü sosyal öykü YZ şablonları"
+      ],
+      "avoid_or_caution": [
+        "Otsimo / AutiSpark (okul öncesi odaklı, 14–18 yaşta çocuksu kalabilir; abonelik sınırı)"
+      ]
+    }
+  ],
+  "user_benchmark_profile": {
+    "previous_project_code": "126B232",
+    "previous_title": "Özel Gereksinimli Bireyler İçin Yapay Zeka Destekli Bağımsız Yaşam Becerileri Kampı Projesi",
+    "target_groups_focus": [
+      "Görme Yetersizliği",
+      "İşitme Yetersizliği",
+      "Otizm Spektrum Bozukluğu (OSB)",
+      "Zihin Yetersizliği"
+    ],
+    "key_differentiator_goal": "Tekil bir engel grubu veya yalnızca öğretmen eğitimi yerine, ücretsiz/Türkçe erişilebilir yapay zekâ araçlarını UDL 3.0 ve kanıta dayalı yöntemlerle gerçek yaşam görevlerine transfer eden, 2026 mevzuatına (%100 4+ gün, max 7 ay, KVKK/ÜYZ uyumlu) tam oturan özgün model.",
+    "previously_cited_extra_ai_projects": [
+      {
+        "code": "125B579",
+        "title": "Sessiz Mucitler – Yapay Zekâ",
+        "note": "İşitme engelli öğrencilere yönelik YZ eğitimi (önceki başvuruda incelenen ek referans)."
+      },
+      {
+        "code": "124B115",
+        "title": "Akıllı Köprüler: Engelleri Aşan Yapay Zekâ Destekli Bilim ve Matematik Dünyası",
+        "note": "Kapsayıcı STEM + YZ temalı proje (önceki başvuruda incelenen ek referans)."
+      }
+    ]
+  }
+}
