@@ -198,8 +198,8 @@
       "Etkileşimli Uygulama Atölyesi"
     ],
     "summary_and_outputs": "24–28 Eki 2022'de OSB'li çocukların sosyal becerilerine yönelik disiplinlerarası kanıta dayalı uygulama modeli ve akademik çalışma.",
-    "is_recurring_series": false,
-    "series_name": null,
+    "is_recurring_series": true,
+    "series_name": "OSB Sosyal Becerilerinin Geliştirilmesinde Etkili Uygulamalar (1–2)",
     "has_academic_publication": true,
     "publication_note": "ResearchGate Akademik Yayın (OSB Disiplinlerarası Sosyal Beceri Modeli)",
     "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
@@ -1085,8 +1085,8 @@
       "Yaratıcı Drama, Tiyatro, Sanat & Masal"
     ],
     "summary_and_outputs": "Özel gereksinimli bireylerin sosyal dışlanmasını azaltmaya dönük disiplinlerarası bilim ve sanat atölyeleri.",
-    "is_recurring_series": false,
-    "series_name": null,
+    "is_recurring_series": true,
+    "series_name": "Ötekileşmiyorum Bilim ve Sanatla Özgürleşiyorum (1–2)",
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
@@ -2018,8 +2018,8 @@
     "title": "Özel Çocuklarla Doğada Engelsiz Bilim",
     "lead_and_institution": "Osman Kaynar — Yüksel Bahadır Alaylı BİLSEM",
     "institution_type": "BİLSEM",
-    "city": "Belirtilmemiş",
-    "region": "Belirtilmemiş / Türkiye Geneli",
+    "city": "Konya",
+    "region": "İç Anadolu",
     "call_area": "Doğa Bilimleri",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim"
@@ -2039,8 +2039,8 @@
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
     ],
     "summary_and_outputs": "BİLSEM yürütücülüğünde özel gereksinimli öğrencilerle doğa ve bilim atölyeleri.",
-    "is_recurring_series": false,
-    "series_name": null,
+    "is_recurring_series": true,
+    "series_name": "Özel Çocuklarla Doğada Engelsiz Bilim (1–2)",
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
@@ -4145,8 +4145,8 @@
       "Eğitsel Oyun, Oyunlaştırma & İstasyon"
     ],
     "summary_and_outputs": "28–30 Kas 2024'te 3–14 yaş işitme kayıplı çocuklarla çalışan öğretmenlere çalışma belleği, ketleyici kontrol ve bilişsel esneklik oyunları eğitimi.",
-    "is_recurring_series": false,
-    "series_name": null,
+    "is_recurring_series": true,
+    "series_name": "İşitme Kayıplı Çocukların Yürütücü İşlevlerinin Desteklenmesi (1–2)",
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
@@ -4235,8 +4235,7 @@
     "ai_role": null,
     "disability_groups": [
       "Zihin Yetersizliği",
-      "Otizm Spektrum Bozukluğu (OSB)",
-      "Görme Yetersizliği"
+      "Otizm Spektrum Bozukluğu (OSB)"
     ],
     "group_structure": "Çoklu Engel Grubu (Paralel/Karma)",
     "stakeholders": [
@@ -4249,8 +4248,8 @@
       "Eğitsel Oyun, Oyunlaştırma & İstasyon"
     ],
     "summary_and_outputs": "12 OSB ve 12 zihinsel yetersizlik tanılı öğrenciye hobi bahçesi, geri dönüşüm, psikoeğitim ve deprem bilinci oyun atölyeleri.",
-    "is_recurring_series": false,
-    "series_name": null,
+    "is_recurring_series": true,
+    "series_name": "Kimseyi Görmedin Sen, Bizden Daha Özel (I–II)",
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
@@ -7821,59 +7820,6 @@
       }
     ],
     "id": "T4008-143"
-  },
-  {
-    "call_period": "3. Çağrı (2024/1)",
-    "call_year": 2024,
-    "project_code": null,
-    "title": "Özel Gereksinimli Öğrenciler İçin Doğa Temelli Uygulamalar",
-    "lead_and_institution": "Ardahan Ü.",
-    "institution_type": "Üniversite",
-    "city": "Ardahan",
-    "region": "Doğu Anadolu",
-    "call_area": "Doğa Bilimleri",
-    "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim"
-    ],
-    "is_ai_focused": false,
-    "ai_role": null,
-    "disability_groups": [
-      "Genel / Çoklu Özel Gereksinim"
-    ],
-    "group_structure": "Genel / Karma Özel Gereksinim",
-    "stakeholders": [
-      "Özel Gereksinimli Bireyler"
-    ],
-    "only_special_needs_bonus_potential": true,
-    "family_model": "Aile Katılımı Yok / Dolaylı",
-    "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
-    ],
-    "summary_and_outputs": "Eylül 2025'te Ardahan Üniversitesi ev sahipliğinde özel gereksinimli öğrencilere doğa temelli kapsayıcı atölyeler.",
-    "is_recurring_series": false,
-    "series_name": null,
-    "has_academic_publication": false,
-    "publication_note": null,
-    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
-    "similarity_reasons": [],
-    "urls": [
-      {
-        "label": "Ardahan Ü. Proje Haberi",
-        "url": "https://www.ardahan.edu.tr/Home/Haber/391/tubitak-4008-projesi-basariyla-tamamlandi-ozel-gereksinimli-ogrenciler-icin-doga-temelli-uygulamalar",
-        "type": "Kurumsal / Üniversite Sayfası"
-      },
-      {
-        "label": "Ardahan Haber",
-        "url": "https://www.ardahanhaber.com.tr/tubitak-destekli-proje-ardahan-universitesinde-hayata-gecti/55978",
-        "type": "Haber / Duyuru"
-      },
-      {
-        "label": "TÜBİTAK 4008 Resmî Proje Arşivi (Filtreleme)",
-        "url": "https://4000.tubitak.gov.tr/arsiv",
-        "type": "TÜBİTAK 4008 Portalı / Arşiv"
-      }
-    ],
-    "id": "T4008-144"
   },
   {
     "call_period": "3. Çağrı (2024/1)",
@@ -11699,38 +11645,34 @@
     "id": "T4008-215"
   },
   {
+    "id": "T4008-216",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B164",
-    "title": "`Hareketin Farkındayım? Down Sendromlu Çocuklarda Fiziksel Aktivite Olarak Yoga Duruşları Uygulanmasının Fiziksel Performansa Etkisi",
+    "title": "Hareketin Farkındayım: Down Sendromlu Çocuklarda Fiziksel Aktivite Olarak Yoga Duruşları Uygulanmasının Fiziksel Performansa Etkisi",
     "lead_and_institution": "SENEM GÜNER — ANKARA Ü. SAĞLIK BİLİMLERİ F.",
     "institution_type": "Üniversite",
     "city": "Ankara",
     "region": "İç Anadolu",
     "call_area": "Tıbbi Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sağlık, Rehabilitasyon, Beslenme & Spor"
     ],
     "is_ai_focused": false,
     "ai_role": null,
     "disability_groups": [
-      "Zihin Yetersizliği",
-      "Çoklu / Nadir Yetersizlik & Hastalıklar"
+      "Zihin Yetersizliği"
     ],
-    "group_structure": "Çoklu Engel Grubu (Paralel/Karma)",
+    "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
       "Özel Gereksinimli Bireyler"
     ],
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
       "Klinik / Terapötik Müdahale & Spor/Hareket"
     ],
-    "summary_and_outputs": "Down sendromlu (DS) özel gereksinimli çocuklarda sıklıkla motor gelişimde gecikmeler görülür, bu nedenle fiziksel aktiviteye katılımı artırmaya teşvik eden ek uygulamalara sürekli ihtiyaç duyulur. Yoganın uygulanması ve entegrasyonu, DS'lu çocukların motor gelişimlerini artırmak amacıyla katılımını sağlamak için kullanılabilir. Araştırmalar göre yoganın küçük çocuklar için olumlu fizyolojik yararları olduğu ve çocukların kaba motor gelişiminde yardımcı olabileceğini belirtmiştir. Yoganın diğer olası faydaları arasında daha düşük stres ve kan basıncı, gelişmiş kardiyovasküler sağlık ve artan olumlu davranışlar sayılabilir. Yoga çocukların g...",
+    "summary_and_outputs": "10 Down sendromlu çocuğa 10 hafta (haftada 2×30 dk) görsel kart ve tablet destekli uyarlanmış yoga ve nefes egzersizleri; Gyko kinematik denge cihazı ile Timed Up and Go / yürüme ön–son performans ölçümü.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -11743,14 +11685,14 @@
         "url": "https://4000.tubitak.gov.tr/4008/124b164",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-216"
+    ]
   },
   {
+    "id": "T4008-217",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B196",
-    "title": "\"Toplumsal Katilim Ve Özsaygi: Tarimsal Eğitim Yoluyla Güçlenme\"",
+    "title": "Toplumsal Katılım ve Özsaygı: Tarımsal Eğitim Yoluyla Güçlenme",
     "lead_and_institution": "UMMUHAN AKKEYİK — MALKOÇOĞLU ORTAOKULU",
     "institution_type": "Özel Eğitim / Resmî Okul",
     "city": "Uşak",
@@ -11775,9 +11717,11 @@
     "only_special_needs_bonus_potential": false,
     "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "(01.06.2024 – 11.04.2025) MEB 2023 strateji planında, özel eğitime ihtiyacı olan öğrencilere yönelik hizmetlerin kalitesinin artırılmasını amaçlanmaktadır. MEB 2023 Strateji planı, MEB Toplumsal Uyum Becerileri öğretim programının hedefleri çerçevesinde projemizin: A)Amacı: Malkoçoğlu İlkokulu ve Malkoçoğlu Ortaokulu'nda öğrenim gören hafif düzeyde zihinsel yetersizliği bulunan 59 bireyin, kendilerine olan güvenlerini artırarak toplumsal katılımın sağlanması. B) Kapsamı ve Hedef Kitlesi 1) Projenin İçeriği: Okulumuzda bulunan serada özel eğitim öğrencilerinin domates, biber ve salatalık üretimini gerçekleştirmesi, ortaya çıkan ürünlerin to...",
+    "summary_and_outputs": "01.06.2024–11.04.2025'te 59 hafif zihinsel engelli öğrenci, velileri ve öğretmenlerle okul serasında sebze üretimi, Uşak Belediyesi standında sergileme ile Padlet/PubHTML5 ve mobil uygulama destekli tarımsal dijitalleşme.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -11790,19 +11734,19 @@
         "url": "https://4000.tubitak.gov.tr/4008/124b196",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-217"
+    ]
   },
   {
+    "id": "T4008-218",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B205",
-    "title": "Su Kadar Özel Öğrencilerin Su Okuryazarliği",
+    "title": "Su Kadar Özel Öğrencilerin Su Okuryazarlığı",
     "lead_and_institution": "ŞAHİKA YILDIZ — ANTALYA İL MİLLİ EĞİTİM MÜDÜRLÜĞÜ",
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "Antalya",
     "region": "Akdeniz",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Doğa Bilimleri",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik"
@@ -11819,11 +11763,12 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "(07.10.2024 – 15.10.2024) Bu projenin amacı öğrenme güçlüğü olan öğrencilere su okuryazarlığını kazandırmak, temel bilimsel süreç becerilerini geliştirmektir. Etkinlik sürecinde yapılacak grup çalışmalarında farklı okullardan gelen öğrencilerin birbiri ile tanışması, grup çalışması yaparak etkinliklere katılımı ile sosyal becerilerin gelişmesini sağlamak da projenin amaçları arasında yer almaktadır. Projenin kapsamı öğrenme güçlüğü, su bilgisi, su kaynakları bilgisi, su kullanım bilgisi, su sorunları bilgisi ile öğrendiği bilgileri davranışlarına yansıtma başlıklarından oluşan su okuryazarlığı ve temel bilimsel süreç becerilerinden oluşmak...",
-    "is_recurring_series": false,
-    "series_name": null,
+    "summary_and_outputs": "07–15 Eki 2024'te 3 okuldan 15 ÖÖG'li 5.–6. sınıf öğrencisiyle 15 etkinlik ve 2 saha gezisi; su okuryazarlığı çizimleri, yarı yapılandırılmış görüşme ve 22 soruluk Bilimsel Süreç Değerlendirme ön–son testi.",
+    "is_recurring_series": true,
+    "series_name": "Su Kadar Özel Öğrencilerin Su Okuryazarlığı (1–2)",
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
@@ -11834,22 +11779,22 @@
         "url": "https://4000.tubitak.gov.tr/4008/124b205",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-218"
+    ]
   },
   {
+    "id": "T4008-219",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B208",
-    "title": "Kuramdan Uygulamaya: Özel Gereksinimli Çocuklar İçin Kapsayici Kütüphaneler",
+    "title": "Kuramdan Uygulamaya: Özel Gereksinimli Çocuklar İçin Kapsayıcı Kütüphaneler",
     "lead_and_institution": "YASEMİN ERGENEKON — ANADOLU Ü. EĞİTİM F. ÖZEL EĞİTİM B.",
     "institution_type": "Üniversite",
-    "city": "Belirtilmemiş",
-    "region": "Belirtilmemiş / Türkiye Geneli",
+    "city": "Eskişehir",
+    "region": "İç Anadolu",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -11858,47 +11803,46 @@
     ],
     "group_structure": "Genel / Karma Özel Gereksinim",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
       "Profesyoneller / Kamu & İşveren"
     ],
     "only_special_needs_bonus_potential": false,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Etkileşimli Uygulama Atölyesi"
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Uygulamalı Atölye & Çalıştay",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
     ],
-    "summary_and_outputs": "(01.07.2024 – 01.10.2024) a) Projenin amacı Bu projenin amacı, kütüphane personelinin özel gereksinimli çocuklara kapsayıcı kütüphane hizmetleri planlama ve sunma konusundaki bilgi ve becerilerinin desteklenmesidir. Bu amaç doğrultusunda kütüphane personelinin gereksinimlerine ve alanyazına dayalı olarak hazırlanan eğitim paketinin sunulması yoluyla, kütüphane personelinin özel gereksinimli çocuklara kapsayıcı kütüphane hizmeti sunma konusundaki bilgi ve beceri düzeyinin desteklenmesine yönelik etkinlikler gerçekleştirilecektir. b) Projenin kapsamı ve hedef kitlesi Projenin hedef kitlesi, Kültür ve Turizm Bakanlığı Kütüphaneler ve Yayımlar...",
+    "summary_and_outputs": "01.07–01.10.2024'te Kültür ve Turizm Bakanlığı halk ve çocuk kütüphanesi personeline kapsayıcı hizmet eğitimi; seminer, etkileşimli kitap okuma, yaratıcı drama, saha gezisi ve odak grup değerlendirmesi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (124B208)",
         "url": "https://4000.tubitak.gov.tr/4008/124b208",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-219"
+    ]
   },
   {
+    "id": "T4008-220",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B337",
-    "title": "Adölesan Dönemdeki Özel Gereksinimli Bireylere Ve Ailelerine Yaz Tatiline Yönelik Aktif Yaşam Stratejileri: Hareket Et, Dene, Öğren, Eğlen",
+    "title": "Adölesan Dönemdeki Özel Gereksinimli Bireylere ve Ailelerine Yaz Tatiline Yönelik Aktif Yaşam Stratejileri: Hareket Et, Dene, Öğren, Eğlen",
     "lead_and_institution": "SEVİM ACARÖZ CANDAN — ORDU Ü. SAĞLIK BİLİMLERİ F. FİZYOTERAPİ VE REHABİLİTASYON B.",
     "institution_type": "Üniversite",
     "city": "Ordu",
     "region": "Karadeniz",
     "call_area": "Tıbbi Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
       "Öğretmen, Aile/Vasi & Akran Ekosistemi",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Doğa, Ekoterapi, Tarım & İklim",
+      "Sanat, Drama, Tiyatro & Kültürel Miras"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -11916,26 +11860,30 @@
     "only_special_needs_bonus_potential": false,
     "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
     "implementation_methods": [
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
-      "Klinik / Terapötik Müdahale & Spor/Hareket"
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "Adölesan dönemdeki özel gereksinimli bireylerde boş zaman aktivitelerine katılım bireylerin fiziksel, sosyal ve mental sağlığı açısından oldukça önemlidir. Eğitim öğretimin devam ettiği süreçte okula giden özel gereksinimli adölesanlarda fiziksel aktivite seviyeleri göreceli olarak yüksek olsa da özellikle haftasonları ve tatillerde ekran süresine bağlı sedanter davranış görülme oranı artmaktadır. Bu nedenle yaz tatili gibi 3 ay süreli uzun tatillerde özel gereksinimli bireylerin ve ebeveynlerinin sedanter davranış eğilimini kırarak onları aktif ve sosyal yaşama dahil edebilecek programlara ihtiyaç vardır. Projenin temel amacı adölesan dön...",
+    "summary_and_outputs": "03–07 Haz 2024'te 12–18 yaş 15 özel gereksinimli adölesan (zihin, OSB, görme, fiziksel) ve 15 ebeveyne sedanter yaşamı kırmaya yönelik 5 günlük egzersiz, yoga, ritim, drama, bahçecilik ve STEAM kampı.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
-    "similarity_reasons": [],
+    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
+    "similarity_reasons": [
+      "Çoklu engel grubu (4 tanı) + 12–18 yaş adölesan + ebeveyn katılım kurgusu"
+    ],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (124B337)",
         "url": "https://4000.tubitak.gov.tr/4008/124b337",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-220"
+    ]
   },
   {
+    "id": "T4008-221",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B349",
@@ -11947,8 +11895,7 @@
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -11964,25 +11911,23 @@
     "implementation_methods": [
       "Yaratıcı Drama, Tiyatro, Sanat & Masal"
     ],
-    "summary_and_outputs": "(15.10.2024 – 10.01.2025) Bu projenin amacı hafif düzeyde zihinsel yetersizliği bulunan öğrencilerin kapsayıcı eğitim temelinde sanatla sosyalleşmeleri, kendini ifade edebilmesi, çok yönlü becerilerini geliştirebilmeleri, faaliyetler esnasında ve sonrasında öznel mutluluk düzeylerinin, özgüvenlerinin ve bağımsız yaşam becerilerinin artmasını sağlamaktır. Bu projenin yürütücü kurumu Arnavutköy İlçe Milli Eğitim Müdürlüğüdür. Projenin hedef kitlesini İstanbul ili, Arnavutköy ilçesinde öğrenim gören hafif zihinsel engelli anaokulu ve lise kademesindeki özel gereksinimli 20 öğrenci (10 Okul Öncesi-10 Lise Öğrencisi) oluşturmaktadır. Projenin a...",
+    "summary_and_outputs": "15.10.2024–10.01.2025'te Arnavutköy'de 20 hafif zihinsel engelli öğrenciye (10 anaokulu + 10 lise) özgüven, kendini ifade ve sosyal uyum odaklı 8 resim ve müzik atölyesi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (124B349)",
         "url": "https://4000.tubitak.gov.tr/4008/124b349",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-221"
+    ]
   },
   {
+    "id": "T4008-222",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B365",
@@ -11995,8 +11940,8 @@
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12014,9 +11959,10 @@
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
-      "Klinik / Terapötik Müdahale & Spor/Hareket"
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "Bu projenin amacı zihinsel yetersizliği olan öğrencileri, özel eğitim öğretmenlerini ve özel eğitim öğretmen adaylarını uzman eğitmenlerle bir araya getirerek, 8 farklı temada etkinliklerin yer aldığı uygulamalı bir bilim okulu projesi gerçekleştirmektir. Hafif derecede zihinsel yetersizliği olan 20 lise öğrencisi, 5 özel eğitim öğretmeni ve 10 özel eğitim öğretmen adayının hedef kitlede birlikte yer alacağı bu projede doğada, laboratuvarlarda, atölyelerde, spor salonlarında ve müzelerde etkinlikler gerçekleştirilecektir. 5 gün sürecek projede bilim, sanat, spor, doğa, yaratıcı drama, okul dışı öğrenme, tasarım ve performans sanatlarını ka...",
+    "summary_and_outputs": "03–07 Haz 2024'te 20 hafif zihinsel engelli lise öğrencisi, 5 özel eğitim öğretmeni ve 10 öğretmen adayına 8 temada (bilim, sanat, spor, doğa, drama, tasarım) 25 okul dışı ve laboratuvar etkinliği.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -12029,10 +11975,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/124b365",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-222"
+    ]
   },
   {
+    "id": "T4008-223",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B367",
@@ -12041,11 +11987,11 @@
     "institution_type": "Üniversite",
     "city": "Mardin",
     "region": "Güneydoğu Anadolu",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Tıbbi Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12054,30 +12000,34 @@
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler"
+      "Özel Gereksinimli Bireyler",
+      "Ebeveyn / Vasi / Bakım Veren"
     ],
-    "only_special_needs_bonus_potential": true,
-    "family_model": "Aile Katılımı Yok / Dolaylı",
+    "only_special_needs_bonus_potential": false,
+    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
     "implementation_methods": [
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "a) Amaç: Bu proje ile 10-18 yaş aralığındaki Down sendromlu kız çocukları ve bakım vericilerine menstrual hijyen eğitiminin verilmesi amaçlanmaktadır. b) Kapsam ve Hedef Kitle: Down sendromlu kız çocukları, hastalıklarını karakterize eden bilişsel ve davranışsal gelişimdeki gecikmelerden dolayı ergenlik döneminde meydana gelen fiziksel değişiklikleri anlamakta ve kabullenmekte zorlanırlar. Bu nedenle menstrual döngüleri ve ihtiyaçları ile ilgili semptomları ifade etmekte güçlük çekmektedirler. Projenin hitap ettiği hedef kitle ilk etapta Down sendromlu kız çocukları olarak planlanmıştır. Ancak ilgili literatür incelendiğinde bu kız çocukla...",
+    "summary_and_outputs": "10–18 yaş 15 Down sendromlu kız çocuğu ve 15 bakım vericisine menstrual hijyen öz bakım eğitim modülü; ön–son test ve 15., 30., 60. günlerde bakım verici eşliğinde kalıcılık değerlendirmesi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
-    "similarity_reasons": [],
+    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
+    "similarity_reasons": [
+      "Bağımsız öz bakım becerisi + 15/30/60. gün kalıcılık izlemi"
+    ],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (124B367)",
         "url": "https://4000.tubitak.gov.tr/4008/124b367",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-223"
+    ]
   },
   {
+    "id": "T4008-224",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B500",
@@ -12095,9 +12045,10 @@
     "is_ai_focused": false,
     "ai_role": null,
     "disability_groups": [
+      "Özel Öğrenme Güçlüğü (ÖÖG)",
       "Otizm Spektrum Bozukluğu (OSB)"
     ],
-    "group_structure": "Tek Engel Grubu Odaklı",
+    "group_structure": "Çoklu Engel Grubu (Paralel/Karma)",
     "stakeholders": [
       "Özel Gereksinimli Bireyler",
       "Ebeveyn / Vasi / Bakım Veren"
@@ -12106,11 +12057,12 @@
     "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
     ],
-    "summary_and_outputs": "(20.05.2024 – 30.05.2024) Birincisi başarılı bir şekilde gerçekleştirilen projenin amacı; okul dışı öğrenme ortamlarında ve doğada yansıtıcı bilim öğretimi destekli etkinlikler kullanarak disiplinler arası yaklaşımla özel gereksinimli bireylerin bilimsel olguları fark etmelerini sağlamak, merak duygularını geliştirmek, araştırma, sorgulama ve öğrenme isteklerini teşvik etmek, bilişsel, sosyal, görsel ve motor becerilerinin geliştirmesine katkıda bulunmaktır. Bununla birlikte özel gereksinimli bireylerin bağımsız ve aktif yaşamı destekleyen fiziksel ve sosyal ortamlara katılımını teşvik etmektir. Projenin hedef kitlesini Konya merkezdeki or...",
-    "is_recurring_series": false,
-    "series_name": null,
+    "summary_and_outputs": "02–07 Eyl 2024'te Konya'da 15 ÖÖG/özel gereksinimli 6.–7. sınıf öğrencisi ve velilerine eş zamanlı ortak ve ayrı oturumlarla yansıtıcı doğa bilimi, arkeoloji, sanat ve oyun atölyeleri (122B900 devamı).",
+    "is_recurring_series": true,
+    "series_name": "Özel Çocuklarla Doğada Engelsiz Bilim (1–2)",
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
@@ -12121,10 +12073,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/124b500",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-224"
+    ]
   },
   {
+    "id": "T4008-225",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B506",
@@ -12133,12 +12085,12 @@
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "İzmir",
     "region": "Ege",
-    "call_area": "Tıbbi Bilimler",
+    "call_area": "Doğa Bilimleri",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Sanat, Drama, Tiyatro & Kültürel Miras",
+      "Doğa, Ekoterapi, Tarım & İklim",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
+      "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Sağlık, Rehabilitasyon, Beslenme & Spor"
     ],
     "is_ai_focused": false,
@@ -12154,18 +12106,18 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "STEM/STEAM, Deney & Mühendislik Tasarımı",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
-      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "(16.09.2024 – 04.10.2024) Projemiz görme engelli öğrencilerin bireysel ihtiyaçları dikkate alınarak tasarlanmış Matematik ve Zeka Oyunları, Doğa ve Çevre, Kültür ve Miras, Uzay ve Bilim, Sağlıklı Beslenme temalarına yönelik okul dışı öğrenme deneyimlerinden oluşmaktadır. Projemiz 5 er günlük ve her gün farklı yerde gerçekleşecek etkinlikler halinde 3 grup ile gerçekleştirilecek olup 15 gün sürecektir. Projemizin hedef kitlesi İzmir ilinde bulunan Aşık Veysel Görme Engelliler Ortaokulu'nda öğrenim gören öğrencilerin tamamıdır. Aşık Veysel Görme Engelliler Ortaokulu, İzmir ilinin uzak ve yakın ilçeleri ile ülkemizin farklı şehirlerinden gele...",
+    "summary_and_outputs": "16 Eyl–04 Eki 2024'te Bornova Âşık Veysel Görme Engelliler Ortaokulu öğrencileriyle 3 grup hâlinde 15 günlük okul dışı bilim, matematik/zekâ oyunları, doğa, uzay ve bağımsız hareket programı; FeTeMM ön–son testi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Görme engelli öğrencilerde bağımsız hareket ve Genişletilmiş Çekirdek Müfredat gözlemi"
     ],
     "urls": [
       {
@@ -12173,14 +12125,14 @@
         "url": "https://4000.tubitak.gov.tr/4008/124b506",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-225"
+    ]
   },
   {
+    "id": "T4008-226",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B567",
-    "title": "Doğal Terapi: Özel Gereksinimli Çocuklar İçin Doğa Tabanlı Eğitim Ve Etkinlikler",
+    "title": "Doğal Terapi: Özel Gereksinimli Çocuklar İçin Doğa Tabanlı Eğitim ve Etkinlikler",
     "lead_and_institution": "NACİ UFUK YÜKSEKLİ — SİİRT İL MİLLİ EĞİTİM MÜDÜRLÜĞÜ",
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "Siirt",
@@ -12188,8 +12140,8 @@
     "call_area": "Doğa Bilimleri",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12204,62 +12156,9 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "STEM/STEAM, Deney & Mühendislik Tasarımı",
-      "Klinik / Terapötik Müdahale & Spor/Hareket"
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "(02.09.2024 – 23.09.2024) Projenin amacı: Özel gereksinimli bireylerin fiziksel, bilişsel, duygusal ve sosyal becerilerini geliştirerek onların toplum içinde daha aktif ve bağımsız roller alabilmelerini sağlamaktır. Özel gereksinimli bireylerin temel akademik, günlük yaşam ve iş becerileri üzerinde çalışılacak, ayrıca onların merak, araştırma ve sorgulama yeteneklerinin teşvik edilmesi amaçlanmaktadır. Eğitimler, katılımcıların bağımsız yaşam becerileri ve kişisel gelişimlerine de destek olacak şekilde tasarlanmıştır. Ayrıca özel gereksinimli bireylerin akademik becerilerini, sosyal etkileşim ve duygusal düzenleme becerilerini geliştirerek...",
-    "is_recurring_series": false,
-    "series_name": null,
-    "has_academic_publication": false,
-    "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
-    "urls": [
-      {
-        "label": "TÜBİTAK 4008 Proje Kartı (124B567)",
-        "url": "https://4000.tubitak.gov.tr/4008/124b567",
-        "type": "TÜBİTAK Proje Kartı"
-      }
-    ],
-    "id": "T4008-226"
-  },
-  {
-    "call_period": "3. Çağrı (2024/1)",
-    "call_year": 2024,
-    "project_code": "125B027",
-    "title": "Paralimpik Sporcu Festivali: Öğren, Bilinçlen, Yeteneğini Keşfet, Sporcularla Oyna",
-    "lead_and_institution": "MİRSAD ALKAN — İSTİNYE Ü. SAĞLIK BİLİMLERİ F. FİZYOTERAPİ VE REHABİLİTASYON B.",
-    "institution_type": "Üniversite",
-    "city": "Belirtilmemiş",
-    "region": "Belirtilmemiş / Türkiye Geneli",
-    "call_area": "Tıbbi Bilimler",
-    "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
-    ],
-    "is_ai_focused": false,
-    "ai_role": null,
-    "disability_groups": [
-      "Genel / Çoklu Özel Gereksinim"
-    ],
-    "group_structure": "Genel / Karma Özel Gereksinim",
-    "stakeholders": [
-      "Özel Gereksinimli Bireyler",
-      "Ebeveyn / Vasi / Bakım Veren"
-    ],
-    "only_special_needs_bonus_potential": false,
-    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
-    "implementation_methods": [
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
-      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
-      "Klinik / Terapötik Müdahale & Spor/Hareket"
-    ],
-    "summary_and_outputs": "(23.10.2025 – 23.10.2025) Engelli bireylerin sosyal hayata katılımı, fiziksel aktiviteye erişimi ve sportif faaliyetlerde yer alması, yaşam kalitesini artırmak adına büyük önem taşımaktadır. Ancak, bu bireyler sıklıkla fiziksel ve sosyal engellerle karşılaşmakta ve toplumdan izole olabilmektedir. Projenin amacı, engelli bireylerin fiziksel aktiviteye katılımını artırmayı, paralimpik sporlara olan ilgiyi teşvik etmeyi ve sosyal kapsayıcılığı güçlendirmek ve fırsat eşitliği temelinde aile ve yakın çevresiyle rekreasyonel aktivitelere katılımını artırtmaktır. Ek olarak, paralimpik branşlarda yetenekli olan bireylerin cesaretlendirilmesi hedef...",
+    "summary_and_outputs": "02–23 Eyl 2024'te Siirt merkezden 20 hafif zihinsel engelli lise öğrencisiyle Tillo Tabiat Parkı ve Kalesi'nde 4 pilot oturumlu doğa temelli gökyüzü gözlemi, endemik bitki, geri dönüşüm ve günlük yaşam etkinlikleri.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -12270,14 +12169,64 @@
     ],
     "urls": [
       {
+        "label": "TÜBİTAK 4008 Proje Kartı (124B567)",
+        "url": "https://4000.tubitak.gov.tr/4008/124b567",
+        "type": "TÜBİTAK Proje Kartı"
+      }
+    ]
+  },
+  {
+    "id": "T4008-227",
+    "call_period": "3. Çağrı (2024/1)",
+    "call_year": 2024,
+    "project_code": "125B027",
+    "title": "Paralimpik Sporcu Festivali: Öğren, Bilinçlen, Yeteneğini Keşfet, Sporcularla Oyna",
+    "lead_and_institution": "MİRSAD ALKAN — İSTİNYE Ü. SAĞLIK BİLİMLERİ F. FİZYOTERAPİ VE REHABİLİTASYON B.",
+    "institution_type": "Üniversite",
+    "city": "İstanbul",
+    "region": "Marmara",
+    "call_area": "Tıbbi Bilimler",
+    "themes": [
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+    ],
+    "is_ai_focused": false,
+    "ai_role": null,
+    "disability_groups": [
+      "Fiziksel Yetersizlik",
+      "Genel / Çoklu Özel Gereksinim"
+    ],
+    "group_structure": "Genel / Karma Özel Gereksinim",
+    "stakeholders": [
+      "Özel Gereksinimli Bireyler",
+      "Ebeveyn / Vasi / Bakım Veren",
+      "Profesyoneller / Kamu & İşveren"
+    ],
+    "only_special_needs_bonus_potential": false,
+    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
+    "implementation_methods": [
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
+    ],
+    "summary_and_outputs": "İstinye Ü. FTR öncülüğünde engelli bireyler ve bakım verenlerine 4 temalı paralimpik festivali; egzersiz fizyolojisi, VR/AR destekli basketbol-boccia-okçuluk deneyimi ve fizyoterapist branş yönlendirmesi.",
+    "is_recurring_series": false,
+    "series_name": null,
+    "has_academic_publication": false,
+    "publication_note": null,
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
+    "urls": [
+      {
         "label": "TÜBİTAK 4008 Proje Kartı (125B027)",
         "url": "https://4000.tubitak.gov.tr/4008/125b027",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-227"
+    ]
   },
   {
+    "id": "T4008-228",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B043",
@@ -12288,9 +12237,9 @@
     "region": "Marmara",
     "call_area": "Tıbbi Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12304,28 +12253,27 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "STEM/STEAM, Deney & Mühendislik Tasarımı",
-      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj"
+      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj",
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
     ],
-    "summary_and_outputs": "(25.08.2025 – 22.09.2025) Bu proje, otizmli çocuklarda yaygın olarak görülen besin seçiciliğini azaltmayı ve sağlıklı besinleri tüketme isteğini artırmayı amaçlamaktadır. Mutfak ortamında otizmli çocukları uzman personellerle bir araya getirerek, çocukların farklı besinlere olan ilgisini uyandırmak ve tatları deneyimlemelerini sağlamak hedeflenmektedir. Proje, 6-12 yaş aralığında otizm spektrum bozukluğu tanısı almış çocukları kapsamaktadır. Katılımcılar, İstanbul Gedik Üniversitesi Engelsiz Yaşam ve Uygulama Merkezi ile Kartal Belediyesi bünyesinde bulunan besin seçiciliği olan otizmli çocuklar arasından seçilecektir. Bu çalışma, çocuklar...",
+    "summary_and_outputs": "25 Ağu–22 Eyl 2025'te 6–12 yaş OSB'li çocuklarla haftalık 5 mutfak atölyesi, duyusal keşif oyunları, oral-motor fizyoterapi egzersizleri, tadım partisi ve ebeveynlerle evde sürdürülebilir beslenme transferi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (125B043)",
         "url": "https://4000.tubitak.gov.tr/4008/125b043",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-228"
+    ]
   },
   {
+    "id": "T4008-229",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B054",
@@ -12336,9 +12284,9 @@
     "region": "İç Anadolu",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
+      "Sağlık, Rehabilitasyon, Beslenme & Spor"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12353,16 +12301,18 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
-      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
+      "Klinik / Terapötik Müdahale & Spor/Hareket"
     ],
-    "summary_and_outputs": "(12.09.2025 – 31.10.2025) Bu proje, Serebral Palsi (SP) tanılı çocuklara verilen oyun, hareket ve dansa dayalı atölyelerin müzikal becerileri edinimini ortaya koymayı ve bu becerileri geliştirmeyi hedeflemektedir. SP?li bireyler, motor becerilerindeki yetersizlikler ve bilişsel sınırlamalar nedeniyle öğrenme süreçlerinde güçlükler yaşamaktadır. Müzik, onların hem fiziksel hem de duygusal gelişimlerini destekleyecek güçlü bir araçtır. Proje kapsamında Ankara Bilkent Şehir Hastanesi?nde tedavi gören SP tanılı çocuklara 8 hafta boyunca bireysel ve grup çalışmaları planlanmıştır. Bireysel oturumlar ve grup çalışmaları, çocukların sosyal etkile...",
+    "summary_and_outputs": "12 Eyl–31 Eki 2025'te Ankara Bilkent Şehir Hastanesi'nde Serebral Palsili çocuklarla 8 haftalık ritim, dans ve Arduino sensörlü asistif müzik arayüzü atölyeleri; kontrol grupsuz ön–son test ve 2./4. hafta kalıcılık izlemi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Asistif donanım (Arduino/sensör) + kontrol grupsuz ön–son test + 2./4. hafta izleme rubriği"
     ],
     "urls": [
       {
@@ -12370,10 +12320,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b054",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-229"
+    ]
   },
   {
+    "id": "T4008-230",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B057",
@@ -12384,9 +12334,8 @@
     "region": "Doğu Anadolu",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Doğa, Ekoterapi, Tarım & İklim"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12400,16 +12349,18 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
+      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "Akran Aracılı / Tersine Kaynaştırma / Mentörlük"
     ],
-    "summary_and_outputs": "(28.09.2025 – 08.10.2025) Bireylerin zorunlu öğrenim çağını tamamladıktan sonra topluma aktif katılımlarını, bağımsız yaşam becerilerini geliştirmelerini ve iş hayatına dahil olmalarını desteklemek amacıyla, Malatya ilinde hafif ve orta düzeyde zihinsel yetersizliği bulunan 14 özel gereksinimli bireyin yer aldığı bir istihdam projesi hazırlanmıştır. Bu katılımcıların belirlenmesinde amaçlı örneklem yöntemi kullanılmıştır. Çalışılacak grup özel gereksinimli bireylerden oluştuğu için uygun şartları sağlayan katılımcılar gönüllü öğrenci ve öğretmenlerden seçilmiştir. Proje paydaşlarımızdan olan Turgut Özal Özel Eğitim Meslek Okulu ve Ali Kuşç...",
+    "summary_and_outputs": "28 Eyl–08 Eki 2025'te 14 hafif/orta zihinsel engelli gençle 10 günde 8 iş kolunda (tekstil, garsonluk, market, marangozluk, tarım vb.) uygulamalı meslek deneyimi, işveren buluşması ve akran rehberliği.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Bağımsız yaşam ve istihdama geçişte 8 farklı gerçek iş alanı uygulaması"
     ],
     "urls": [
       {
@@ -12417,24 +12368,22 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b057",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-230"
+    ]
   },
   {
+    "id": "T4008-231",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B083",
     "title": "Hafif Düzeyde Zihinsel Yetersizlik Tanılı Bireylerin Ağız Sağlığının İyileştirilmesinde Ebeveyn Eğitiminin Rolü",
     "lead_and_institution": "GÜLÇİN BİLGİN GÖÇMEN — MARMARA Ü. DİŞ HEKİMLİĞİ F. RESTORATİF DİŞ TEDAVİSİ ABD.",
     "institution_type": "Üniversite",
-    "city": "Belirtilmemiş",
-    "region": "Belirtilmemiş / Türkiye Geneli",
+    "city": "İstanbul",
+    "region": "Marmara",
     "call_area": "Tıbbi Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12443,44 +12392,41 @@
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
       "Ebeveyn / Vasi / Bakım Veren"
     ],
     "only_special_needs_bonus_potential": false,
-    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
+    "family_model": "Doğrudan Ebeveyn/Aile Odaklı",
     "implementation_methods": [
-      "Etkileşimli Uygulama Atölyesi"
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "(03.11.2025 – 15.05.2026) Amaç: Bu projenin amacı hafif derecede zihinsel yetersizliği bulunan bireylere bakım sunan ebeveynlere verilecek eğitimlerle ebeveynlerin ağız hijyen uygulamaları konusunda çocuklarını yönlendirmeye teşvik etmek, bu sayede zihinsel yetersizlik tanılı bireylerin ağız hijyenlerini iyileştirmek ve dental tedavi ihtiyaçlarını azaltmaktır. Kapsamı ve hedef kitlesi: Projenin hedef kitlesini hafif derecede zihinsel yetersizliği bulunan bireylere bakım sunan ebeveynler oluşturmaktadır. Yöntemi ve beklenen sonucu: Ataşehir Özel Eğitim Meslek Okulu ve Marmara Üniversitesi Diş Hekimliği Fakültesi ile iş birliğiyle yürütülece...",
+    "summary_and_outputs": "03.11.2025–15.05.2026'da Marmara Ü. Diş Hekimliği F. ve Ataşehir ÖEMO iş birliğiyle ebeveynlere uygulamalı davranış analizi (UDA) temelli ağız hijyeni öğretimi ve saha diş sağlığı değerlendirmesi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (125B083)",
         "url": "https://4000.tubitak.gov.tr/4008/125b083",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-231"
+    ]
   },
   {
+    "id": "T4008-232",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B089",
     "title": "Çifte Dezavantajdan Çifte Güce!",
     "lead_and_institution": "SONAY SERPİL ALPDOĞAN — ATATÜRK Ü.",
     "institution_type": "Üniversite",
-    "city": "Belirtilmemiş",
-    "region": "Belirtilmemiş / Türkiye Geneli",
-    "call_area": "Tıbbi Bilimler",
+    "city": "Erzurum",
+    "region": "Doğu Anadolu",
+    "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Sağlık, Rehabilitasyon, Beslenme & Spor"
     ],
@@ -12496,11 +12442,10 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
       "Klinik / Terapötik Müdahale & Spor/Hareket"
     ],
-    "summary_and_outputs": "(04.10.2025 – 16.11.2025) Zihinsel yetersizliğe sahip kız çocukları hem engelli hem de kadın olmalarından kaynaklanan sosyal dışlanma ve fırsat eşitsizliği gibi sorunlarla karşı karşıya kalmaktadır. Sosyal dışlanma, bireylerde çaresizlik, anlamsızlık, öfke, küçük düşme, üzüntü, utanç, stres, kaygı ve depresyon gibi çeşitli olumsuz psikolojik sorunlar doğurabilmektedir. Sosyal becerilerin geliştirilmesi, bu tür olumsuz durumlarla başa çıkmada etkili bir yöntem olarak öne çıkmaktadır. Proje kapsamında gerçekleştirilecek sanatsal etkinlikler ve sportif faaliyetler ile öncelikle katılımcıların sosyal becerilerinin gelişimi hedeflenmektedir. Bu...",
+    "summary_and_outputs": "04 Eki–16 Kas 2025'te 12–18 yaş 12 zihinsel engelli kız öğrenciye 7 hafta (haftada 2 gün) kil, ebru, monobaskı, fotoğrafçılık, yaratıcı drama ve spor parkuru atölyeleri; SBDÖ ve yaratıcılık testi ile değerlendirme.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -12513,10 +12458,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b089",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-232"
+    ]
   },
   {
+    "id": "T4008-233",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B147",
@@ -12528,7 +12473,6 @@
     "call_area": "Tarımsal Bilimler",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
     ],
     "is_ai_focused": false,
@@ -12544,16 +12488,14 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "STEM/STEAM, Deney & Mühendislik Tasarımı",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
-      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "(02.03.2026 – 06.03.2026) a) Amacı: Bu proje, zihin yetersizliği tanılı özel gereksinimli bireylerin bireysel ve sosyal gelişimlerini desteklemek amacıyla oluşturulmuştur. Projenin temel amacı, katılımcıların organik tarım uygulamaları ile çevreye duyarlılık kazanmaları, günlük yaşam becerilerini geliştirmeleri ve bilimsel düşünce süreçlerini deneyimlemeleridir. Proje, katılımcıların doğayla etkileşimlerini artırarak onların bireysel potansiyellerini keşfetmelerini hedeflemektedir. b) Kapsamı ve Hedef Kitlesi: Proje kapsamında, 5 gün boyunca özel olarak tasarlanmış uygulamalı etkinlikler gerçekleştirilecektir. Katılımcılar, mini sera yapım...",
+    "summary_and_outputs": "02–06 Mar 2026'da 24 zihinsel yetersizliği olan öğrenciye birebir destekle 5 gün boyunca mini sera yapımı, tohum ekimi, kompost hazırlama, doğal bitki koruma ve hasat uygulamaları.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
     "similarity_reasons": [
       "Bağımsız yaşam / günlük yaşam becerisi"
     ],
@@ -12563,21 +12505,22 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b147",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-233"
+    ]
   },
   {
+    "id": "T4008-234",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B154",
-    "title": "Dile Getir: Devlet Himayesindeki Çocukların Dil Ve Konuşma Gelişim İhtiyaçlarının Tespiti Ile Bakım Verenlere Yönelik Bir Destek Eğitimi Programı",
+    "title": "Dile Getir: Devlet Himayesindeki Çocukların Dil ve Konuşma Gelişim İhtiyaçlarının Tespiti ile Bakım Verenlere Yönelik Bir Destek Eğitimi Programı",
     "lead_and_institution": "DİLBER KAÇAR KÜTÜKÇÜ — BİRUNİ Ü.",
     "institution_type": "Üniversite",
-    "city": "Belirtilmemiş",
-    "region": "Belirtilmemiş / Türkiye Geneli",
-    "call_area": "Sosyal ve Beşeri Bilimler",
+    "city": "İstanbul",
+    "region": "Marmara",
+    "call_area": "Tıbbi Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim"
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
+      "Sağlık, Rehabilitasyon, Beslenme & Spor"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12586,16 +12529,16 @@
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
       "Ebeveyn / Vasi / Bakım Veren",
       "Profesyoneller / Kamu & İşveren"
     ],
     "only_special_needs_bonus_potential": false,
-    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
+    "family_model": "Doğrudan Ebeveyn/Aile Odaklı",
     "implementation_methods": [
-      "Klinik / Terapötik Müdahale & Spor/Hareket"
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "(14.10.2025 – 31.03.2026) Bu proje, çocuk evlerinde kalan çocukların dil ve konuşma becerilerine yönelik ihtiyaçlarının belirlenmesini, bakım verenler aracılığıyla uygulanacak bir dil ve konuşma destek programının etkililiğinin değerlendirilmesini ve projenin çıktılarının diğer bakım verenler ile profesyonellere eğitim ve farkındalık faaliyetleri yoluyla yaygınlaştırılmasını hedeflemektedir. Proje dört aşamadan oluşmaktadır: Birinci aşama, Çocuk Evleri'nde çalışan yöneticiler, bakıcılar, psikologlar, çocuk gelişimi uzmanları, sosyal hizmet uzmanları ve dil ve konuşma terapistlerini bir araya getiren bir çalıştay düzenlemeyi kapsamaktadır....",
+    "summary_and_outputs": "14.10.2025–31.03.2026'da Çocuk Evleri bakıcıları ve uzmanlarına 4 aşamalı doğal dil öğretimi programı; MAXQDA odak grup analizi, 10 bakıcıya grup eğitimi, video davranış analizi ve ulusal kitapçık.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -12608,23 +12551,23 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b154",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-234"
+    ]
   },
   {
+    "id": "T4008-235",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B160",
-    "title": "Öğrenme Güçlüğü Olan Öğrencilerde Doğa Temelli Uygulamaların Ve Gevşeme Tekniklerinin Duygu Düzenlemeye Ve Benlik Saygısına Etkisi",
+    "title": "Öğrenme Güçlüğü Olan Öğrencilerde Doğa Temelli Uygulamaların ve Gevşeme Tekniklerinin Duygu Düzenlemeye ve Benlik Saygısına Etkisi",
     "lead_and_institution": "BAHANUR MALAK — ARDAHAN Ü. SAĞLIK BİLİMLERİ F. HEMŞİRELİK B.",
     "institution_type": "Üniversite",
     "city": "Ardahan",
     "region": "Doğu Anadolu",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Tıbbi Bilimler",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12639,11 +12582,10 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "STEM/STEAM, Deney & Mühendislik Tasarımı",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
-      "Klinik / Terapötik Müdahale & Spor/Hareket"
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
     ],
-    "summary_and_outputs": "(06.09.2025 – 20.05.2026) Bu projenin amacı öğrenme güçlüğü (ÖG) olan öğrencilerde doğa temelli uygulamaların ve gevşeme tekniklerinin duygu düzenlemeye ve benlik saygısına etkisini incelemektir. Kapsamı ve hedef kitlesi: Proje, Ardahan ilindeki özel eğitim ve rehabilitasyon merkezlerine başvuran ve ÖG tanısı almış, 10-12 yaş arası, gönüllü, projeye katılmaya engel bir hastalığı olmayan 25 öğrenci ile yürütülecektir. Yöntemi ve beklenen sonucu: Tek grup öntest- sontest kontrol grupsuz deneysel desenin kullanılacağı proje, Ardahan Üniversitesi Sürekli Eğitim, Uygulama ve Araştırma Merkezi?nde Haziran 2025- Şubat 2026 tarihleri arasında yapı...",
+    "summary_and_outputs": "06.09.2025–20.05.2026'da 10–12 yaş 25 ÖÖG'li öğrenciyle 8 haftalık solunum, gevşeme ve VR destekli orman banyosu müdahalesi; kontrol grupsuz ön–son Rosenberg Benlik Saygısı ve Duygu Düzenleme ölçümü (eski T4008-144 ile birleştirildi).",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -12680,26 +12622,28 @@
         "label": "https://www.ardahan.edu.tr/Website/Contents.aspx?PageID=4906",
         "url": "https://www.ardahan.edu.tr/Website/Contents.aspx?PageID=4906",
         "type": "Proje Web Sitesi"
+      },
+      {
+        "label": "Ardahan Ü. Proje Haberi",
+        "url": "https://www.ardahan.edu.tr/Home/Haber/391/tubitak-4008-projesi-basariyla-tamamlandi-ozel-gereksinimli-ogrenciler-icin-doga-temelli-uygulamalar",
+        "type": "Kurumsal / Üniversite Sayfası"
       }
-    ],
-    "id": "T4008-235"
+    ]
   },
   {
+    "id": "T4008-236",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B169",
-    "title": "Sakin Şehrimde Bir Göç Hikayesi: Gri Balıkçıl Kuşları",
+    "title": "Sakin Şehrimde Bir Göç Hikâyesi: Gri Balıkçıl Kuşları",
     "lead_and_institution": "ŞEYDA KURNAZ — CUMHURİYET ORTAOKULU",
     "institution_type": "Özel Eğitim / Resmî Okul",
     "city": "Aydın",
     "region": "Ege",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Doğa Bilimleri",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Sanat, Drama, Tiyatro & Kültürel Miras"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12714,27 +12658,26 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
     ],
-    "summary_and_outputs": "(12.06.2025 – 19.06.2025) Projede Aydın ili Yenipazar ilçesi ortaokul kademesinde öğrenim gören kaynaştırma ve hafif, orta-ağır düzeyde zihinsel yetersizlik tanısı bulunan öğrencilerin, doğada uygulama ağırlıklı eğitimle sulak alanlar ve çevresinde yaşayan göçmen kuşları ve konaklama alanlarını inceleyerek, fiziksel, bireysel ve sosyal gelişimlerinin desteklenerek sürdürülebilir yaşam becerilerinin basitleştirilmiş müfredat farklılaştırma yaklaşımıyla sağlamak amaçlanmaktadır. Bu amaç çerçevesinde özel gereksinimli öğrenciler Aydın'ın tek (Citta Slow) (Yavaş Kent) ünvanına sahip Yenipazar ilçesini kendisine yuva edinen gri balıkçıl kuşları...",
+    "summary_and_outputs": "12–19 Haz 2025'te Yenipazar'da (Cittaslow) 14 zihinsel engelli ortaokul öğrencisiyle 6 günlük sulak alan ve gri balıkçıl gözlemi, çoklu zekâ temelli sanat/müzik/masal/drama atölyeleri ve Göçmen Kuşlar Günü sergisi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (125B169)",
         "url": "https://4000.tubitak.gov.tr/4008/125b169",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-236"
+    ]
   },
   {
+    "id": "T4008-237",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B181",
@@ -12743,19 +12686,17 @@
     "institution_type": "Özel Eğitim / Resmî Okul",
     "city": "Samsun",
     "region": "Karadeniz",
-    "call_area": "Tıbbi Bilimler",
+    "call_area": "Tarımsal Bilimler",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sağlık, Rehabilitasyon, Beslenme & Spor"
     ],
     "is_ai_focused": false,
     "ai_role": null,
     "disability_groups": [
-      "Zihin Yetersizliği",
-      "Görme Yetersizliği"
+      "Zihin Yetersizliği"
     ],
-    "group_structure": "Çoklu Engel Grubu (Paralel/Karma)",
+    "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
       "Özel Gereksinimli Bireyler"
     ],
@@ -12763,9 +12704,9 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "(22.09.2025 – 26.09.2025) Bu çalışmada Hafif Düzeyde Zihinsel Yetersizlik tanısı almış öğrencilerin kendi potansiyellerine erişebilecek düzeye ulaşabilecekleri bir alan olarak organik tarım ile sağlıklı beslenme konularında farkındalıklarını artırmak, sağlıklı beslenmeye ilişkin tutum düzeylerindeki gelişimi izlemek ve uygulanan etkinliklerin sosyal becerilerinin gelişimine etkisini araştırmak amaçlanmaktadır. Bu amaçla Samsun ilinde eğitim görmekte olan 10-12 yaş grubu hafif düzeyde zihinsel yetersizlik tanısı almış olan öğrencilerin devam ettiği ortaokullardan rastgele ve gönüllü seçilmiş 20 ortaokul öğrencisi katılımcı grubunu oluşturma...",
+    "summary_and_outputs": "22–26 Eyl 2025'te 10–12 yaş 20 hafif zihinsel engelli ortaokul öğrencisiyle 21 uygulamalı organik tarım ve sağlıklı beslenme etkinliği; tutum ölçeği, sosyal beceri kontrol listesi ve günlük değerlendirmesi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -12778,24 +12719,23 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b181",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-237"
+    ]
   },
   {
+    "id": "T4008-238",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B249",
-    "title": "Ötekileşmiyorum Bilim Ve Sanatla Özgürleşiyorum 2",
+    "title": "Ötekileşmiyorum Bilim ve Sanatla Özgürleşiyorum 2",
     "lead_and_institution": "DİLEK ÇAPAR — ANTALYA KEPEZ İLÇE MİLLİ EĞİTİM MÜDÜRLÜĞÜ",
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "Antalya",
     "region": "Akdeniz",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12809,27 +12749,28 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
       "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal"
     ],
-    "summary_and_outputs": "(09.06.2025 – 13.06.2025) 21. yüzyılın gereklilikleri arasında bulunan bilgi ve iletişim teknolojilerinin etkin kullanımı, tüm bireyler için olduğu gibi görme engelli bireyler için de kritik ve önemli bir beceri olarak değerlendirilmektedir. Bu bağlamda engelli bireyler özelinde görme engellilerin eğitiminde evrensel ölçütlere ve çağın gerektirdiği eğitim anlayışına ulaşılması son derece önemli ve gerekli olmaktadır. Bu proje, görme engelli çocukların dijital okuryazarlık becerilerini geliştirmeyi ve bu teknolojileri güvenli, bilinçli bir şekilde kullanabilmelerini sağlayarak daha bağımsız hareket edebilmelerine ve 21. Yüzyıl becerilerinde...",
-    "is_recurring_series": false,
-    "series_name": null,
+    "summary_and_outputs": "09–13 Haz 2025'te 8–10 yaş 15 görme engelli ilkokul öğrencisine 5 gün boyunca erişilebilir Web 2.0, sanal gerçeklik, simülasyon ve dijital okuryazarlık atölyeleri (122B892 devamı).",
+    "is_recurring_series": true,
+    "series_name": "Ötekileşmiyorum Bilim ve Sanatla Özgürleşiyorum (1–2)",
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
-    "similarity_reasons": [],
+    "similarity_to_my_project": "Yüksek (Doğrudan Referans & Farklılaşma)",
+    "similarity_reasons": [
+      "Görme engelli öğrencilerde dijital okuryazarlık, Web 2.0, VR/simülasyon ve bağımsız günlük yaşam"
+    ],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (125B249)",
         "url": "https://4000.tubitak.gov.tr/4008/125b249",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-238"
+    ]
   },
   {
+    "id": "T4008-239",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B251",
@@ -12838,10 +12779,8 @@
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "İzmir",
     "region": "Ege",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
@@ -12852,15 +12791,15 @@
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
       "Öğretmenler"
     ],
     "only_special_needs_bonus_potential": false,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "(01.09.2025 – 05.09.2025) Proje Özeti a) Bu proje, özel eğitim gereksinimli özel öğrenme güçlüğü olan öğrencilere yönelik drama yöntemlerini kullanarak, öğretmenlerin pedagojik becerilerini artırmayı, öğrencilerin sosyal ve duygusal gelişimlerini desteklemeyi, öğrenme sürecini daha kapsayıcı ve etkileşimli hale getirmeyi ve öğrencilerin sosyal becerilerini geliştirmeyi amaçlamaktadır. Bu doğrultuda, öğretmenlere teorik bilgi ve pratik uygulamalar sunularak, özel gereksinimli öğrencilerin eğitim kalitesinin artırılması amaçlanmaktadır. b) **Projenin kapsamı, sınıf öğretmenlerine yönelik kapsayıcı eğitim yaklaşımlarını geliştirme ve özel eği...",
+    "summary_and_outputs": "01–05 Eyl 2025'te İzmir'in 30 ilçesinden 30 sınıf öğretmenine ÖÖG'li kaynaştırma öğrencileri için 5 günlük kapsayıcı eğitim ve yaratıcı drama yöntemleri eğitimi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -12873,10 +12812,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b251",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-239"
+    ]
   },
   {
+    "id": "T4008-240",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B263",
@@ -12887,7 +12826,6 @@
     "region": "Karadeniz",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
@@ -12897,20 +12835,17 @@
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
-      "Öğretmenler",
-      "Tipik Gelişen Akranlar / Kardeşler"
+      "Öğretmenler"
     ],
     "only_special_needs_bonus_potential": false,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
-      "Akran Aracılı / Tersine Kaynaştırma / Mentörlük"
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "(13.10.2025 – 15.10.2025) İşitme kayıplı çocukların dil becerilerinde tipik gelişim gösteren akranlarından düşük performans sergilediğini belirten araştırmalar bulunmaktadır. Kaynaştırma/bütünleştirme eğitimlerinin arttığı son yıllarda araştırmacılar her iki grup arasındaki farkı kapatabilmek için odyolojik ve demografik değişkenlere odaklanmışlardır. Pisoni (2000) odyolojik ve demografik değişkenlerin dil gelişimi üzerinde etkili olduklarını ancak etkisi olan ve açıklanamayan değişkenlerin de olduğunu, bu değişkenlerin bilişsel süreçlerle açıklanabileceğini belirtmiştir. Bu bağlamda odaklanılması gereken önemli bilişsel süreçlerden birisi...",
-    "is_recurring_series": false,
-    "series_name": null,
+    "summary_and_outputs": "13–15 Eki 2025'te 3–14 yaş işitme kayıplı çocuklarla çalışan öğretmenlere çalışma belleği, ketleyici kontrol ve bilişsel esneklik oyun stratejileri eğitimi; ön–son test (124B286 devamı).",
+    "is_recurring_series": true,
+    "series_name": "İşitme Kayıplı Çocukların Yürütücü İşlevlerinin Desteklenmesi (1–2)",
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
@@ -12921,21 +12856,20 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b263",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-240"
+    ]
   },
   {
+    "id": "T4008-241",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B275",
     "title": "Birlikte Güçleniyoruz: Baba Çocuk Etkinliği",
     "lead_and_institution": "ECE KARA — SÜLEYMAN DEMİREL Ü. EĞİTİM F.",
     "institution_type": "Üniversite",
-    "city": "Belirtilmemiş",
-    "region": "Belirtilmemiş / Türkiye Geneli",
+    "city": "Isparta",
+    "region": "Akdeniz",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
@@ -12951,9 +12885,10 @@
     "only_special_needs_bonus_potential": false,
     "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
     "implementation_methods": [
-      "STEM/STEAM, Deney & Mühendislik Tasarımı"
+      "Uygulamalı Atölye & Çalıştay",
+      "Etkileşimli Uygulama Atölyesi"
     ],
-    "summary_and_outputs": "(13.09.2025 – 27.09.2025) Bu projenin temel amacı; özel gereksinimli çocuklar ve babalarının ortak deneyimleri yaşayarak babaların, çocuğun gelişim sürecinde baba katılımını ve özel gereksinimli çocuğu kabul etme düzeyini arttırmaktır. Aynı zamanda, özel gereksinimli çocukların, kapsayıcı toplum uygulamaları çerçevesinde düzenlenen atölyeler yoluyla deneyim kazanmalarıdır. Bu bağlamda proje kapsamında öncelikle babalara farkındalık kazandırmak amacıyla psiko eğitim verilecek daha sonra bahsedilen alanlarda atölyelere baba ve çocuklar birlikte katılacaklardır. Projenin hedef kitlesi katılım sağlamaya gönüllü, ortaokul düzeyi, özel eğitim sı...",
+    "summary_and_outputs": "13–27 Eyl 2025'te ortaokul hafif zihinsel engelli öğrenciler ve babalarına psikoeğitim ve baba-çocuk ortak atölyeleri; ön–son görüşme ve Davranış Gözlem Formu ile baba kabul-katılım değerlendirmesi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -12966,24 +12901,23 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b275",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-241"
+    ]
   },
   {
+    "id": "T4008-242",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B325",
-    "title": "Hayallerden Gerçeğe: Bilsem?De Yaratici Keşifler",
+    "title": "Hayallerden Gerçeğe: BİLSEM'de Yaratıcı Keşifler",
     "lead_and_institution": "SÜLEYMAN AKTI — ATAŞEHİR İSTANBUL FUAT SEZGİN BİLİM VE SANAT MERKEZİ",
     "institution_type": "BİLSEM",
     "city": "İstanbul",
     "region": "Marmara",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -12997,41 +12931,39 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "(12.01.2026 – 16.01.2026) Hafif düzeyde zihinsel engelli öğrenciler, daha bağımsız bir şekilde günlük yaşamlarını sürdürebilme kapasitesine sahip olan ve özel eğitim yoluyla akademik ve sosyal becerilerini geliştirebilen öğrenciler olarak tanımlanır. Türkiye'de zihinsel engellilik istatistik verileri, genellikle toplumun % 1-2 civarında kabul edilmektedir. Projenin temel amacı hafif düzeyde zihinsel yetersizliği bulunan kaynaştırma bütünleştirme yoluyla eğitim gören öğrencilerin, Bilim ve Sanat Merkezi?nde etkinlik temelli bir projede yer almalarını sağlamak; öğrencilerin yaratıcılık, problem çözme ve sosyal becerilerini yalnız üstün yeten...",
+    "summary_and_outputs": "12–16 Oca 2026'da İstanbul Anadolu yakasından 18 hafif zihinsel engelli 3.–4. sınıf öğrencisine BİLSEM ortamında 25 drama, basit mühendislik, resim, hikâye yazma ve günlük yaşam problem çözme etkinliği.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (125B325)",
         "url": "https://4000.tubitak.gov.tr/4008/125b325",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-242"
+    ]
   },
   {
+    "id": "T4008-243",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B362",
-    "title": "Toprağa Dokunan Eller: Özel Öğrenciler Için Tarım Ve Doğa Projesi",
+    "title": "Toprağa Dokunan Eller: Özel Öğrenciler İçin Tarım ve Doğa Projesi",
     "lead_and_institution": "İLHAN ALTUNER — BATMAN KOZLUK İLÇE MİLLİ EĞİTİM MÜDÜRLÜĞÜ",
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "Batman",
     "region": "Güneydoğu Anadolu",
-    "call_area": "Tıbbi Bilimler",
+    "call_area": "Tarımsal Bilimler",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -13046,17 +12978,16 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
-      "Klinik / Terapötik Müdahale & Spor/Hareket"
+      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj"
     ],
-    "summary_and_outputs": "(05.05.2025 – 13.05.2025) Bu projenin temel amacı, özel eğitim öğrencilerinin tarımsal becerilerini geliştirmek, doğal çevre ile etkileşimlerini artırmak ve bağımsız yaşam pratiği kazandırmaktır. Projemiz ile özel eğitime ihtiyaç duyan öğrencilerimizin hem zihin hem de bedensel gelişimlerine katkıda bulunmak hedeflenmektedir. Tarım arazilerinde vakit geçirmek, insanlara huzur verir ve stres seviyelerini azaltır. Bitki yetiştirme süreci, bireylere başarı hissi verir. Ürünlerin büyümesi ve hasat yapılması, duygusal tatmin yaratır. Tarımsal faaliyetler fiziksel aktivite içerdiğinden egzersiz yapmayı gerektirir egzersiz yapmak, endorfin salgıl...",
+    "summary_and_outputs": "05–13 May 2025'te Kozluk'ta hafif zihinsel engelli lise öğrencilerine ziraat mühendisleri rehberliğinde örtü altı tarım, sulama, hasat ve yerel pazarda ürün satışı uygulamaları.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Bağımsız yaşam / girişimcilik pratiği"
     ],
     "urls": [
       {
@@ -13064,10 +12995,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b362",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-243"
+    ]
   },
   {
+    "id": "T4008-244",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B389",
@@ -13076,20 +13007,18 @@
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "Ordu",
     "region": "Karadeniz",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
     "ai_role": null,
     "disability_groups": [
-      "Görme Yetersizliği"
+      "Genel / Çoklu Özel Gereksinim"
     ],
-    "group_structure": "Tek Engel Grubu Odaklı",
+    "group_structure": "Genel / Karma Özel Gereksinim",
     "stakeholders": [
       "Özel Gereksinimli Bireyler",
       "Ebeveyn / Vasi / Bakım Veren"
@@ -13097,16 +13026,17 @@
     "only_special_needs_bonus_potential": false,
     "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
     "implementation_methods": [
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "(22.06.2025 – 27.06.2025) Projemiz özel gereksinimli bireylerde; geleneksel türk el sanatları aracılığıyla bağımsız yaşam becerilerini geliştirmek, mesleki gelişimlerine katkıda bulunmak, dijitalleşmeden uzak hobi alanları oluşturmak, bu bireylere eğitim ve bağımsız yaşam konularında destek sağlayarak toplumla bütünleşmelerini kolaylaştırma amaçlarını temel alarak hazırlanmıştır. Projemiz Ünye Milli Eğitim Müdürlüğü?müzce, Ünye Kaymakamlığı, Ünye Belediyesi, Ondokuz Mayıs Üniversitesi, Anadolu Üniversitesi, Ünye İlçe Sağlık Müdürlüğü, Ünye İlçe Emniyet Müdürlüğü, Ünye Ticaret Borsası, Ünye Ticaret Odası işbirliği ile 12-16 Mayıs 2025 tarih...",
+    "summary_and_outputs": "22–27 Haz 2025'te 4 ilden 10 Özel Eğitim Meslek Okulu öğrencisi ve vasilerine konaklamalı geleneksel el sanatları (ebru, çinicilik, çömlek, kazaziye, bakır işleme) eğitimi, vasi seminerleri ve sergi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Bağımsız yaşam / mesleki yönlendirme + öğrenci ve vasi paralel/ortak oturum modeli"
     ],
     "urls": [
       {
@@ -13134,25 +13064,23 @@
         "url": "https://orduarge.meb.gov.tr/edergi/bulten/OcakHaziran2025/mobile/index.html?fbclid=PAb21jcAObmLFleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaerx2ISYVPHdp7_2ld_IrG7LDv_VVJ9bToYZ5MYXHauo94-Fxm4LqnRVC23Rw_aem_SwdXMxwOD6WOVVWkJAMbow&brid=NLgoqiWL5J5eLWUwsxoAmg",
         "type": "Proje Web Sitesi"
       }
-    ],
-    "id": "T4008-244"
+    ]
   },
   {
+    "id": "T4008-245",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B399",
-    "title": "Zihin Yetersizliği Tanılı Bireylerde Doğa Ve Sanat Aracılığıyla Çevresel Farkındalık Ve Sosyal Uyumun Buluşması",
+    "title": "Zihin Yetersizliği Tanılı Bireylerde Doğa ve Sanat Aracılığıyla Çevresel Farkındalık ve Sosyal Uyumun Buluşması",
     "lead_and_institution": "MEVLÜT YILMAZ — ESKİŞEHİR AİLE VE SOSYAL POLİTİKALAR İL MÜDÜRLÜĞÜ- REHABİLİTASYON MERKEZLERİ",
-    "institution_type": "Özel Eğitim / Resmî Okul",
+    "institution_type": "Kamu Kurumu / HEM / Vakıf",
     "city": "Eskişehir",
     "region": "İç Anadolu",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Doğa Bilimleri",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Afet, Koruyucu Güvenlik, Mahremiyet & Dijital Güvenlik"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -13161,50 +13089,45 @@
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
-      "Ebeveyn / Vasi / Bakım Veren"
+      "Özel Gereksinimli Bireyler"
     ],
-    "only_special_needs_bonus_potential": false,
-    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
+    "only_special_needs_bonus_potential": true,
+    "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal"
     ],
-    "summary_and_outputs": "(15.09.2025 – 19.09.2025) Amaç Proje, zihin yetersizliği tanılı bireylerin doğa bilimleri alanındaki temel bilgi ve becerilerini geliştirirken, bilimsel meraklarını teşvik etmeyi ve çevresel farkındalıklarını artırmayı amaçlamaktadır. Projede, etkileşimli etkinliklerle doğa bilimlerinin temel kavramları öğretilecek, katılımcıların bilimsel süreçlere olan ilgisi artırılacaktır. Proje, bireylerin doğal yaşamı anlamalarına yardımcı olarak çevreye karşı bilinçli olmalarını sağlayacak; çevre kirliliği, iklim değişikliği ve biyoçeşitlilik gibi konularda farkındalık kazandıracaktır. Sanat etkinlikleri ile doğa sevgisi pekiştirilip, doğal materyal...",
+    "summary_and_outputs": "15–19 Eyl 2025'te Eskişehir'de 18 yaş üstü hafif zihinsel yetersizlik tanılı 12 yetişkin bireye doğa gözlemi, ekosistem keşfi, astronomi, afet bilinci ve doğal materyallerle sanat terapisi atölyeleri.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (125B399)",
         "url": "https://4000.tubitak.gov.tr/4008/125b399",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-245"
+    ]
   },
   {
+    "id": "T4008-246",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B403",
-    "title": "Fiziksel Yetersizliği Olan Bireyler İçin Bilim, Sanat Ve Spor Okulu",
+    "title": "Fiziksel Yetersizliği Olan Bireyler İçin Bilim, Sanat ve Spor Okulu",
     "lead_and_institution": "DERYA YARIMKAYA — BAYBURT Ü. TEKNİK BİLİMLER MESLEK Y.O.",
     "institution_type": "Üniversite",
     "city": "Bayburt",
     "region": "Karadeniz",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -13219,41 +13142,38 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "STEM/STEAM, Deney & Mühendislik Tasarımı",
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
       "Klinik / Terapötik Müdahale & Spor/Hareket"
     ],
-    "summary_and_outputs": "(09.11.2025 – 12.11.2025) Bu projenin amacı; bilim, sanat ve spor alanlarındaki etkileşimli ve eğlenceli etkinliklerle fiziksel yetersizliği olan bireylerin bilimsel okuryazarlıklarına, bilim ve sanat farkındalıklarına, spora katılım motivasyonlarına ve sosyal becerilerine destek olunmasıdır. Projenin hedef kitlesi; Bayburt il merkezinde ikamet eden, 12-18 yaş aralığındaki fiziksel yetersizliği olan 10 bireyden oluşmaktadır. Proje kapsamında, fiziksel yetersizliği olan bireylerin aktif bir şekilde katılımını içeren; yaratıcı drama, robotik kodlama, MentalUP, fen deneyleri, seminer, oturarak voleybol, perküsyon, artırılmış gerçeklik, boccia...",
+    "summary_and_outputs": "09–12 Kas 2025'te 12–18 yaş 10 fiziksel engelli bireye robotik kodlama, AR/VR, fen deneyleri, yaratıcı drama, perküsyon, oturarak voleybol/boccia ve kariyer danışmanlığı okulu.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (125B403)",
         "url": "https://4000.tubitak.gov.tr/4008/125b403",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-246"
+    ]
   },
   {
+    "id": "T4008-247",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B421",
-    "title": "Toprağin Şefkati, Özel Çocuklarin Emeği",
+    "title": "Toprağın Şefkati, Özel Çocukların Emeği",
     "lead_and_institution": "MEHMET SAĞLAM — T.C. TARIM VE ORMAN BAKANLIĞI BURSA GIDA VE YEM KONTROL MERKEZ ARAŞTIRMA ENSTİTÜSÜ BİTKİSEL ÜRÜNLER GRUBU",
-    "institution_type": "Üniversite",
+    "institution_type": "Kamu Kurumu / HEM / Vakıf",
     "city": "Bursa",
     "region": "Marmara",
-    "call_area": "Tıbbi Bilimler",
+    "call_area": "Tarımsal Bilimler",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
       "Sağlık, Rehabilitasyon, Beslenme & Spor"
     ],
     "is_ai_focused": false,
@@ -13272,27 +13192,26 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "(08.05.2025 – 15.01.2026) Kentsel yaşamda çocuklar, bilgisayar ve sanal âlemde zamanlarının önemli bir bölümünü geçirmekte, bundan dolayı gerçek hayattan kopuk yaşamaktadır. Projede hedef kitle olarak Bursa ili Osmangazi ilçesi İnönü Ortaokulu?nda okuyan 11-14 yaş aralığında, 8 öğrenci Otizm ve Down sendromu, DEHB ve dil-konuşma güçlüğü tanılı, 8 öğrenci ise özel öğrenme güçlüğü ve hafif zihinsel yetersizliği bulunan toplam 16 öğrenci seçilmiştir. Gayemiz proje ile bu özel çocuklarımızı yaparak, eğlenerek öğrenme modeliyle doğa, bilim ve teknolojiyle buluşturmaktır. Projede bazı sebzelerin yetiştirilmesi teorik ve uygulamalı olarak uzmanla...",
+    "summary_and_outputs": "08.05.2025–15.01.2026'da 11–14 yaş 16 özel öğrenciye (OSB, Down, DEHB, dil-konuşma, ÖÖG, hafif zihinsel) 12 günde fide dikimi, hasat, turşu/domates suyu üretimi, mikroskop/duyusal analiz ve aile beslenme eğitimi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (125B421)",
         "url": "https://4000.tubitak.gov.tr/4008/125b421",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-247"
+    ]
   },
   {
+    "id": "T4008-248",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B428",
@@ -13301,12 +13220,11 @@
     "institution_type": "BİLSEM",
     "city": "İstanbul",
     "region": "Marmara",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Doğa Bilimleri",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -13321,10 +13239,11 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
     ],
-    "summary_and_outputs": "(08.09.2025 – 12.09.2025) TÜBİTAK 4008 Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programı kapsamında gerçekleştirilecek \"Doğada Bilimin Kanatları, Sanatın Renkleri\" projesi, 2025-2026 eğitim-öğretim yılında 4. sınıfta olan ve özel öğrenme güçlüğü bulunan 20 ilkokul öğrencisini hedeflemektedir. Proje, doğada yapılacak bilim ve sanat etkinlikleriyle katılımcıların sosyal-duygusal becerilerini geliştirmeyi, çevrelerini keşfetmelerini, bilimsel olguları fark etmelerini ve öğrenme motivasyonlarını artırmayı amaçlamaktadır. Projeye katılacak öğrenciler, İstanbul ilindeki 36 ilçedeki Rehberlik ve Araştırma Merke...",
+    "summary_and_outputs": "08–12 Eyl 2025'te İstanbul'daki 36 RAM aracılığıyla seçilen 20 ÖÖG'li 4. sınıf öğrencisine Yedikule Bahçesi, Nezahat Gökyiğit Botanik ve Müze Gazhane'de doğa, STEAM, drama ve sanat atölyeleri.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -13337,10 +13256,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b428",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-248"
+    ]
   },
   {
+    "id": "T4008-249",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B434",
@@ -13349,20 +13268,19 @@
     "institution_type": "Üniversite",
     "city": "Siirt",
     "region": "Güneydoğu Anadolu",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Doğa Bilimleri",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
     "ai_role": null,
     "disability_groups": [
       "Zihin Yetersizliği",
-      "Özel Öğrenme Güçlüğü (ÖÖG)"
+      "Özel Öğrenme Güçlüğü (ÖÖG)",
+      "Duygu ve Davranış Bozukluğu"
     ],
     "group_structure": "Çoklu Engel Grubu (Paralel/Karma)",
     "stakeholders": [
@@ -13373,31 +13291,27 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "STEM/STEAM, Deney & Mühendislik Tasarımı",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
       "Akran Aracılı / Tersine Kaynaştırma / Mentörlük",
       "Klinik / Terapötik Müdahale & Spor/Hareket"
     ],
-    "summary_and_outputs": "(01.09.2025 – 05.09.2025) Amaç: Bu projede katılımcıların okul dışı ortamlardan yaparak-yaşayarak ve eğlenerek yürütülen etkinliklerle (1) bilim, bilimsel araştırma ve doğal çevrenin önemini kavramaları, (2) bilgiyi somutlaştırılarak görselleştirilerek, etkileşimli uygulamalarla özel yaşantılarına dayanarak yapılandırmaları, (3) doğa deneyimine dayalı uygulamalarla temel yaşam becerilerini ve temel insani değerleri oluşturmaları/geliştirmeleri/pekiştirmeleri, (4) sanat, spor, müzik, bilim, tasarım alanlarında farkındalık kazanarak birtakım temel yeterlilikleri geliştirmeleri, (5) sosyalleşerek farklılıklara saygılı olma bilinci ve iletişim...",
+    "summary_and_outputs": "01–05 Eyl 2025'te Siirt Ü. yürütücülüğünde Sakarya'daki 15 özel gereksinimli (duygu-davranış, hafif zihinsel, ÖÖG) ve 20 tipik gelişen ortaokul öğrencisiyle 5 günlük doğa, bilim, sanat, izcilik ve spor kampı.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (125B434)",
         "url": "https://4000.tubitak.gov.tr/4008/125b434",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-249"
+    ]
   },
   {
+    "id": "T4008-250",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B441",
@@ -13419,15 +13333,16 @@
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
       "Özel Gereksinimli Bireyler",
-      "Ebeveyn / Vasi / Bakım Veren",
-      "Öğretmenler"
+      "Ebeveyn / Vasi / Bakım Veren"
     ],
     "only_special_needs_bonus_potential": false,
     "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
     ],
-    "summary_and_outputs": "(22.09.2025 – 26.09.2025) Hafif zihinsel yetersizliği olan öğrencilerin doğada yaşanan rutin olayları, günlük hayatlarında anlamalarına yardımcı olup, sosyalleşmelerine ve psikolojik olarak kendilerini iyi hissetmeleri sayesinde topluma kazandırmak önem arzetmektedir. Projenin amacı, hafif düzey zihinsel yetersizliği olan öğrencilere, öğretmenlerinin gözetiminde, doğanın anlatılması, doğada ilgili duydukları, öğrendikleri bilgilerin uygulamayla somutlaştırılması ve uygulama süreçlerine aktif katılımlarıyla, özgüvenle toplumla kaynaşmalarının sağlanmasıdır. Hazırlanan etkinliklerle doğadaki olayları canlandırarak, doğayı anlama çalışmaları...",
+    "summary_and_outputs": "22–26 Eyl 2025'te Çankırı'da 10 hafif zihinsel engelli orta-lise öğrencisi ve ailelerine doğa gözlemi, deneyler, Tuz Mağarası gezisi, aile destek eğitimi, resim sergisi ve sosyal geçerlik değerlendirmesi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -13440,23 +13355,22 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b441",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-250"
+    ]
   },
   {
+    "id": "T4008-251",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B531",
-    "title": "Firçalar Ve Melodiler: Otizm Spektrumunda Sanat Terapisi",
+    "title": "Fırçalar ve Melodiler: Otizm Spektrumunda Sanat Terapisi",
     "lead_and_institution": "ÖZGÜL MUTLUER — ATATÜRK BİLİM VE SANAT MERKEZİ",
     "institution_type": "BİLSEM",
     "city": "Yalova",
     "region": "Marmara",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Doğa, Ekoterapi, Tarım & İklim"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -13470,11 +13384,11 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "STEM/STEAM, Deney & Mühendislik Tasarımı",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
-      "Klinik / Terapötik Müdahale & Spor/Hareket"
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
     ],
-    "summary_and_outputs": "(06.10.2025 – 10.10.2025) Projenin amacı, otizm spektrum bozukluğu (OSB) tanısı almış öğrencilere yönelik sanat terapisi yaklaşımını yaygınlaştırmak; bu yaklaşımı temel alan özgün yöntem, teknik, materyal ve içerikler geliştirmek; bu yaklaşımları uyarlayarak OSB tanılı öğrencilerin sosyal, duygusal ve bilişsel gelişimlerini desteklemektir. Proje kapsamında, 2025 Ekim ayında alan uzmanları ve deneyimli eğitmenlerin katılımıyla otizm spektrum bozukluğu tanısı almış öğrencilerin sanat terapisi yoluyla sosyal iletişim, duygusal ifade ve yaratıcılık becerilerinin desteklenmesini hedefleyen beş günlük bir eğitim programının gerçekleştirilmesi pl...",
+    "summary_and_outputs": "06–10 Eki 2025'te Yalova'da 10–14 yaş OSB tanılı ortaokul öğrencilerine canlı ağaç müzesi, müzik, görsel sanat ve orman ortamlarında 5 günlük sanat terapisi ve duygusal ifade atölyeleri.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -13487,21 +13401,20 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b531",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-251"
+    ]
   },
   {
+    "id": "T4008-252",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B553",
-    "title": "Engel Tanımayan Bir Dünyaya: Bilim, Sanat Ve Teknolojiyle \"Özel\" Bir Yolculuk",
+    "title": "Engel Tanımayan Bir Dünyaya: Bilim, Sanat ve Teknolojiyle \"Özel\" Bir Yolculuk",
     "lead_and_institution": "HAFİZE GAMZE KIRMIZIGÜL — ALİ KUŞÇU BİLİM VE SANAT MERKEZİ",
     "institution_type": "BİLSEM",
     "city": "Elazığ",
     "region": "Doğu Anadolu",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
@@ -13518,17 +13431,19 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
     ],
-    "summary_and_outputs": "(21.09.2025 – 26.09.2025) Hafif düzeyde zihinsel yetersizlikten etkilenmiş bireylerin hem akademik hem de sosyal-duygusal anlamda önemli gereksinimlerinin olduğu belirlenmiştir. Bu bireyler genellikle günlük yaşam aktivitelerini yerine getirmede, öğrenme ve problem çözme gibi daha karmaşık becerilerde desteğe ihtiyaç duymaktadırlar. Bu noktada eğitim süreçlerinde bilim, sanat ve teknoloji alanlarında bireylerin çok yönlü gelişimine olanak sağlayan, ilgi ve merak duygularını güçlendiren etkinliklerle buluşmaları önemlidir. Ayrıca, eğitim öğretim ortamlarında sanatsal ve bilimsel etkinliklere yer verilmesi hafif düzey zihinsel yetersizlikten...",
+    "summary_and_outputs": "21–26 Eyl 2025'te 10–13 yaş 12 hafif zihinsel engelli ortaokul öğrencisine bilgi işlemsel düşünme, STEAM, deney, sanat, spor ve oyunlaştırma odaklı 15 etkinlik; rubrik ve sosyal geçerlik ölçümü.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Bağımsız yaşam / problem çözme"
     ],
     "urls": [
       {
@@ -13536,25 +13451,68 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b553",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-252"
+    ]
   },
   {
+    "id": "T4008-253",
+    "call_period": "2. Çağrı (2023/1)",
+    "call_year": 2023,
+    "project_code": "124B108",
+    "title": "Girişimcilikte Kadının Gücü: Engelleri Birlikte Aşalım, Fırsatları Birlikte Yakalayalım!",
+    "lead_and_institution": "NESLİHAN CANPOLAT ÇIĞ — TOKAT GAZİOSMANPAŞA Ü.",
+    "institution_type": "Üniversite",
+    "city": "Tokat",
+    "region": "Karadeniz",
+    "call_area": "Sosyal ve Beşeri Bilimler",
+    "themes": [
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
+    ],
+    "is_ai_focused": false,
+    "ai_role": null,
+    "disability_groups": [
+      "Fiziksel Yetersizlik"
+    ],
+    "group_structure": "Tek Engel Grubu Odaklı",
+    "stakeholders": [
+      "Özel Gereksinimli Bireyler"
+    ],
+    "only_special_needs_bonus_potential": true,
+    "family_model": "Aile Katılımı Yok / Dolaylı",
+    "implementation_methods": [
+      "Uygulamalı Atölye & Çalıştay",
+      "Etkileşimli Uygulama Atölyesi"
+    ],
+    "summary_and_outputs": "07–13 Nis 2025'te fiziksel yetersizlik tanılı yetişkin kadınlara 7 günlük kapsayıcı girişimcilik eğitimi; iş fikri geliştirme, girişimcilerle etkileşim ve ön–son girişimcilik ölçeği ile odak grup değerlendirmesi.",
+    "is_recurring_series": false,
+    "series_name": null,
+    "has_academic_publication": false,
+    "publication_note": null,
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [
+      "Bağımsız yaşam / ekonomik güçlenme"
+    ],
+    "urls": [
+      {
+        "label": "TÜBİTAK 4008 Proje Kartı (124B108)",
+        "url": "https://4000.tubitak.gov.tr/4008/124b108",
+        "type": "TÜBİTAK Proje Kartı"
+      }
+    ]
+  },
+  {
+    "id": "T4008-254",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B577",
-    "title": "Topraktan Sofraya Meslek Mutfaği Atölyesi",
+    "title": "Topraktan Sofraya Meslek Mutfağı Atölyesi",
     "lead_and_institution": "PINAR UZUNER — EFELER BELEDİYESİ",
     "institution_type": "Belediye",
-    "city": "Belirtilmemiş",
-    "region": "Belirtilmemiş / Türkiye Geneli",
+    "city": "Aydın",
+    "region": "Ege",
     "call_area": "Tarımsal Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Doğa, Ekoterapi, Tarım & İklim"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -13568,19 +13526,17 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "STEM/STEAM, Deney & Mühendislik Tasarımı",
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
-      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj"
+      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
     ],
-    "summary_and_outputs": "(11.05.2025 – 11.10.2025) Otizm spektrum bozukluğu, doğuştan gelen ya da yaşamın ilk zamanlarında ortaya çıkan fakat bireylerin gelişimini etkileyen bir tür nörogelişimsel farklılıktır. Otizmli bireyleri hayata hazırlamak, günlük yaşam pratikleri kazanmalarına öncelik tanımak toplumsal ve bireysel yaşamlarında bilimsel, psikolojik, sosyolojik, kültürel, fiziksel olarak bir bütünlük içerisinde kapsayıcı ve destekleyici alanlar oluşturmak günümüz dünyası için öncelikli bir gerekliliği belirtmektedir. Bu çalışma otizmli bireylerin toplumsal adaptasyon ve sosyal etkileşim süreçlerini kolaylaştırmayı, el beceri ve meslek edinimine, özgüven kaza...",
+    "summary_and_outputs": "11.05–11.10.2025'te Efeler Belediyesi yürütücülüğünde 15–30 yaş 12 hafif/orta OSB'li genç ve yetişkine şevketi bostan dikiminden meslek mutfağında işleme ve sunuma dek aşamalı bağımsız yaşam/istihdam eğitimi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Belediye yürütücülüğü + 15–30 yaş yetişkin OSB'lilerde bağımsız yaşam ve meslek mutfağı"
     ],
     "urls": [
       {
@@ -13713,24 +13669,22 @@
         "url": "https://www.facebook.com/EfelerBelediyesi/videos/otizm-ya%C5%9Fam-merkezimizde-e%C4%9Fitim-g%C3%B6ren-%C3%B6zel-bireylerimizle-birlikte-umut-dolu-bir/559366650565863/",
         "type": "Proje Web Sitesi"
       }
-    ],
-    "id": "T4008-254"
+    ]
   },
   {
+    "id": "T4008-255",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B578",
     "title": "Otizm Spektrum Bozukluğu Olan Çocukların Sosyal Becerilerinin Geliştirilmesinde Etkili Uygulamalar-2",
     "lead_and_institution": "DAVUT ATIŞ — TEPEBAŞI NAFİYE-HÜSEYİN KÜÇÜKOĞLU HALK EĞİTİMİ MERKEZİ",
     "institution_type": "Kamu Kurumu / HEM / Vakıf",
-    "city": "Belirtilmemiş",
-    "region": "Belirtilmemiş / Türkiye Geneli",
+    "city": "Eskişehir",
+    "region": "İç Anadolu",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
+      "Sanat, Drama, Tiyatro & Kültürel Miras"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -13739,38 +13693,37 @@
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
-      "Ebeveyn / Vasi / Bakım Veren",
-      "Öğretmenler"
+      "Öğretmenler",
+      "Ebeveyn / Vasi / Bakım Veren"
     ],
     "only_special_needs_bonus_potential": false,
-    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
+    "family_model": "Doğrudan Ebeveyn/Aile Odaklı",
     "implementation_methods": [
-      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
     ],
-    "summary_and_outputs": "(10.11.2025 – 14.11.2025) Otizm Spektrum Bozukluğu Olan Çocukların Sosyal Becerilerinin Geliştirilmesinde Etkili Uygulamalar-2 projesi ile Otizm Spektrum Bozukluğu (OSB) olan çocukların sosyal becerilerinin desteklenmesi ve güçlendirilmesi için öğretmen ve ebeveynlere yönelik planlanan eğitim etkinlikleri ile onların proaktif yaklaşımlar benimsemeleri ve bu becerilere ilişkin yeterliklerinin geliştirilmesi hedeflenmektedir. Bu temel hedef doğrultusunda anaokulu ve ilkokul kademesinde OSB?li öğrencilerle çalışan okul öncesi ve sınıf öğretmenlerine; Sosyal Öykü Aracılığıyla Sosyal Beceri Öğretimi, Oyun Yoluyla Sosyal Becerilerin Desteklenmes...",
-    "is_recurring_series": false,
-    "series_name": null,
+    "summary_and_outputs": "10–14 Kas 2025'te Eskişehir'de okul öncesi/sınıf öğretmenleri ve OSB'li çocuk ebeveynlerine 5 günlük sosyal öykü, videoyla model olma, fırsat öğretimi, müzik, yoga ve dijital oyun destekli sosyal beceri eğitimi (222B037 devamı).",
+    "is_recurring_series": true,
+    "series_name": "OSB Sosyal Becerilerinin Geliştirilmesinde Etkili Uygulamalar (1–2)",
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (125B578)",
         "url": "https://4000.tubitak.gov.tr/4008/125b578",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-255"
+    ]
   },
   {
+    "id": "T4008-256",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B579",
-    "title": "Sessiz Mucitler - Yapay Zeka",
+    "title": "Sessiz Mucitler - Yapay Zekâ",
     "lead_and_institution": "YASİN VURGUN — ADNAN AKGÜL ÖZEL EĞİTİM MESLEK LİSESİ",
     "institution_type": "Özel Eğitim / Resmî Okul",
     "city": "Konya",
@@ -13778,13 +13731,12 @@
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
       "Yapay Zekâ Merkezli",
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
+      "Doğa, Ekoterapi, Tarım & İklim",
+      "Sanat, Drama, Tiyatro & Kültürel Miras"
     ],
     "is_ai_focused": true,
-    "ai_role": "YZ Destekli Sanat, Masal ve Yaratıcı Üretim",
+    "ai_role": "Doğrudan ÖG Birey / Aile İçin Erişilebilir YZ Kullanımı",
     "disability_groups": [
       "İşitme Yetersizliği"
     ],
@@ -13796,10 +13748,11 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Yapay Zekâ Uygulamaları / Üretken YZ",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
       "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal"
     ],
-    "summary_and_outputs": "(10.11.2025 – 14.11.2025) Sessiz Mucitler - Yapay Zeka projesinin temel amacı, işitme engelli öğrencilerin bilimsel düşünme, merak ve yaratıcılık becerilerini geliştirmek, 21. yüzyıl becerilerine yönelik hazırlık yapmalarını sağlamak ve bilim kültürünü yaygınlaştırmaktır. Proje, özel gereksinimli bireylerin bilim, teknoloji, yapay zekâ, çevre bilinci ve sanat alanlarında aktif bir şekilde yer almasını teşvik ederek, onların bilişsel, sosyal, motor ve görsel becerilerini geliştirmeyi hedeflemektedir. Proje, Türkiye genelindeki 32 işitme engelli ortaokulunda öğrenim gören 7. ve 8. sınıf öğrencilerini hedeflemektedir. 15 öğrencinin katılımıyl...",
+    "summary_and_outputs": "10–14 Kas 2025'te Türkiye genelinden 15 işitme engelli 7.–8. sınıf öğrencisine Konya'da konaklamalı ve işaret dili tercümanları eşliğinde yapay zekâ uygulamaları, robotik-kodlama, 3D tasarım ve doğada sanat kampı.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -13807,7 +13760,8 @@
     "similarity_to_my_project": "Yüksek (Doğrudan Referans & Farklılaşma)",
     "similarity_reasons": [
       "YZ merkezli tasarım",
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "İşitme engelli öğrencilerde TİD tercümanlı erişilebilir YZ & kodlama kampı",
+      "Önceki 126B232 başvurusunda atıf yapılan doğrudan rakip/referans"
     ],
     "urls": [
       {
@@ -13840,25 +13794,24 @@
         "url": "https://yieo.meb.k12.tr/icerikler/sessiz-mucitler-yapay-zeka-isimli-4008-tubitak-projesi-tamamlandi_16837737.html",
         "type": "Haber / Duyuru"
       }
-    ],
-    "id": "T4008-256"
+    ]
   },
   {
+    "id": "T4008-257",
     "call_period": "3. Çağrı (2024/1)",
     "call_year": 2024,
     "project_code": "125B595",
-    "title": "Kapsayıcı Bilim, Sanat Ve Teknoloji Buluşmaları",
+    "title": "Kapsayıcı Bilim, Sanat ve Teknoloji Buluşmaları",
     "lead_and_institution": "MEHMET ÇAĞLAR COŞAR — KARABAĞLAR BİLİM VE SANAT MERKEZİ",
     "institution_type": "BİLSEM",
     "city": "İzmir",
     "region": "Ege",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Doğa, Ekoterapi, Tarım & İklim",
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -13867,23 +13820,25 @@
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
-      "Öğretmenler"
+      "Özel Gereksinimli Bireyler"
     ],
-    "only_special_needs_bonus_potential": false,
+    "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
     ],
-    "summary_and_outputs": "(05.10.2025 – 11.10.2025) Bu projede, hafif düzey zihinsel yetersizliği bulunan özel gereksinimli kaynaştırma öğrencilerin eğitim süreçlerini zenginleştirerek, akademik alanların yanında, sosyal-duygusal, sanatsal, teknoloji kullanımı, uyum ve iş birliği becerilerinde kapsamlı bir gelişim elde etmelerine destek olmak amaçlanmaktadır. Proje, bilim, sanat, teknoloji, doğa bilimleri ve bağımsız yaşam becerileri olmak üzere beş genel başlık altında ele alınan ve alan uzmanları ile öğretmenlerin iş birliğiyle geliştirilen etkinlikleri içermektedir. Disiplinler arası bir yaklaşım benimsenen etkinliklerle hedef kitlenin geniş bir gelişim alanına...",
+    "summary_and_outputs": "05–11 Eki 2025'te İzmir metropol ilçelerinden 15 hafif zihinsel engelli 5.–6. sınıf kaynaştırma öğrencisine DEÜ, Ege Ü. ve belediye iş birliğiyle 6 günlük bilim, sanat, teknoloji, doğa ve bağımsız yaşam okulu.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Bağımsız yaşam becerileri + teknoloji destekli kapsayıcı uygulama"
     ],
     "urls": [
       {
@@ -13891,10 +13846,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/125b595",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-257"
+    ]
   },
   {
+    "id": "T4008-258",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B175",
@@ -13903,12 +13858,11 @@
     "institution_type": "Özel Eğitim / Resmî Okul",
     "city": "Samsun",
     "region": "Karadeniz",
-    "call_area": "Doğa Bilimleri",
+    "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
+      "Sanat, Drama, Tiyatro & Kültürel Miras"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -13922,16 +13876,19 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Etkileşimli Uygulama Atölyesi"
+      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
     ],
-    "summary_and_outputs": "(13.07.2026 – 17.07.2026) Bu projede hafif düzeyde Otizm Spektrum Bozukluğu (OSB) tanılı ortaokul öğrencilerinin matematiksel problem çözme becerilerini günlük yaşam bağlamında kullanabilmelerinin desteklenmesi amaçlanmaktadır. Alanyazında bu öğrencilerin temel matematiksel işlemleri akademik düzeyde yapabilmelerine rağmen, bu bilgileri market alışverişi, bütçe yönetimi ve paylaşım gibi gerçek yaşam durumlarına transfer etmede güçlük yaşadıkları belirtilmektedir. “Hayatta Matematik Var” projesi, bu transfer sorununa çözüm üretmek üzere matematik öğretimini sosyal öyküler ve gerçek yaşam senaryoları ile bütünleştiren kapsayıcı bir uygulama...",
+    "summary_and_outputs": "13–17 Tem 2026'da 8 hafif düzey OSB'li ortaokul öğrencisine sosyal öykü, şema temelli öğretim, drama ve oyunla dört işlemin market alışverişi ve bütçe yönetimi gibi gerçek yaşam durumlarına transferi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Bağımsız yaşam / gerçek yaşam ortamına (market, bütçe) aşamalı beceri transfer modeli"
     ],
     "urls": [
       {
@@ -13944,21 +13901,20 @@
         "url": "https://www.19mayisgazetesi.com/haber-tubitak-destekli-hayatta-matematik-var-projesiyle-matematik-gunluk-yasama-tasiniyor-12962.html",
         "type": "Haber / Duyuru"
       }
-    ],
-    "id": "T4008-258"
+    ]
   },
   {
+    "id": "T4008-259",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B331",
-    "title": "Arkadaşimin Dünyasi",
+    "title": "Arkadaşımın Dünyası",
     "lead_and_institution": "GÜLAY KOLDAŞ — İSTANBUL ARNAVUTKÖY İLÇE MİLLİ EĞİTİM MÜDÜRLÜĞÜ",
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "İstanbul",
     "region": "Marmara",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Öğretmen, Aile/Vasi & Akran Ekosistemi"
@@ -13976,13 +13932,12 @@
     "only_special_needs_bonus_potential": false,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "Akran Aracılı / Tersine Kaynaştırma / Mentörlük",
       "STEM/STEAM, Deney & Mühendislik Tasarımı",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
-      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
-      "Akran Aracılı / Tersine Kaynaştırma / Mentörlük"
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
     ],
-    "summary_and_outputs": "(20.05.2026 – 06.11.2026) Projenin ana amacı akran öğrenmesi yoluyla okul öncesi kademesinde bulunan hafif düzeyde zihinsel yetersizliğe sahip öğrencilere oyun, drama ve STEM etkinlikleri yapılarak öğrenmeler gerçekleştirilmesidir. Uygulanacak etkinliklerle hem öğretici hem de öğrenen öğrencilerin sosyal becerilerinin geliştirilmesi, kaynaştırma yoluyla öğretimin sağlanması ve özel gereksinimli bireylerin en az kısıtlanmış ortamda öğrenmelerinin sağlanması hedeflenmektedir. Bu kapsamda Arnavutköy ilçesinde bulunan Erdoğan Demirören Özel Eğitim Anaokulu?ndan belirlenen 10 öğrenci ile Arnavutköy Devlet Hastanesi Hacı Hüseyin Bursalı Anaokulu...",
+    "summary_and_outputs": "20.05–06.11.2026'da Arnavutköy'de 10 hafif zihinsel engelli anaokulu öğrencisiyle 10 tipik gelişen akranın eşleştirildiği akran öğrenmesi temelli 10 oyun, drama ve STEM atölyesi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -13995,10 +13950,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b331",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-259"
+    ]
   },
   {
+    "id": "T4008-261",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B339",
@@ -14007,10 +13962,10 @@
     "institution_type": "Bilim Merkezi",
     "city": "Antalya",
     "region": "Akdeniz",
-    "call_area": "Sosyal ve Beşeri Bilimler",
+    "call_area": "Doğa Bilimleri",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik"
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
+      "Genel Kapsayıcı Bilim & Toplumsal Katılım"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -14024,9 +13979,10 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "(19.05.2026 – 22.05.2026) Yürütülecek dört günlük festival ile katılımcılara toplumun bir parçası olduğunu hissettirerek, bilimsel aktiviteler uygulanacaktır. Bilim Merkezleri bilimi yayma noktaları olarak özel gereksinimli bireylere de bilimsel bilgiyi aktarabilmelidir. Her ne kadar özel gereksinimli bireylerin eğitim süreci ve işleyişi farklı olsa da bilimsel bilgiye bir festival havasında ulaşmaları imkansız değildir. Oyunlaştırılmış aktiviteler, bilimsel modeller ve Bilim Şovlarıyla Antalya Bilim Merkezi'nde bu imkan sağlanacaktır.",
+    "summary_and_outputs": "19–22 May 2026'da Antalya Bilim Merkezi'nde zihinsel yetersizliği olan bireylere yönelik 4 günlük oyunlaştırılmış bilim istasyonları, bilimsel modeller ve bilim şovları festivali.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -14039,10 +13995,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b339",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-261"
+    ]
   },
   {
+    "id": "T4008-262",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B388",
@@ -14051,7 +14007,7 @@
     "institution_type": "Özel Eğitim / Resmî Okul",
     "city": "Ordu",
     "region": "Karadeniz",
-    "call_area": "Doğa Bilimleri",
+    "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
@@ -14066,17 +14022,16 @@
     "group_structure": "Çoklu Engel Grubu (Paralel/Karma)",
     "stakeholders": [
       "Özel Gereksinimli Bireyler",
-      "Ebeveyn / Vasi / Bakım Veren",
       "Tipik Gelişen Akranlar / Kardeşler"
     ],
     "only_special_needs_bonus_potential": false,
-    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
+    "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
+      "Akran Aracılı / Tersine Kaynaştırma / Mentörlük",
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
-      "Akran Aracılı / Tersine Kaynaştırma / Mentörlük"
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
     ],
-    "summary_and_outputs": "(15.06.2026 – 19.06.2026) Özel gereksinimli bireylerin toplumsal yaşama tam ve etkin katılımını sağlamak kapsayıcı bir toplum yapısı için büyük önem taşımaktadır. Özel gereksinimli bireylere grup çalışmalarıyla yürütülecek sosyal etkinliklerle, toplumsal katılımına yönelik gerekli destek sağlanabilir. Projede, özel gereksinimli bireylerin tipik gelişim gösteren akran mentörlüğünde iş birliği yaparak sosyal etkinlikler aracılığıyla ortak bir ürün ortaya koyma ve grupla beraber çalışma sürecinin incelenmesi amaçlanmaktadır. Ayrıca, süreç içerisinde yapılacak doğa gezisi etkinlikleriyle ve sergi etkinlikleriyle öğrencilerin ve ebeveynlerinin...",
+    "summary_and_outputs": "15–19 Haz 2026'da 13 özel eğitim öğrencisi (4 OSB, 9 hafif zihinsel) ile 13 tipik gelişen akran mentörün (N=26) 5 gün boyunca ortak sanat üretimi, doğa gezisi ve sergi etkinliği; nitel durum çalışması.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -14089,10 +14044,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b388",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-262"
+    ]
   },
   {
+    "id": "T4008-263",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B430",
@@ -14103,7 +14058,9 @@
     "region": "Akdeniz",
     "call_area": "Doğa Bilimleri",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim"
+      "Doğa, Ekoterapi, Tarım & İklim",
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
+      "Sanat, Drama, Tiyatro & Kültürel Miras"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -14117,9 +14074,11 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
     ],
-    "summary_and_outputs": "(15.06.2026 – 26.06.2026) Bu proje; Mersin?de ilkokul 2, 3 ve 4. sınıf seviyesinde öğrenim gören ve özel öğrenme güçlüğü tanısı bulunan öğrencilerin kendini yönetme becerilerini, bilişsel süreçlerini ve sosyal duygusal ilerlemelerine destek olmayı amaçlamaktadır. Projemiz, özel gereksinimli bireylerin erken yaşta bilimsel, tecrübeye dayalı ve doğa temelli öğrenme süreçleriyle etkileşimini artırarak günlük hayatta daha bağımsız, farkındalıkları daha yüksek ve öz düzenleme becerileri gelişmiş birer bireyler olmalarına katkı sunmayı hedeflemektedir. Projede, 2 farklı etkinlik dönemi planlanmış olup, her 2 dönemde de aynı içerik ve yöntemler u...",
+    "summary_and_outputs": "15–26 Haz 2026'da 2 etkinlik döneminde toplam 20 ÖÖG'li ilkokul (2.–4. sınıf) öğrencisine Mersin Bilim Köyü ve Orman Okulu'nda öz düzenleme, dikkat ve kendini yönetme odaklı doğa, oyun ve drama atölyeleri.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -14132,10 +14091,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b430",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-263"
+    ]
   },
   {
+    "id": "T4008-264",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B433",
@@ -14146,8 +14105,6 @@
     "region": "İç Anadolu",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
@@ -14157,16 +14114,15 @@
     ],
     "group_structure": "Genel / Karma Özel Gereksinim",
     "stakeholders": [
-      "Öğretmenler",
-      "Tipik Gelişen Akranlar / Kardeşler"
+      "Öğretmenler"
     ],
     "only_special_needs_bonus_potential": false,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
-      "Akran Aracılı / Tersine Kaynaştırma / Mentörlük"
+      "Uygulamalı Atölye & Çalıştay",
+      "Etkileşimli Uygulama Atölyesi"
     ],
-    "summary_and_outputs": "(24.08.2026 – 16.10.2026) Proje Özeti a) Amaç: Okul yaşamı tüm çocukların gelişimlerini ve öğrenmelerini destekleyecek yaşantılar içermekle birlikte okula başlangıç süreci çocuklar için alışılması zor özellikler barındırabilmektedir. Özellikle gelişim ve öğrenme özellikleri olarak akranlarından farklı olan özel gereksinimli çocuklar için bu süreç desteklenmesi gereken bir durum olarak karşımıza çıkmaktadır. Bu projede kapsayıcı okul öncesi sınıflarda eğitim almaya başlayacak özel gereksinimli çocukların anaokuluna geçiş sürecini öğretmenleri aracılığıyla desteklemek amaçlanmaktadır. b) Kapsam ve Hedef Kitle: Proje, özel gereksinimli çocukl...",
+    "summary_and_outputs": "24 Ağu–16 Eki 2026'da Çankırı merkezdeki 8 kapsayıcı anaokulunun öğretmenlerine özel gereksinimli çocukların okula geçişini destekleme eğitimi + dönem içi saha ve çevrim içi geri bildirim koçluğu.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -14179,23 +14135,23 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b433",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-264"
+    ]
   },
   {
+    "id": "T4008-265",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B509",
-    "title": "Serebral Palsi'De Anne Destek Programı: Farkındalık Ve İyilik Hali Projesi",
+    "title": "Serebral Palsi'de Anne Destek Programı: Farkındalık ve İyilik Hali Projesi",
     "lead_and_institution": "SEDANUR GÜRLEK — AFYONKARAHİSAR SAĞLIK BİLİMLERİ Ü.",
     "institution_type": "Üniversite",
     "city": "Afyonkarahisar",
     "region": "Ege",
-    "call_area": "Doğa Bilimleri",
+    "call_area": "Tıbbi Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Öğretmen, Aile/Vasi & Akran Ekosistemi",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
+      "Sanat, Drama, Tiyatro & Kültürel Miras"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -14204,15 +14160,16 @@
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
       "Ebeveyn / Vasi / Bakım Veren"
     ],
     "only_special_needs_bonus_potential": false,
-    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
+    "family_model": "Doğrudan Ebeveyn/Aile Odaklı",
     "implementation_methods": [
-      "Etkileşimli Uygulama Atölyesi"
+      "Uygulamalı Atölye & Çalıştay",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Klinik / Terapötik Müdahale & Spor/Hareket"
     ],
-    "summary_and_outputs": "(17.09.2026 – 25.09.2026) Serebral Palsi'de Anne Destek Programı: Farkındalık ve İyilik Hali Projesi?nde; Serebral Palsi (SP)`li çocuklarına bakım veren annelerin karşılaştıkları problemlerin belirlenmesi, bilgi ve beceri düzeylerinin artırılması ve iyilik hallerinin desteklenmesi amaçlanmaktadır. Proje kapsamında, belirlenen dâhil edilme kriterlerine göre seçilecek SP tanılı çocuğa sahip 15 anne katılımcı olarak yer alacaktır. Katılımcılara Afyonkarahisar Rehberlik ve Araştırma Merkezi ve Afyonkarahisar Kardelen Kaya Özel Eğitim ve Rehabilitasyon Merkezi aracılığı ile ulaşılacaktır. Projeye Afyonkarahisar merkezde ikamet eden anneler dahi...",
+    "summary_and_outputs": "17–25 Eyl 2026'da (4 gün) Serebral Palsili çocuk annelerinden oluşan 15 katılımcıya bakım yükü yönetimi, fizyoterapist iletişimi, sürdürülebilir ev planı, ebru, mandala ve aktif egzersiz programı.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -14225,10 +14182,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b509",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-265"
+    ]
   },
   {
+    "id": "T4008-266",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B528",
@@ -14240,10 +14197,8 @@
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
       "Yapay Zekâ Merkezli",
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
       "Afet, Koruyucu Güvenlik, Mahremiyet & Dijital Güvenlik"
     ],
     "is_ai_focused": true,
@@ -14259,9 +14214,10 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Yapay Zekâ Uygulamaları / Üretken YZ",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
+      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj"
     ],
-    "summary_and_outputs": "(09.06.2026 – 25.06.2026) Bu projenin amacı; özel eğitim meslek okullarında öğrenim gören hafif düzeyde zihinsel engelli öğrencilerin ve örgün ortaokullarda öğrenim gören kaynaştırma öğrencilerinin dijital okuryazarlık ve teknoloji becerilerini güçlendirmek, onların günlük yaşamlarında karşılaşabilecekleri siber zorbalık, dijital istismar ve internet güvenliğine yönelik konulardaki farkındalıklarını artırmak ve potansiyel iş fırsatlarında daha bağımsız ve başarılı olmalarını desteklemektir. Proje; hedef kitlesindeki öğrencilerin dijital dünyada etkili ve güvenli bir şekilde iletişim kurmalarını, bilgiye erişmelerini, yapay zekâ ve güncel t...",
+    "summary_and_outputs": "09–25 Haz 2026'da 2 dönemde (10 gün) 48 hafif zihinsel engelli öğrenciye (24 meslek okulu + 24 kaynaştırma) yapay zekâ ve dijital teknolojilerle bağımsız yaşam, siber güvenlik, VR simülasyon ve İŞKUR kariyer eğitimi.",
     "is_recurring_series": true,
     "series_name": "Dijital İz'imin Farkındayım (1–2)",
     "has_academic_publication": false,
@@ -14269,7 +14225,8 @@
     "similarity_to_my_project": "Yüksek (Doğrudan Referans & Farklılaşma)",
     "similarity_reasons": [
       "YZ merkezli tasarım",
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Bağımsız yaşam ve kariyer için YZ kolaylaştırıcılığı",
+      "Dijital güvenlik / siber zorbalıktan korunma + VR simülasyon"
     ],
     "urls": [
       {
@@ -14277,71 +14234,22 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b528",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-266"
+    ]
   },
   {
-    "call_period": "2. Çağrı (2023/1)",
-    "call_year": 2023,
-    "project_code": "124B108",
-    "title": "Girişimcilikte Kadının Gücü: Engelleri Birlikte Aşalım, Fırsatları Birlikte Yakalayalım!",
-    "lead_and_institution": "NESLİHAN CANPOLAT ÇIĞ — TOKAT GAZİOSMANPAŞA Ü.",
-    "institution_type": "Üniversite",
-    "city": "Tokat",
-    "region": "Karadeniz",
-    "call_area": "Sosyal ve Beşeri Bilimler",
-    "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
-    ],
-    "is_ai_focused": false,
-    "ai_role": null,
-    "disability_groups": [
-      "Fiziksel Yetersizlik"
-    ],
-    "group_structure": "Tek Engel Grubu Odaklı",
-    "stakeholders": [
-      "Özel Gereksinimli Bireyler",
-      "Ebeveyn / Vasi / Bakım Veren"
-    ],
-    "only_special_needs_bonus_potential": false,
-    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
-    "implementation_methods": [
-      "Etkileşimli Uygulama Atölyesi"
-    ],
-    "summary_and_outputs": "(07.04.2025 – 13.04.2025) Projenin amacı; fiziksel yetersizlik tanısı olan yetişkin kadınlara girişimciliğe ilişkin temel bilgi ve düşünme becerilerini kazandırmak, söz konusu kadınların girişimcilik süreci ile ilgili farkındalıklarını artırmak ve iş fikirlerini hayata geçirmeye özendirmektir. Kapsayıcı girişimcilik bakış açısıyla, dezavantajlı gruplar da girişimci faaliyetlerle ekonomik ve sosyal hayatın içinde yer almakta ve geleceklerini planlamaktadır. Girişimcilikte kapsayıcı yaklaşım toplumun tüm bireylerine kendi işini kurma ve yönetme konusunda eşit fırsat sunmaktadır. Aile ve Sosyal Hizmetler Bakanlığı yayınladığı Engelli Hakları...",
-    "is_recurring_series": false,
-    "series_name": null,
-    "has_academic_publication": false,
-    "publication_note": null,
-    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
-    "urls": [
-      {
-        "label": "TÜBİTAK 4008 Proje Kartı (124B108)",
-        "url": "https://4000.tubitak.gov.tr/4008/124b108",
-        "type": "TÜBİTAK Proje Kartı"
-      }
-    ],
-    "id": "T4008-266"
-  },
-  {
+    "id": "T4008-267",
     "call_period": "2. Çağrı (2023/1)",
     "call_year": 2023,
     "project_code": "124B247",
-    "title": "\"Engelsiz Gelecek İçin Stem Yolculuğu\"",
+    "title": "Engelsiz Gelecek İçin STEM Yolculuğu",
     "lead_and_institution": "TUĞÇE İNANAN — ADANA İL MİLLİ EĞİTİM MÜDÜRLÜĞÜ",
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "Adana",
     "region": "Akdeniz",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
+      "Doğa, Ekoterapi, Tarım & İklim"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -14355,41 +14263,39 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
       "STEM/STEAM, Deney & Mühendislik Tasarımı",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
       "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
     ],
-    "summary_and_outputs": "(16.12.2024 – 20.12.2024) Zihinsel yetersizliği olan öğrenciler dikkat, akıl yürütme, sosyal yaşam becerileri, hafıza ve bilgi transfer etme gibi birçok konuda sınırlılık yaşamaktadır. Bu sınırlılıklar bilişsel performans gerektiren ve soyut kavramlar içeren fen bilimleri alanında da yetersizlik yaşamalarına sebep olmaktadır. Her ne kadar son yıllarda fen eğitimi alanında zihinsel engelli öğrencilere yönelik bir değişim gerçekleşmiş olsa da, engelli bireylerin STEM eğitimi dünyasında var oluşu bütünsel olarak gerçekleşmemiştir (Jimenez, Croft, Twine & Gorey, 2021). STEM eğitimi akademik becerinin yanında engelli bireylerin toplum içindeki...",
+    "summary_and_outputs": "16–20 Ara 2024'te Güney Adana'dan 40 hafif/orta zihinsel engelli ortaokul öğrencisine (20+20) Adana Bilim Sanat Akademisi, Botanik Bahçesi ve UZAYMER Gözlemevi'nde astronomi, botanik, mühendislik STEM etkinlikleri ve sergi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (124B247)",
         "url": "https://4000.tubitak.gov.tr/4008/124b247",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-267"
+    ]
   },
   {
+    "id": "T4008-268",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B119",
-    "title": "Doğadan Yaşama: Özel Gereksinimli Bireyler Ve Aileleri İçin Yetişkinliğe Geçiş Süreci Destek Kampı",
+    "title": "Doğadan Yaşama: Özel Gereksinimli Bireyler ve Aileleri İçin Yetişkinliğe Geçiş Süreci Destek Kampı",
     "lead_and_institution": "MEHTAP KOT — TRABZON Ü. FATİH EĞİTİM F. ÖZEL EĞİTİM B.",
     "institution_type": "Üniversite",
     "city": "Trabzon",
     "region": "Karadeniz",
-    "call_area": "Doğa Bilimleri",
+    "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
+      "Doğa, Ekoterapi, Tarım & İklim",
       "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
@@ -14406,16 +14312,17 @@
     "only_special_needs_bonus_potential": false,
     "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj"
     ],
-    "summary_and_outputs": "(21.09.2026 – 25.09.2026) Zihin yetersizliği ve/veya otizm spektrum bozukluğu olan bireylerin toplumda bağımsız bireyler olarak yaşamlarını sürdürebilmeleri, eğitim sonrası dönemde kazandıkları becerileri gerçek yaşam bağlamlarında kullanabilmeleri ve ailelerinin bu süreçte etkili rehberlik ile destek hizmetlerine erişebilmesiyle yakından ilişkilidir. Ancak eğitimden yetişkinliğe geçiş döneminde bireylerin bağımsız yaşam ve sosyal katılım becerileri yeterince desteklenememekte; aileler ise bilgi, yönlendirme ve psikososyal destek gereksinimleri açısından sınırlılıklar yaşayabilmektedir. Bu gereksinimlerden hareketle önerilen proje, doğa te...",
+    "summary_and_outputs": "21–25 Eyl 2026'da 15 özel eğitim meslek okulu öğrencisi (zihin/OSB) ve 15 bakım veren aile üyesine 4 günlük doğa kampında günlük yaşam, güvenli yaşam ve yetişkinliğe geçiş psikoeğitimi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
+    "similarity_to_my_project": "Yüksek (Doğrudan Referans & Farklılaşma)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Yetişkinliğe geçiş (ÇA-6 boşluğu) + bağımsız yaşam + ÖG birey ve aile eş zamanlı destek modeli"
     ],
     "urls": [
       {
@@ -14423,10 +14330,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b119",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-268"
+    ]
   },
   {
+    "id": "T4008-269",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B161",
@@ -14437,9 +14344,8 @@
     "region": "İç Anadolu",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -14448,22 +14354,22 @@
     ],
     "group_structure": "Genel / Karma Özel Gereksinim",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
       "Öğretmenler"
     ],
     "only_special_needs_bonus_potential": false,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Etkileşimli Uygulama Atölyesi"
+      "Uygulamalı Atölye & Çalıştay",
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
     ],
-    "summary_and_outputs": "(24.09.2026 – 03.10.2026) Bu proje, kapsayıcı Almanca öğretiminde öğretmenlerin bilgi, beceri ve öz-yeterliklerini birlikte geliştirmeyi hedefleyen bütüncül ve kanıt temelli bir mesleki gelişim modeli olarak tasarlanmıştır. Proje çerçevesinde kapsayıcı eğitim ortamlarında Almanca öğretimini gerçekleştirebilmeleri amacıyla Almanca öğretmenlerine yönelik olarak eğitim atölyeleri tasarlanacak ve eğitimler gerçekleştirilecektir. Bu doğrultuda Almanca öğretmenlerinin bilgi ve beceri kazanmaları hedeflenmektedir. Eğitim atölyeleri, pedagoji alanındaki ampirik araştırmalardan elde edilen kanıtlara dayanmaktadır ve Eskişehir ili genelindeki kapsay...",
+    "summary_and_outputs": "24 Eyl–03 Eki 2026'da Eskişehir'deki Almanca öğretmenlerine Evrensel Öğrenme Tasarımı (UDL 3.0), TPR, çok duyulu dil öğretimi ve dijital materyal uyarlama odaklı yoğunlaştırılmış mikro-öğretim atölyeleri.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "CAST (2024) UDL 3.0 ilkeleri ve dijital-kapsayıcı dönüşüm pedagojik çerçevesi"
     ],
     "urls": [
       {
@@ -14471,10 +14377,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b161",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-269"
+    ]
   },
   {
+    "id": "T4008-270",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B249",
@@ -14483,8 +14389,9 @@
     "institution_type": "Üniversite",
     "city": "Ankara",
     "region": "İç Anadolu",
-    "call_area": "Tarımsal Bilimler",
+    "call_area": "Tıbbi Bilimler",
     "themes": [
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
       "Doğa, Ekoterapi, Tarım & İklim",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
     ],
@@ -14500,27 +14407,26 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
     ],
-    "summary_and_outputs": "(25.09.2026 – 27.10.2026) Amaç: Bu projenin amacı, özel gereksinimli kol ve el fonksiyonları etkilenmiş serebrel palsili(SP?li) çocuklarda doğa destekli rehabilitasyon uygulamalarını bütüncül bir yaklaşımla ele alarak somatosensoriyel girdiyi artırmak ve buna bağlı olarak kol ve el motor fonksiyonları, iki elin birlikte kullanımı ve/veya etkilenen elin fonksiyonel kullanımı, seçilmiş bilişsel beceriler ile günlük yaşam aktivitelerine katılımın desteklenmesini ve geliştirilmesini hedeflemektir. Kapsam ve Hedef Kitle: Proje, 5?18 yaş aralığında, kol ve el fonksiyonları etkilenmiş SP tanılı çocukları kapsamaktadır. Müdahale süreci; rehabilita...",
+    "summary_and_outputs": "25 Eyl–27 Eki 2026'da 5–18 yaş kol-el fonksiyonu etkilenmiş Serebral Palsili çocuklara 6 hafta (haftada 2 gün) rehabilitasyon merkezi ve Ziraat Fakültesi'nde doğa destekli üst ekstremite rehabilitasyonu.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (126B249)",
         "url": "https://4000.tubitak.gov.tr/4008/126b249",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-270"
+    ]
   },
   {
+    "id": "T4008-271",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B253",
@@ -14529,11 +14435,11 @@
     "institution_type": "Özel Eğitim / Resmî Okul",
     "city": "Adana",
     "region": "Akdeniz",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Sanat, Drama, Tiyatro & Kültürel Miras"
+      "Sanat, Drama, Tiyatro & Kültürel Miras",
+      "Sağlık, Rehabilitasyon, Beslenme & Spor"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -14548,11 +14454,11 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
-      "Klinik / Terapötik Müdahale & Spor/Hareket"
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
     ],
-    "summary_and_outputs": "(23.11.2026 – 28.11.2026) Günümüz kentsel yaşam koşulları, çocukların doğayla bağlarının zayıflamasına, buna bağlı olarak da \"doğa yoksunluğu\" sendromu ile duygusal ve davranışsal sorunların artmasına neden olmaktadır. Özellikle duygu ve davranış bozukluğuna (DDB) sahip öğrenciler için bu durum; sosyal uyum, öz düzenleme ve iletişim becerilerinde belirgin güçlükler ortaya çıkarmaktadır. Literatürde insanın doğayla olan derin bağını vurgulayan Biyofili Hipotezi ve doğanın yenileyici etkisini açıklayan Dikkat Yenileme Teorisi, bu tür sorunların çözümünde doğa tabanlı yaklaşımların önemine işaret etmektedir. Doğa terapisi (ekoterapi), bireyin...",
+    "summary_and_outputs": "23–28 Kas 2026'da duygu ve davranış bozukluğu tanılı 15 lise öğrencisine (9.–10. sınıf) Biyofili Hipotezi temelinde ekoterapi, sanat terapisi, yaratıcı yazma, drama ve duyu bütünleme uygulamaları.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -14565,10 +14471,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b253",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-271"
+    ]
   },
   {
+    "id": "T4008-272",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B261",
@@ -14579,11 +14485,13 @@
     "region": "Karadeniz",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
+      "Yapay Zekâ Merkezli",
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
+      "Afet, Koruyucu Güvenlik, Mahremiyet & Dijital Güvenlik"
     ],
-    "is_ai_focused": false,
-    "ai_role": null,
+    "is_ai_focused": true,
+    "ai_role": "YZ Destekli Sanat, Masal ve Yaratıcı Üretim",
     "disability_groups": [
       "Zihin Yetersizliği"
     ],
@@ -14594,16 +14502,20 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
+      "Yapay Zekâ Uygulamaları / Üretken YZ",
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "(28.09.2026 – 02.10.2026) Projenin temel amacı, hafif düzey zihinsel yetersizliği bulunan ilkokul öğrencilerinin dijital yetkinliklerini günlük yaşam becerileri temelli etkinlikler aracılığıyla geliştirmektir. Proje, öğrencilerin dijital araçları güvenli, amaçlı ve işlevsel biçimde kullanabilmelerini desteklerken; bağımsız yaşam, sosyal uyum, problem çözme ve yaratıcı düşünme becerilerini güçlendirmeyi hedeflemektedir. Proje, 2025 2026 eğitim-öğretim yılında Rize ili ilkokul düzeyinde öğrenim gören ve hafif düzey zihinsel yetersizliği bulunan 15 özel gereksinimli öğrenci ile gerçekleştirilecektir. Hedef kitle, Rehberlik ve Araştırma Merkez...",
+    "summary_and_outputs": "28 Eyl–02 Eki 2026'da Rize'de Yenilikçi Sınıf (FCL) altyapısında 15 hafif zihinsel engelli ilkokul öğrencisine 8 atölyede günlük yaşam becerileri, YZ destekli dijital hikâyeleştirme, Makey Makey, AR ve 3B yazıcı uygulamaları.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
+    "similarity_to_my_project": "Yüksek (Doğrudan Referans & Farklılaşma)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "YZ destekli dijital hikâyeleştirme",
+      "Bağımsız yaşam becerileri + dijital yetkinlik & güvenlik",
+      "Future Classroom Lab (Yenilikçi Sınıf) modeli + emoji öz-değerlendirme"
     ],
     "urls": [
       {
@@ -14641,23 +14553,21 @@
         "url": "https://www.manset53.com/mobil/haber/tubitak-4008-projesi-basariyla-tamamlandi-5337.html",
         "type": "Haber / Duyuru"
       }
-    ],
-    "id": "T4008-272"
+    ]
   },
   {
+    "id": "T4008-273",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B291",
-    "title": "Sinirlarin Ötesinde Havacilik Ve Uzay Keşfi",
+    "title": "Sınırların Ötesinde Havacılık ve Uzay Keşfi",
     "lead_and_institution": "KÜBRA ŞAHİN TOPÇU — PENDİK BİLİM VE SANAT MERKEZİ",
     "institution_type": "BİLSEM",
     "city": "İstanbul",
     "region": "Marmara",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
-      "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
     ],
     "is_ai_focused": false,
@@ -14673,28 +14583,25 @@
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
       "STEM/STEAM, Deney & Mühendislik Tasarımı",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal",
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
     ],
-    "summary_and_outputs": "(15.06.2026 – 19.06.2026) Havacılık ve uzay, gün geçtikçe genişleyen, heyecan veren ve stratejik öneme sahip çalışma alanlarıdır. Ülkemizde, işitme engelli bireylere havacılık ve uzay alanında bu heyecan verici dünyayı tanıtmak büyük önem taşımaktadır. İşitme engelli bireyler için havacılık ve uzayla ilgili yeterince çalışma bulunmamaktadır. Bu projenin temel amacı, İşitme yetersizliği olan bireylerin havacılık ve uzay bilimlerine yönelik temel kavramları deneyim temelli etkinliklerle tanımalarını sağlamak, bu alanlardaki meslekler hakkında farkındalık kazandırmak ve bilimsel ilgilerini artırmaktır. Proje kapsamında; ülkemizdeki havacılık...",
+    "summary_and_outputs": "15–19 Haz 2026'da 10–13 yaş işitme engelli öğrencilere model uçak, astronot kıyafeti ve güneş sistemi tasarımı ile İstanbul Hava Kuvvetleri Müzesi ve Bursa GUHEM gezileri; rubrik ve bilgi testi değerlendirmesi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
-    "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
-    ],
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
+    "similarity_reasons": [],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (126B291)",
         "url": "https://4000.tubitak.gov.tr/4008/126b291",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-273"
+    ]
   },
   {
+    "id": "T4008-274",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B341",
@@ -14705,7 +14612,8 @@
     "region": "Güneydoğu Anadolu",
     "call_area": "Doğa Bilimleri",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim"
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
+      "Genel Kapsayıcı Bilim & Toplumsal Katılım"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -14719,9 +14627,10 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "STEM/STEAM, Deney & Mühendislik Tasarımı"
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "(26.05.2026 – 29.05.2026) Bu proje, alt ekstremite kısıtlılığı bulunan fiziksel engelli ortaokul ve lise düzeyindeki öğrencilerin bilimsel öğrenme süreçlerine aktif, eşit ve sürdürülebilir biçimde katılımını sağlamak amacıyla tasarlanmıştır. Proje, Bilim Şahinbey bünyesinde erişilebilir öğrenme ilkeleri doğrultusunda yapılandırılmış uygulamalı atölyeler aracılığıyla yürütülecek; katılımcıların fiziksel gereksinimleri gözetilerek düzenlenen öğrenme ortamlarında bilimi yalnızca izleyen değil, doğrudan deneyimleyen bireyler olmaları hedeflenecektir. Planlanan etkinlikler; öğrencilerin problem çözme, gözlem yapma, neden?sonuç ilişkisi kurma ve...",
+    "summary_and_outputs": "26–29 May 2026'da Şahinbey Belediyesi / Bilim Şahinbey bünyesinde alt ekstremite kısıtlılığı olan ortaokul-lise öğrencilerine erişilebilir dokunsal bilim atölyeleri ve rol model söyleşi programı.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -14734,22 +14643,21 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b341",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-274"
+    ]
   },
   {
+    "id": "T4008-275",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B459",
-    "title": "\"Bilimi Hisset: Özel Gereksinimli Bireyler İçin Eğlenceli Fen Bilimleri Etkinlikleri\"",
+    "title": "Bilimi Hisset: Özel Gereksinimli Bireyler İçin Eğlenceli Fen Bilimleri Etkinlikleri",
     "lead_and_institution": "GAMZE AKKAYA — İNÖNÜ Ü. EĞİTİM F. ÖZEL EĞİTİM ÖĞRETMENLİĞİ B.",
     "institution_type": "Üniversite",
     "city": "Malatya",
     "region": "Doğu Anadolu",
     "call_area": "Doğa Bilimleri",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Afet, Koruyucu Güvenlik, Mahremiyet & Dijital Güvenlik"
     ],
     "is_ai_focused": false,
@@ -14766,7 +14674,7 @@
     "implementation_methods": [
       "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "(29.09.2026 – 02.10.2026) Bu proje, hafif düzey zihinsel yetersizlik yaşayan 40 ortaokul öğrencisinin fen bilimleri alanındaki öğrenme deneyimlerini zenginleştirerek bilimsel süreçlere etkin katılımlarını desteklemeyi ve bilim okuryazarlıklarını artırmayı amaçlamaktadır. Proje, 2023 Kahramanmaraş merkezli depremlerden doğrudan etkilenen Malatya ilinde yürütülmekte olup, deprem sonrası süreçte eğitim ortamları ve öğrenme motivasyonu olumsuz etkilenen özel gereksinimli öğrencilerin bilimle yeniden bağ kurmalarını desteklemeyi hedeflemektedir. TÜBİTAK 4008 Bilim ve Toplum Destekleme Programı?nın; özel gereksinimli bireylerin bilimsel bilgiye...",
+    "summary_and_outputs": "29 Eyl–02 Eki 2026'da 6 Şubat depremlerinden etkilenen Malatya'da 40 hafif zihinsel engelli ortaokul öğrencisine sadeleştirilmiş görsel-dokunsal materyallerle 4 günlük fizik, kimya ve biyoloji deney programı.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -14779,19 +14687,19 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b459",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-275"
+    ]
   },
   {
+    "id": "T4008-276",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B494",
-    "title": "Su Kadar Özel Öğrencilerin Su Okuryazarliği-2",
+    "title": "Su Kadar Özel Öğrencilerin Su Okuryazarlığı-2",
     "lead_and_institution": "ŞAHİKA YILDIZ KAPŞIR — ANTALYA İL MİLLİ EĞİTİM MÜDÜRLÜĞÜ",
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "Antalya",
     "region": "Akdeniz",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Doğa Bilimleri",
     "themes": [
       "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik"
@@ -14808,11 +14716,13 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
     ],
-    "summary_and_outputs": "(05.10.2026 – 13.10.2026) Bu projenin amacı öğrenme güçlüğü olan öğrencilere su okuryazarlığını kazandırmak, temel bilimsel süreç becerilerini geliştirmektir. Etkinlik sürecinde yapılacak grup çalışmalarında farklı okullardan gelen öğrencilerin birbiri ile tanışması, grup çalışması yaparak etkinliklere katılımı ile sosyal becerilerin gelişmesini sağlamak projenin amaçları arasında yer almaktadır. Projenin kapsamı öğrenme güçlüğü, su bilgisi, su kaynakları bilgisi, su kullanım bilgisi, su sorunları bilgisi ile öğrendiği bilgileri davranışlarına yansıtma başlıklarından oluşan su okuryazarlığı ve temel bilimsel süreç becerilerinden oluşmaktad...",
-    "is_recurring_series": false,
-    "series_name": null,
+    "summary_and_outputs": "05–13 Eki 2026'da 3 okuldan 15 ÖÖG'li 5.–6. sınıf öğrencisiyle 15 etkinlik, 2 su oyunu ve 2 gezi; çizim içerik analizi ve 22 soruluk Bilimsel Süreç Değerlendirme ön–son testi (124B205 devamı).",
+    "is_recurring_series": true,
+    "series_name": "Su Kadar Özel Öğrencilerin Su Okuryazarlığı (1–2)",
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Düşük (Genel Ekosistem)",
@@ -14823,25 +14733,24 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b494",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-276"
+    ]
   },
   {
+    "id": "T4008-277",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B511",
-    "title": "Akyazı Kapsayıcı Bilim Ve Sosyal Uyum Projesi",
+    "title": "Akyazı Kapsayıcı Bilim ve Sosyal Uyum Projesi",
     "lead_and_institution": "VEYSEL BİLAL ARSLANKARA — SAKARYA AKYAZI İLÇE MİLLİ EĞİTİM MÜDÜRLÜĞÜ",
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "Sakarya",
     "region": "Marmara",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
+      "Doğa, Ekoterapi, Tarım & İklim",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
       "Sağlık, Rehabilitasyon, Beslenme & Spor"
     ],
     "is_ai_focused": false,
@@ -14856,18 +14765,19 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
       "Klinik / Terapötik Müdahale & Spor/Hareket"
     ],
-    "summary_and_outputs": "(15.06.2026 – 19.06.2026) Bu proje, Akyazı ilçesinin kırsal bölgelerinde öğrenim gören, hafif düzey zihinsel yetersizliği bulunan ve ortaokul düzeyinde öğrenimine devam eden kaynaştırma öğrencilerinin bilimsel, teknolojik, sosyal-duygusal ve sanatsal gelişimlerini desteklemeyi amaçlamaktadır. Özel gereksinimli öğrencilerin bilim, sanat ve sosyal etkinliklere katılımda yaşadıkları sınırlılıklar dikkate alınarak hazırlanan proje kapsamında; bilim, teknoloji/maker, tasarım-sanat, doğa-spor ve bağımsız yaşam becerileri olmak üzere beş farklı öğrenme alanı bir araya getirilmiştir. Bu alanlar, özel eğitime uyarlanmış bir bilim okulu modeli çerçe...",
+    "summary_and_outputs": "15–19 Haz 2026'da Akyazı'nın kırsal bölgelerindeki 20 hafif zihinsel engelli ortaokul kaynaştırma öğrencisine bilim, maker/teknoloji, tasarım-sanat, doğa-spor ve bağımsız yaşam alanlarında 5 günlük bilim okulu.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Kırsal öğrenci odağı + bağımsız yaşam ve maker/teknoloji atölyeleri"
     ],
     "urls": [
       {
@@ -14905,48 +14815,54 @@
         "url": "https://www.akyazi.net/foto/28205005/tubitak-destekli-akyazi-kapsayici-bilim-ve-sosyal-uyum-projesi-tamamlandi",
         "type": "Proje Web Sitesi"
       }
-    ],
-    "id": "T4008-277"
+    ]
   },
   {
+    "id": "T4008-278",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B513",
-    "title": "\"Kimseyi Görmedin Sen, Bizden Daha Özel-Ii\"",
+    "title": "Kimseyi Görmedin Sen, Bizden Daha Özel-II",
     "lead_and_institution": "MEMET TURAÇ — ELBİSTAN BİLİM VE SANAT MERKEZİ",
     "institution_type": "BİLSEM",
     "city": "Kahramanmaraş",
     "region": "Akdeniz",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
+      "Afet, Koruyucu Güvenlik, Mahremiyet & Dijital Güvenlik",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
+      "Doğa, Ekoterapi, Tarım & İklim",
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
     "ai_role": null,
     "disability_groups": [
-      "Zihin Yetersizliği",
       "Otizm Spektrum Bozukluğu (OSB)",
-      "Görme Yetersizliği"
+      "Zihin Yetersizliği"
     ],
     "group_structure": "Çoklu Engel Grubu (Paralel/Karma)",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler"
+      "Özel Gereksinimli Bireyler",
+      "Ebeveyn / Vasi / Bakım Veren",
+      "Öğretmenler"
     ],
-    "only_special_needs_bonus_potential": true,
-    "family_model": "Aile Katılımı Yok / Dolaylı",
+    "only_special_needs_bonus_potential": false,
+    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
     "implementation_methods": [
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
+      "Eğitsel Oyun, Oyunlaştırma & İstasyon",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
     ],
-    "summary_and_outputs": "(01.06.2026 – 05.06.2026) Eğitim, toplumları dönüştüren ve çağdaş dünyada hak ettiği yeri kazandıran en kritik araçtır. Bu projenin temel amacı; otizm spektrum bozukluğu ve hafif düzey zihinsel yetersizlik tanılı bireylerin bilimsel merak duygularını uyandırmak, öz yeterliliklerini desteklemek ve bağımsız yaşam becerilerini geliştirerek sosyal içerme yoluyla toplumsal hayata aktif katılımlarını sağlamaktır. ?Her birey Özeldir? vizyonuyla hareket eden proje; bireysel farklılıkların birer engel değil, toplumsal zenginlik olarak görülmesini sağlamayı ve özel gereksinimli bireylerin gizil potansiyellerini açığa çıkararak toplumdaki farkındalık...",
-    "is_recurring_series": false,
-    "series_name": null,
+    "summary_and_outputs": "01–05 Haz 2026'da 12 OSB ve 12 hafif zihinsel engelli öğrenci, velileri ve öğretmenlerle uygulamalı afet eğitimi, psikoeğitim, oryantiring, geleneksel sanatlar ile Makey Makey/Kahoot/YZ destekli atölyeler (124B444 devamı).",
+    "is_recurring_series": true,
+    "series_name": "Kimseyi Görmedin Sen, Bizden Daha Özel (I–II)",
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Bağımsız yaşam + afet eğitimi + ikincil YZ/Makey Makey etkinliği (OPUS H10: ana eksen afet/psikoeğitim)"
     ],
     "urls": [
       {
@@ -14954,10 +14870,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b513",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-278"
+    ]
   },
   {
+    "id": "T4008-279",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B558",
@@ -14968,54 +14884,60 @@
     "region": "İç Anadolu",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik"
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
+      "Sanat, Drama, Tiyatro & Kültürel Miras",
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
     "is_ai_focused": false,
     "ai_role": null,
     "disability_groups": [
-      "Otizm Spektrum Bozukluğu (OSB)"
+      "Otizm Spektrum Bozukluğu (OSB)",
+      "Dil ve Konuşma Bozukluğu"
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler"
+      "Özel Gereksinimli Bireyler",
+      "Ebeveyn / Vasi / Bakım Veren"
     ],
-    "only_special_needs_bonus_potential": true,
-    "family_model": "Aile Katılımı Yok / Dolaylı",
+    "only_special_needs_bonus_potential": false,
+    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
     "implementation_methods": [
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Uygulamalı Atölye & Çalıştay"
     ],
-    "summary_and_outputs": "(16.11.2026 – 20.11.2026) Otizm spektrum bozukluğu (OSB), nörolojik kökenli bir gelişim bozukluğu olarak tanımlanmaktadır ve sosyal etkileşim, iletişim ve davranışlarda belirgin zorluklarla karakterizedir. OSB olan bireylerin eğitiminde uygun iletişim becerilerinin desteklenmesi önemli bir müdahale alanıdır. İletişim becerilerinin sadece okuldaki bir derste değil okul dışındaki ortamlarda da desteklenmesi uygulamaların etkililiğini ve verimliliğini arttırmaktadır. Dolayısıyla bilimsel verilerle desteklenen nitelikli örneklerin uygulanması ve yaygınlaştırılması OSB olan bireylerle çalışan uygulamacılar için farkındalık kazandıracak ve birço...",
+    "summary_and_outputs": "16–20 Kas 2026'da Kayseri Bilim Merkezi'nde 12 OSB'li 5.–7. sınıf öğrencisi ve velileriyle MEB'in 9 iletişim becerisi alanı (ADİB dâhil) odağında tıp, eczacılık, robotik, sanat ve fen disiplinlerinden 20 atölye.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
-    "similarity_reasons": [],
+    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
+    "similarity_reasons": [
+      "OSB'de Alternatif ve Destekleyici İletişim Becerileri (ADİB/AAC) + 20 etkinlik kontrol listesi"
+    ],
     "urls": [
       {
         "label": "TÜBİTAK 4008 Proje Kartı (126B558)",
         "url": "https://4000.tubitak.gov.tr/4008/126b558",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-279"
+    ]
   },
   {
+    "id": "T4008-280",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B563",
-    "title": "Güneşin Çocukları: Aydın'In Işığında Duyusal Gelişim",
+    "title": "Güneşin Çocukları: Aydın'ın Işığında Duyusal Gelişim",
     "lead_and_institution": "DÜNDAR KORKMAZ — AYDIN KUŞADASI İLÇE MİLLİ EĞİTİM MÜDÜRLÜĞÜ",
     "institution_type": "MEB (İl/İlçe MEM)",
     "city": "Aydın",
     "region": "Ege",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
+      "Sağlık, Rehabilitasyon, Beslenme & Spor",
       "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Sağlık, Rehabilitasyon, Beslenme & Spor"
+      "Doğa, Ekoterapi, Tarım & İklim"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -15029,11 +14951,12 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
       "Doğa Gözlemi, Ekoterapi & Saha Gezisi",
-      "STEM/STEAM, Deney & Mühendislik Tasarımı",
-      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "(05.10.2026 – 30.10.2026) Bu projenin amacı, Aydın ili Kuşadası ilçesinde yaşayan 8-12 yaş aralığındaki hafif düzey otizmli öğrencilerin dokunsal, işitsel, görsel, proprioseptif, vestibüler, koku-tat ve motor planlama alanlarındaki duyusal gelişimlerini desteklerken, aynı zamanda Aydın'ın tarihî, kültürel ve doğal özelliklerini çok duyulu deneyimler yoluyla tanımalarını sağlamaktır. Proje, öğrencilerin duyusal tepkilerini dengelemeleri, çevresel uyaranlara uyumlarını artırmaları ve yaşadıkları çevreyle güçlü, anlamlı bağlar kurmalarını hedeflemektedir. Çalışma grubunu, Kuşadası'nda yaşayan RAM ve sağlık kuruluşları tarafından hafif düzey o...",
+    "summary_and_outputs": "05–30 Eki 2026'da Kuşadası'nda 8–12 yaş 12 hafif düzey OSB'li öğrenciye Aydın'ın tarihî ve doğal mirası ekseninde dans, seramik, mutfak, tarım, drama, keçe ve bilim atölyeleriyle çok duyulu gelişim programı.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -15046,10 +14969,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b563",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-280"
+    ]
   },
   {
+    "id": "T4008-281",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B564",
@@ -15060,8 +14983,8 @@
     "region": "Akdeniz",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme"
+      "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
+      "Doğa, Ekoterapi, Tarım & İklim"
     ],
     "is_ai_focused": false,
     "ai_role": null,
@@ -15075,16 +14998,17 @@
     "only_special_needs_bonus_potential": true,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Etkileşimli Uygulama Atölyesi"
+      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj",
+      "Doğa Gözlemi, Ekoterapi & Saha Gezisi"
     ],
-    "summary_and_outputs": "(22.06.2026 – 01.07.2026) Bu projenin temel amacı, hafif zihinsel yetersizlik tanısı almış ortaokul öğrencilerinin informal öğrenme ortamlarında aktif yaşam becerilerini geliştirmelerini sağlayarak, bu ortamlardaki bilimsel olgularla etkileşime girip meraklarını, araştırma ve öğrenme motivasyonlarını artırmaktır. Proje; öğrencilerin bilişsel, sosyal ve motor becerilerini geliştirmeyi amaçlayan yenilikçi öğretim tasarımları sunmayı ve eğitim alanındaki önemli bir boşluğu dolduracak olan \"İnformal Öğrenme Uygulama Kılavuzu\" nu hazırlamayı hedeflemektedir. Çalışma, özel eğitimde okul dışı öğrenme süreçlerinin planlanması, uygulanması ve değer...",
+    "summary_and_outputs": "22 Haz–01 Tem 2026'da Kepez'de 10 hafif zihinsel engelli ortaokul öğrencisine Evrensel Tasarım İlkeleriyle müze, bilim merkezi, doğa, AVM ve toplu ulaşım mekânlarında pilotlu bağımsız yaşam eğitimi ve uygulama kılavuzu.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
+    "similarity_to_my_project": "Yüksek (Doğrudan Referans & Farklılaşma)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "Evrensel Tasarım İlkeleri + kamusal mekân/toplu ulaşım/AVM bağımsız yaşam pratiği + pilot çalışma ve görsel öz-değerlendirme"
     ],
     "urls": [
       {
@@ -15102,10 +15026,10 @@
         "url": "https://www.instagram.com/p/DaBdlWRDlqs/?hl=tr&img_index=1",
         "type": "Proje Web Sitesi"
       }
-    ],
-    "id": "T4008-281"
+    ]
   },
   {
+    "id": "T4008-282",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B568",
@@ -15116,29 +15040,30 @@
     "region": "Marmara",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Sanat, Drama, Tiyatro & Kültürel Miras",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
+      "Sanat, Drama, Tiyatro & Kültürel Miras"
     ],
     "is_ai_focused": false,
     "ai_role": null,
     "disability_groups": [
-      "Otizm Spektrum Bozukluğu (OSB)",
       "Özel Öğrenme Güçlüğü (ÖÖG)",
-      "DEHB"
+      "DEHB",
+      "Otizm Spektrum Bozukluğu (OSB)"
     ],
     "group_structure": "Çoklu Engel Grubu (Paralel/Karma)",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
-      "Tipik Gelişen Akranlar / Kardeşler"
+      "Öğretmenler"
     ],
     "only_special_needs_bonus_potential": false,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
+      "Uygulamalı Atölye & Çalıştay",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı",
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
-      "Akran Aracılı / Tersine Kaynaştırma / Mentörlük"
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
     ],
-    "summary_and_outputs": "(02.11.2026 – 06.11.2026) Proje Özeti Özel yetenekli çocuklar, akranlarına kıyasla bilişsel, yaratıcılık veya sanatsal alanlarda belirgin üstünlük gösteren bireylerdir. İki kere farklı çocuklar ise bir yandan üstün yetenek veya yüksek potansiyel gösterirken, diğer yandan komorbid şekilde öğrenme güçlüğü, dikkat eksikliği ve hiperaktivie bozukluğu, otizm spektrum gibi özel gereksinimlilik türleri de eşlik etmektedir. İki kere farklı çocuklar, üstün yetenekleriyle birlikte eş zamanlı bir öğrenmede zorluk veya gelişimsel farklılık göstermeleri nedeniyle, standart öğretim içeriklerinin bu öğrenci grubunun özgün gereksinimlerini karşılamada yet...",
+    "summary_and_outputs": "Kasım 2026'da Boğaziçi Ü. Güney Kampüsü'nde sınıf ve BİLSEM öğretmenlerine iki kere farklı (üstün yetenek + ÖÖG/DEHB/OSB) öğrenciler için 5 günlük farklılaştırılmış STEAM, bilgisayar destekli öğretim ve drama eğitimi.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -15151,23 +15076,22 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b568",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-282"
+    ]
   },
   {
+    "id": "T4008-283",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B570",
-    "title": "Kapsayıcı Toplum Uygulamaları Yoluyla Özel Gereksinimli Bireylerin Güçlendirilmesi: Deneyim, Üretim Ve Paylaşım Odaklı Bir Uygulama Modeli",
+    "title": "Kapsayıcı Toplum Uygulamaları Yoluyla Özel Gereksinimli Bireylerin Güçlendirilmesi: Deneyim, Üretim ve Paylaşım Odaklı Bir Uygulama Modeli",
     "lead_and_institution": "TOROSLAR BİLİM VE SANAT MERKEZİ",
     "institution_type": "BİLSEM",
     "city": "Mersin",
     "region": "Akdeniz",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
+      "Sanat, Drama, Tiyatro & Kültürel Miras",
       "Sağlık, Rehabilitasyon, Beslenme & Spor"
     ],
     "is_ai_focused": false,
@@ -15179,23 +15103,24 @@
     ],
     "group_structure": "Çoklu Engel Grubu (Paralel/Karma)",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
-      "Ebeveyn / Vasi / Bakım Veren"
+      "Özel Gereksinimli Bireyler"
     ],
-    "only_special_needs_bonus_potential": false,
-    "family_model": "ÖG Birey + Ebeveyn/Vasi Birlikte",
+    "only_special_needs_bonus_potential": true,
+    "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "STEM/STEAM, Deney & Mühendislik Tasarımı",
-      "Yaratıcı Drama, Tiyatro, Sanat & Masal"
+      "Gerçek Yaşam Simülasyonu, Uygulama Evi & İşbaşı Staj",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Klinik / Terapötik Müdahale & Spor/Hareket",
+      "STEM/STEAM, Deney & Mühendislik Tasarımı"
     ],
-    "summary_and_outputs": "(10.06.2026 – 28.06.2026) Görme, işitme ve fiziksel yetersizlik tanılı 11–18 yaş aralığındaki özel gereksinimli bireylerin, kapsayıcı toplum uygulamaları aracılığıyla bilimsel farkındalıklarını artırmak, sosyal yaşama aktif katılımlarını desteklemek ve bağımsız yaşam becerilerini geliştirmektir. Proje, özel gereksinimli bireyleri yalnızca destek alan pasif katılımcılar olarak değil; bilimsel süreçlere dâhil olan, öğrenen, üreten ve toplumsal yaşamın aktif bir parçası olan bireyler olarak konumlandıran bütüncül bir anlayışla tasarlanmıştır. Bu yönüyle proje, kapsayıcı toplum uygulamalarını yalnızca sosyal etkinlikler çerçevesinde ele almama...",
+    "summary_and_outputs": "10–28 Haz 2026'da 11–18 yaş 72 öğrenciyi 3 ayrı dönemde (I. İşitme, II. Görme, III. Fiziksel; 24'er kişi) ve ortak AVM kamusal gününde buluşturan bağımsız yaşam, bilim, uyarlanmış spor ve sanat üretim modeli.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
+    "similarity_to_my_project": "Yüksek (Doğrudan Referans & Farklılaşma)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "OPUS K4 Çözüm Modeli: 3 farklı engel grubunu (İşitme, Görme, Fiziksel; 24+24+24=72 kişi, 11–18 yaş) 3 ayrı dönemde + ortak kamusal alan gününde yürütme + %100 ÖG (+1 ek puan)"
     ],
     "urls": [
       {
@@ -15203,10 +15128,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b570",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-283"
+    ]
   },
   {
+    "id": "T4008-284",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "126B581",
@@ -15217,7 +15142,6 @@
     "region": "Akdeniz",
     "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Doğa, Ekoterapi, Tarım & İklim",
       "Bağımsız Yaşam, İstihdam, Kent & Finansal Güçlenme",
       "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
@@ -15228,22 +15152,22 @@
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
       "Öğretmenler"
     ],
     "only_special_needs_bonus_potential": false,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Eğitsel Oyun, Oyunlaştırma & İstasyon"
+      "Uygulamalı Atölye & Çalıştay",
+      "Etkileşimli Uygulama Atölyesi"
     ],
-    "summary_and_outputs": "(12.10.2026 – 17.10.2026) Amacı: Otizmli bireylerin yaşamları boyunca başkalarına bağımlı kalmalarını önlemek, onlara erken yaşlarda bağımsız yaşam becerilerinin kazandırılması ile mümkün olmaktadır. Bu doğrultuda hazırlanan projenin amacı, otizmli bireylerin öğrenmeye en açık, beceri gelişimin en esnek olduğu ilkokul döneminde, rehberlik eden sınıf öğretmenlerinin bağımsız yaşam becerileri ile ilgili yetkinliklerini artırarak otizmli bireylerin bağımsız yaşam becerilerini desteklemektir. Toplumsal kapsayıcılık ve fırsat eşitliği açısından oldukça önemli olan bu proje, sınıf öğretmenlerinin yetkinliklerini güçlendirerek, otizmli bireylerin...",
+    "summary_and_outputs": "12–17 Eki 2026'da Mersin'in 5 ilçesinden 25 sınıf öğretmenine OSB'li ilkokul öğrencilerinin bağımsız yaşam becerilerini destekleme eğitimi; 'Otizm Elçisi' okul ağı, izleme testi ve Otizm Dostu Etkinlik e-kitapçığı.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
     "publication_note": null,
     "similarity_to_my_project": "Orta (Yöntem / Hedef Kitle İlhamı)",
     "similarity_reasons": [
-      "Bağımsız yaşam / günlük yaşam becerisi"
+      "OSB'de bağımsız yaşam becerileri + 'Otizm Elçisi' öğretmen yaygınlaştırma ve e-kitapçık modeli"
     ],
     "urls": [
       {
@@ -15251,10 +15175,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/126b581",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-284"
+    ]
   },
   {
+    "id": "T4008-285",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "325B467",
@@ -15263,14 +15187,13 @@
     "institution_type": "Üniversite",
     "city": "Hakkâri",
     "region": "Doğu Anadolu",
-    "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
+    "call_area": "Sosyal ve Beşeri Bilimler",
     "themes": [
-      "Yapay Zekâ Merkezli",
-      "Doğa, Ekoterapi, Tarım & İklim",
-      "Öğretmen, Aile/Vasi & Akran Ekosistemi"
+      "Öğretmen, Aile/Vasi & Akran Ekosistemi",
+      "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik"
     ],
-    "is_ai_focused": true,
-    "ai_role": "Öğretmen / Ebeveyn İçin YZ Destekli Materyal ve Öğretim Tasarımı",
+    "is_ai_focused": false,
+    "ai_role": null,
     "disability_groups": [
       "Özel Öğrenme Güçlüğü (ÖÖG)",
       "DEHB",
@@ -15278,23 +15201,23 @@
     ],
     "group_structure": "Çoklu Engel Grubu (Paralel/Karma)",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler",
       "Öğretmenler"
     ],
     "only_special_needs_bonus_potential": false,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Yapay Zekâ Uygulamaları / Üretken YZ",
-      "Klinik / Terapötik Müdahale & Spor/Hareket"
+      "Uygulamalı Atölye & Çalıştay",
+      "Yaratıcı Drama, Tiyatro, Sanat & Masal",
+      "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
     ],
-    "summary_and_outputs": "(15.06.2026 – 18.06.2026) Amacı Bu projede, öğrenme güçlüğü yaşayan öğrencilerin erken yaşta tespit edilmesi ve bu öğrencilere yönelik uygulamaların geliştirilmesi konusunda öğretmenlerin bilgi, beceri ve farkındalıklarının artırılması amaçlanmaktadır. Kapsamı ve Hedef Kitlesi Etkinlikler kapsamında özel eğitim ve özel öğrenme güçlüğüne erken müdahale, öğrenme güçlüğü ve diğer engel türleri, toplumsal yaşama entegrasyon, diskalkuli, disleksi, disgrafi, dispraksi ile dil ve konuşma bozuklukları atölyeleri gibi konular yer alacaktır. Ayrıca odyoloji, DEHB, özel yetenekli öğrenciler, öğrenme kaybı ve özel öğrenme güçlükleri, yapay zeka ve Web...",
+    "summary_and_outputs": "15–18 Haz 2026'da Hakkâri merkez ve 4 ilçesinden 35 öğretmene (20 konaklamalı) disleksi, diskalkuli, disgrafi, dispraksi, DEHB, dil-konuşma, drama ve Canva/YZ entegrasyonu odaklı 3. faz öğretmen eğitimi.",
     "is_recurring_series": true,
     "series_name": "ÖÖG: Fark Et, Uygula, Geliştir (1–3)",
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Yüksek (Doğrudan Referans & Farklılaşma)",
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
     "similarity_reasons": [
-      "YZ merkezli tasarım"
+      "OPUS H10 notu: YZ ve Canva 15+ başlık arasında tek bir modül olduğu için YZ merkezli değil"
     ],
     "urls": [
       {
@@ -15302,10 +15225,10 @@
         "url": "https://4000.tubitak.gov.tr/4008/325b467",
         "type": "TÜBİTAK Proje Kartı"
       }
-    ],
-    "id": "T4008-285"
+    ]
   },
   {
+    "id": "T4008-286",
     "call_period": "4. Çağrı (2025/1)",
     "call_year": 2025,
     "project_code": "325B469",
@@ -15316,35 +15239,33 @@
     "region": "Karadeniz",
     "call_area": "Mühendislik ve Teknoloji İçerikli Uygulamalı Bilimler",
     "themes": [
-      "Yapay Zekâ Merkezli",
-      "Doğa, Ekoterapi, Tarım & İklim",
       "STEM/STEAM, Yardımcı Teknoloji & Dijital Erişilebilirlik",
       "Öğretmen, Aile/Vasi & Akran Ekosistemi"
     ],
-    "is_ai_focused": true,
-    "ai_role": "Öğretmen / Ebeveyn İçin YZ Destekli Materyal ve Öğretim Tasarımı",
+    "is_ai_focused": false,
+    "ai_role": null,
     "disability_groups": [
       "Zihin Yetersizliği"
     ],
     "group_structure": "Tek Engel Grubu Odaklı",
     "stakeholders": [
-      "Özel Gereksinimli Bireyler"
+      "Özel Gereksinimli Bireyler",
+      "Öğretmenler"
     ],
-    "only_special_needs_bonus_potential": true,
+    "only_special_needs_bonus_potential": false,
     "family_model": "Aile Katılımı Yok / Dolaylı",
     "implementation_methods": [
-      "Yapay Zekâ Uygulamaları / Üretken YZ",
       "STEM/STEAM, Deney & Mühendislik Tasarımı",
       "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
     ],
-    "summary_and_outputs": "(23.08.2026 – 28.08.2026) Türkiye'de özel gereksinimli bireyler kendileri için belirlenmiş kazanımlar doğrultusunda eğitimlerini sürdürmektedirler. Bu bireylerden hafif düzeyde olanlar kaynaştırma veya özel eğitim sınıfında bireyselleştirilmiş öğretim programlarıyla eğitim almaktadırlar. Bu programlar, tüm dersler için bireyin yetenekleri ve düzeyine göre seçilmektedir. Bilim öğretimi öğrenci ve öğretmen yeterliliklerinden etkilenmektedir. Özel eğitimde bilim öğretimi, temelde bireyin çevresini anlamasından başlayarak disiplinlerarası bir eğitim yaklaşımı içerecek şekilde bireyi merkeze alarak gerçekleşmelidir. Son yıllarda bilim öğretimi...",
+    "summary_and_outputs": "23–28 Ağu 2026'da dezavantajlı okullardan 24 özel eğitim öğretmeni ve Kastamonu'dan 6 özel öğrenciyle sorgulama temelli STEM, mühendislik tasarımı, astronomi, kodlama ve AR uygulamaları (222B089 & 125B567 devamı).",
     "is_recurring_series": true,
     "series_name": "STEM İle Engelleri Aşıyoruz (1–3)",
     "has_academic_publication": false,
     "publication_note": null,
-    "similarity_to_my_project": "Yüksek (Doğrudan Referans & Farklılaşma)",
+    "similarity_to_my_project": "Düşük (Genel Ekosistem)",
     "similarity_reasons": [
-      "YZ merkezli tasarım"
+      "OPUS H10 notu: YZ yalnızca anahtar kelimede geçiyor, özette doğrudan STEM/astronomi/kodlama odaklı"
     ],
     "urls": [
       {
@@ -15357,7 +15278,6 @@
         "url": "https://kastamonu.meb.gov.tr/www/quotstem-ile-engelleri-asiyoruz-3quot-projemiz-tubitak-tarafindan-desteklendi/icerik/6677/tr",
         "type": "Proje Web Sitesi"
       }
-    ],
-    "id": "T4008-286"
+    ]
   }
 ]

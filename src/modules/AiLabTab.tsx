@@ -5,6 +5,7 @@ import {
   Check,
   CheckCircle2,
   Eye,
+  Info,
   Plus,
   Sparkles,
   XCircle,
@@ -264,7 +265,47 @@ export function AiLabTab({
         })}
       </div>
 
-      {/* 14 AI Project cards with localStorage differentiation note */}
+      {/* OPUS H10 AI Exclusion Note */}
+      <aside
+        aria-labelledby="opus-h10-note-heading"
+        className="portal-card rounded-2xl border-sky-200 bg-sky-50/70 p-4 flex flex-col gap-2.5 sm:flex-row sm:items-start"
+      >
+        <Info className="h-5 w-5 shrink-0 text-sky-700 mt-0.5" aria-hidden="true" />
+        <div className="space-y-2">
+          <div>
+            <h3 id="opus-h10-note-heading" className="text-sm font-bold text-sky-950">
+              OPUS H10 YZ Eleme Notu (Sıfır Yanlış Etiketleme İlkesi)
+            </h3>
+            <p className="mt-0.5 text-xs leading-relaxed text-sky-950/90">
+              <strong>325B467</strong> (<em>Özel Öğrenme Güçlüğü: Fark Et, Uygula, Geliştir-3</em>),{' '}
+              <strong>325B469</strong> (<em>STEM İle Engelleri Aşıyoruz-3</em>) ve{' '}
+              <strong>126B513</strong> (<em>Kimseyi Görmedin Sen, Bizden Daha Özel-II</em>)
+              projelerinin özet veya anahtar kelimelerinde yapay zekâ geçmesine rağmen ana pedagojik
+              eksenleri YZ olmadığı için <strong>OPUS H10</strong> kuralı gereği YZ Laboratuvarı
+              dışında tutulmuştur; bu projeler Proje Kaşifi ve Seri Projeler modüllerinde yer alır.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-1.5">
+            {(['325B467', '325B469', '126B513'] as const).map((code) => {
+              const proj = PROJECTS.find((p) => p.project_code === code);
+              if (!proj) return null;
+              return (
+                <button
+                  key={code}
+                  type="button"
+                  onClick={() => onOpenDetail(proj)}
+                  className="inline-flex items-center gap-1 rounded-md border border-sky-300 bg-white px-2.5 py-1 text-[11px] font-semibold text-sky-950 hover:bg-sky-100 cursor-pointer"
+                >
+                  <Eye className="h-3 w-3" aria-hidden="true" />
+                  <span>{code} Kartını İncele</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      </aside>
+
+      {/* Dynamic AI Project cards with localStorage differentiation note */}
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         {visibleAiProjects.map((project) => {
           const codeLabel = getDisplayCode(project.project_code, project.id);
@@ -484,19 +525,26 @@ export function AiLabTab({
               (p) => p.project_code?.toUpperCase() === ref.code.toUpperCase(),
             );
             return (
-              <div key={ref.code} className="rounded-xl border border-amber-300 bg-white p-4 flex flex-col gap-2">
+              <div
+                key={ref.code}
+                className={`rounded-xl border p-4 flex flex-col gap-2 ${
+                  matched
+                    ? 'border-emerald-300 bg-emerald-50/40'
+                    : 'border-amber-300 bg-white'
+                }`}
+              >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
                     <span className="rounded bg-slate-900 px-2 py-0.5 text-xs font-bold text-white">
                       {ref.code}
                     </span>
                     {matched ? (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-900">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-bold text-emerald-900">
                         <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
-                        Portalda Doğrulandı
+                        Ana Listede ({matched.id})
                       </span>
                     ) : (
-                      <span className="text-[11px] font-semibold text-amber-800">
+                      <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-bold text-amber-900">
                         Arşivden Ek Referans
                       </span>
                     )}
@@ -505,10 +553,10 @@ export function AiLabTab({
                     <button
                       type="button"
                       onClick={() => onOpenDetail(matched)}
-                      className="inline-flex items-center gap-1 rounded-md border border-emerald-600 bg-emerald-50 px-2.5 py-1 text-[11px] font-semibold text-emerald-900 hover:bg-emerald-100 cursor-pointer"
+                      className="inline-flex items-center gap-1 rounded-md border border-emerald-600 bg-white px-2.5 py-1 text-[11px] font-semibold text-emerald-900 hover:bg-emerald-100 cursor-pointer"
                     >
                       <Eye className="h-3.5 w-3.5" aria-hidden="true" />
-                      Proje Kartını Aç
+                      {matched.id} Kartını Aç
                     </button>
                   )}
                 </div>

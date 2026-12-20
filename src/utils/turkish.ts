@@ -69,8 +69,11 @@ export function formatTL(amount: number): string {
   return `${new Intl.NumberFormat('tr-TR').format(amount)} TL`;
 }
 
-export function formatPercentTr(value: number, maxDigits = 1): string {
-  return `%${value.toLocaleString('tr-TR', { maximumFractionDigits: maxDigits })}`;
+export function formatPercentTr(value: number, maxDigits = 1, minDigits = 1): string {
+  return `%${value.toLocaleString('tr-TR', {
+    minimumFractionDigits: minDigits,
+    maximumFractionDigits: maxDigits,
+  })}`;
 }
 
 export function countWords(text: string): number {

@@ -20,13 +20,10 @@ export const BONUS_POTENTIAL_PROJECTS: Project[] = PROJECTS.filter(
   (p) => p.only_special_needs_bonus_potential,
 );
 
-export function isNewlySyncedProject(project: Project): boolean {
-  const parts = project.id.split('-');
-  const num = Number.parseInt(parts[1] ?? '', 10);
-  return Number.isFinite(num) && num > 215;
-}
-
-export const NEWLY_SYNCED_PROJECTS: Project[] = PROJECTS.filter(isNewlySyncedProject);
+const NON_PROVINCE_CITIES = new Set(['Belirtilmemiş', 'Türkiye Geneli']);
+export const UNIQUE_CITIES_COUNT: number = new Set(
+  PROJECTS.map((p) => p.city).filter((c) => Boolean(c) && !NON_PROVINCE_CITIES.has(c)),
+).size;
 
 export const RECOMMENDED_BENCHMARK_CODES = [
   '124B251',
@@ -68,7 +65,6 @@ export const DEFAULT_FILTERS: ExplorerFilters = {
   onlyPublications: false,
   onlySeries: false,
   onlyBonusPotential: false,
-  onlyNewlySynced: false,
   callPeriods: [],
   themes: [],
   callAreas: [],

@@ -147,6 +147,14 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
       .sort((a, b) => b.count - a.count);
   }, []);
 
+  const belediyeStats = useMemo(() => {
+    const count = PROJECTS.filter((p) => p.institution_type === 'Belediye').length;
+    return {
+      count,
+      percent: formatPercentTr((count / PROJECTS.length) * 100),
+    };
+  }, []);
+
   const regionData = useMemo(() => {
     const map = new Map<string, number>();
     for (const p of PROJECTS) {
@@ -180,7 +188,7 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
             <CheckCircle2 className="h-4 w-4 text-emerald-600" aria-hidden="true" />
           </div>
           <div className="mt-2 text-2xl font-extrabold text-emerald-800 tabular-nums">
-            {coverage.verified_projects_in_portal}
+            {PROJECTS.length}
           </div>
           <div className="mt-1 text-xs text-slate-600">
             Kapsam oranı: {formatPercentTr(coverage.coverage_percent)}
@@ -452,7 +460,7 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
       <div className="grid grid-cols-1 gap-5 xl:grid-cols-2">
         <AccessibleChartCard
           title="Kurum Türüne Göre Dağılım"
-          subtitle="Yürütücü kurum tipleri (Belediye %1,1 ile en düşük temsil alanlarından)"
+          subtitle={`Yürütücü kurum tipleri (Belediye: ${belediyeStats.count} proje / ${belediyeStats.percent})`}
           interactiveHint="Çubuğa tıklayarak kurum türüne göre filtreleyin"
           columns={[
             { key: 'name', label: 'Kurum Türü' },

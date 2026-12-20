@@ -130,6 +130,10 @@ export interface ProgramMeta {
     coverage_percent: number;
     unindexed_archive_projects: number;
     last_synced_at?: string;
+    unique_cities_covered?: number;
+    ai_focused_verified_count?: number;
+    recurring_series_count?: number;
+    deduplication_note?: string;
     archive_access_urls: ArchiveAccessUrl[];
   };
   call_statistics: CallStatistic[];
@@ -160,7 +164,6 @@ export interface ExplorerFilters {
   onlyPublications: boolean;
   onlySeries: boolean;
   onlyBonusPotential: boolean;
-  onlyNewlySynced: boolean;
   callPeriods: string[];
   themes: string[];
   callAreas: string[];

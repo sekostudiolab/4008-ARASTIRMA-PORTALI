@@ -2,9 +2,9 @@
   "program_title": "TÜBİTAK 4008 – Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programı",
   "dataset_coverage": {
     "total_supported_projects_2022_2025": 287,
-    "verified_projects_in_portal": 285,
-    "coverage_percent": 99.3,
-    "unindexed_archive_projects": 2,
+    "verified_projects_in_portal": 284,
+    "coverage_percent": 99.0,
+    "unindexed_archive_projects": 3,
     "archive_access_urls": [
       {
         "label": "TÜBİTAK 4008 Güncel Portal (4. Çağrı - 17 Sayfa)",
@@ -19,7 +19,11 @@
         "url": "https://tubitak.gov.tr/tr/destekler/bilim-toplum/ulusal-destek-programlari/4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari-destekleme-programi"
       }
     ],
-    "last_synced_at": "2026-12-19 21:53"
+    "last_synced_at": "2026-12-20 13:25",
+    "unique_cities_covered": 67,
+    "ai_focused_verified_count": 17,
+    "recurring_series_count": 21,
+    "deduplication_note": "Eski T4008-144 (Ardahan Ü. haber başlığı) canlı taramada yakalanan 125B160 (T4008-235) ile aynı proje olduğu doğrulanarak birleştirildi; 284 tekil proje / 287 kabul (%99,0 kapsam)."
   },
   "call_statistics": [
     {
@@ -31,7 +35,7 @@
       "acceptance_rate": null,
       "budget_limit_tl": 150000,
       "max_duration_months": 12,
-      "notes": "Program açılışı; toplu PDF kabul listesi; tezli YL şartı."
+      "notes": "Program açılışı; toplu PDF kabul listesi; %100 tam sayım (42/42)."
     },
     {
       "call": "2. Çağrı (2023/1)",
@@ -42,18 +46,18 @@
       "acceptance_rate": 11.0,
       "budget_limit_tl": 280000,
       "max_duration_months": 12,
-      "notes": "Tezsiz YL yürütücülüğü açıldı; +1 ek puan teşviki."
+      "notes": "Tezsiz YL yürütücülüğü açıldı; +1 ek puan teşviki; canlı taramayla 67/68 (%98,5) doğrulandı."
     },
     {
       "call": "3. Çağrı (2024/1)",
       "year": 2024,
       "applications": 600,
       "supported": 80,
-      "verified": 80,
+      "verified": 79,
       "acceptance_rate": 13.33,
       "budget_limit_tl": 360000,
       "max_duration_months": 12,
-      "notes": "4004/4005/4007 ile eş zamanlı başvuru olanağı."
+      "notes": "4004/4005/4007 ile eş zamanlı başvuru; T4008-144 ile 125B160 birleştirilerek 79/80 (%98,8) doğrulandı; 3 YZ projesi (125B579 dâhil)."
     },
     {
       "call": "4. Çağrı (2025/1)",
@@ -64,7 +68,7 @@
       "acceptance_rate": 15.65,
       "budget_limit_tl": 425000,
       "max_duration_months": 9,
-      "notes": "YZ projelerinde büyük sıçrama (13 doğrulanmış proje); web sitesi hizmeti kaldırıldı."
+      "notes": "YZ projelerinde 4 kat sıçrama (12 doğrulanmış proje: 126B528 ve 126B261 dâhil); 96/97 (%99,0) doğrulandı."
     },
     {
       "call": "5. Çağrı (2026/1)",
@@ -117,40 +121,40 @@
   ],
   "strategic_gaps": [
     {
-      "area": "Yetişkinlik ve Yaşlılık Sürecine Hazırlık",
-      "share_percent": 0.9,
+      "area": "Yetişkinlik ve Yaşlılık Sürecine Hazırlık (ÇA-6)",
+      "share_percent": 0.7,
       "opportunity_level": "Çok Yüksek",
-      "detail": "Demans, yaşlılıkta işitme/görme kaybı ve yetişkin otizmlilerin bağımsız barınma/yaşam geçişi yalnızca 2 projede ele alınmıştır (ÇA-6)."
+      "detail": "284 projede yaşlılık/kognitif yetersizlik (Alzheimer/demans) hâlâ yalnızca 2 projede (%0,7) ele alınmıştır. 4. Çağrı'daki 126B119 (Yetişkinliğe Geçiş Kampı) ve 126B033 (Finansal Kaynaştırma) yetişkin geçişinde öncü örneklerdir."
     },
     {
-      "area": "Dil ve Konuşma Bozuklukları & AAC",
-      "share_percent": 0.9,
+      "area": "Dil ve Konuşma Bozuklukları & ADİS/AAC",
+      "share_percent": 2.1,
       "opportunity_level": "Çok Yüksek",
-      "detail": "Kekemelikte BDT ve Angelman/GoKid dışında alternatif ve destekleyici iletişim (ADİS/AAC) ile Türkçe sesli YZ desteği neredeyse boştur."
+      "detail": "284 projede yalnızca 6 projede (%2,1; 125B154 Dile Getir ve 126B558 ADİB dâhil) yer almaktadır; Türkçe sesli YZ destekli Alternatif ve Destekleyici İletişim (AAC) neredeyse tamamen boştur."
     },
     {
       "area": "Çoklu Yetersizlik & Nadir Hastalıklar",
-      "share_percent": 1.9,
+      "share_percent": 1.4,
       "opportunity_level": "Yüksek",
-      "detail": "Angelman, MSUD/ÜDB ve pulmoner hipertansiyon dışında nadir tanılara yönelik erişilebilir yaşam becerisi uygulamaları çok sınırlıdır."
+      "detail": "284 projede yalnızca 4 projede (%1,4; Angelman/GoKid, MSUD/ÜDB, pulmoner hipertansiyon) temsil edilmektedir; nadir tanılara yönelik erişilebilir yaşam becerisi modelleri çok sınırlıdır."
     },
     {
-      "area": "Fiziksel (%3,3), Görme (%4,7) ve İşitme (%5,1) Odaklı YZ",
-      "share_percent": 4.4,
+      "area": "Fiziksel (%4,9), Görme (%4,9) ve İşitme (%5,3) Odaklı YZ",
+      "share_percent": 5.0,
       "opportunity_level": "Yüksek",
-      "detail": "Zihinsel yetersizlik (%24,7) ve OSB (%18,6) yığılmasına kıyasla duyusal ve fiziksel engellilere yönelik Türkçe erişilebilir YZ çözümleri azdır."
+      "detail": "Zihinsel yetersizlik (%29,6), OSB (%18,7) ve ÖÖG (%15,1) yığılmasına karşılık duyusal ve fiziksel engellilere yönelik Türkçe erişilebilir YZ projeleri çok azdır (işitme engellilerde 125B579 Sessiz Mucitler öncüdür)."
     },
     {
-      "area": "Acil Durum, Afet, Dijital Güvenlik ve Mahremiyet",
-      "share_percent": 5.1,
+      "area": "Acil Durum, Afet, Dijital Güvenlik ve Mahremiyet (ÇA-7)",
+      "share_percent": 6.3,
       "opportunity_level": "Yüksek",
-      "detail": "Yangın, sel, tahliye protokolleri ile üretken YZ güvenliği ve dijital mahremiyet eğitimi yüksek özgünlük sunar (ÇA-7)."
+      "detail": "284 projede 18 proje (%6,3; 126B528 Dijital İz'imin Farkındayım 2.0, 126B513 ve 126B459 dâhil). Yangın/sel/tahliye protokolleri ile üretken YZ güvenliği ve dijital mahremiyet yüksek özgünlük sunar."
     },
     {
-      "area": "Belediye Yürütücülüğü (%1,1) ve Doğu/Güneydoğu (%11,4)",
-      "share_percent": 1.1,
+      "area": "Belediye Yürütücülüğü (%3,2) ve Doğu/Güneydoğu (%12,3)",
+      "share_percent": 3.2,
       "opportunity_level": "Orta-Yüksek",
-      "detail": "TS9111 erişilebilir kent altyapısına sahip belediyeler ve kırsal çifte dezavantaj bölgeleri ekosistemde en az temsil edilen alanlardır."
+      "detail": "Canlı taramayla belediye yürütücülüğü 2'den 9 projeye (%3,2; Efeler, Şahinbey, Fatih, Konya BB, Samsun BB, Yunusemre, Vezirköprü, Yenişehir, Ortahisar) çıktı; Doğu+Güneydoğu ise 35 projeyle (%12,3) hâlâ gelişime açık."
     }
   ],
   "rules_2026": {
@@ -346,13 +350,13 @@
     "previously_cited_extra_ai_projects": [
       {
         "code": "125B579",
-        "title": "Sessiz Mucitler – Yapay Zekâ",
-        "note": "İşitme engelli öğrencilere yönelik YZ eğitimi — canlı senkronizasyonla portal veri setine (Konya, 3. Çağrı) tam proje kartı olarak eklendi."
+        "title": "Sessiz Mucitler - Yapay Zekâ",
+        "note": "Ana veri setine tam kart olarak eklendi (T4008-256, Konya, 3. Çağrı, işitme engelli 15 öğrenci + TİD tercümanlı YZ kampı)."
       },
       {
         "code": "124B115",
         "title": "Akıllı Köprüler: Engelleri Aşan Yapay Zekâ Destekli Bilim ve Matematik Dünyası",
-        "note": "Kapsayıcı STEM + YZ temalı proje (önceki başvuruda incelenen ek referans)."
+        "note": "Önceki başvuruda atıf yapılan ek YZ referansı (4000.tubitak.gov.tr canlı taramasında henüz indekslenmeyen son 3 kayıt arasında olabilir)."
       }
     ]
   }

@@ -1,36 +1,27 @@
 {
-  "synced_at": "2026-12-19T21:53:49",
+  "synced_at": "2026-12-20 13:25",
+  "patch_version": "2026-12-20-neon-audit-v1",
   "initial_count": 215,
-  "newly_added_count": 70,
-  "enriched_existing_count": 10,
-  "final_total_count": 285,
-  "total_ai_focused_count": 18,
-  "newly_added_ai_projects": [
-    {
-      "code": "125B579",
-      "title": "Sessiz Mucitler - Yapay Zeka",
-      "call": "3. Çağrı (2024/1)"
-    },
-    {
-      "code": "126B528",
-      "title": "Dijital İz'imin Farkındayım 2.0",
-      "call": "4. Çağrı (2025/1)"
-    },
-    {
-      "code": "325B467",
-      "title": "Özel Öğrenme Güçlüğü: Fark Et, Uygula, Geliştir-3",
-      "call": "4. Çağrı (2025/1)"
-    },
-    {
-      "code": "325B469",
-      "title": "STEM İle Engelleri Aşıyoruz-3",
-      "call": "4. Çağrı (2025/1)"
-    }
+  "curated_new_count": 70,
+  "deduplicated_removed_ids": [
+    "T4008-144"
   ],
+  "final_total_count": 284,
+  "unique_cities_covered": 68,
+  "total_ai_focused_count": 17,
+  "ai_by_year": {
+    "2022": 1,
+    "2023": 1,
+    "2024": 3,
+    "2025": 12
+  },
+  "recurring_series_records": 46,
+  "recurring_series_unique": 21,
+  "high_similarity_count": 25,
   "counts_by_call": {
     "1. Çağrı (2022/1)": 42,
     "2. Çağrı (2023/1)": 67,
-    "3. Çağrı (2024/1)": 80,
+    "3. Çağrı (2024/1)": 79,
     "4. Çağrı (2025/1)": 96
   },
   "failed_urls": []

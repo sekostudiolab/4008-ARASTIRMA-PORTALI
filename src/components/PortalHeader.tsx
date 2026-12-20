@@ -1,5 +1,11 @@
 import { Contrast, Scale, ShieldCheck, Type } from 'lucide-react';
-import { PROGRAM_META } from '@/data/dataset';
+import {
+  AI_PROJECTS,
+  PROGRAM_META,
+  PROJECTS,
+  SERIES_GROUPS,
+  UNIQUE_CITIES_COUNT,
+} from '@/data/dataset';
 import type { FontScale } from '@/types/portal';
 import { formatPercentTr } from '@/utils/turkish';
 
@@ -37,19 +43,20 @@ export function PortalHeader({
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2 text-xs font-semibold tracking-wide text-emerald-300 uppercase">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/15 px-2.5 py-0.5">
+              <span
+                title={coverage.deduplication_note ?? `${UNIQUE_CITIES_COUNT} il • ${AI_PROJECTS.length} YZ Projesi • ${SERIES_GROUPS.length} Seri`}
+                className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/15 px-2.5 py-0.5"
+              >
                 <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-                {coverage.verified_projects_in_portal} / {coverage.total_supported_projects_2022_2025}{' '}
+                {PROJECTS.length} / {coverage.total_supported_projects_2022_2025}{' '}
                 Doğrulanmış Proje ({formatPercentTr(coverage.coverage_percent)})
+              </span>
+              <span className="rounded-full border border-sky-400/40 bg-sky-500/15 px-2.5 py-0.5 text-sky-100 normal-case font-medium">
+                {UNIQUE_CITIES_COUNT} il • {AI_PROJECTS.length} YZ Projesi • {SERIES_GROUPS.length} Seri
               </span>
               <span className="rounded-full border border-indigo-400/40 bg-indigo-500/20 px-2.5 py-0.5 text-indigo-200">
                 5. Çağrı (2026) Hazır
               </span>
-              {coverage.last_synced_at && (
-                <span className="rounded-full border border-teal-400/40 bg-teal-500/15 px-2.5 py-0.5 text-teal-200 normal-case font-medium">
-                  Son eşitleme: {coverage.last_synced_at}
-                </span>
-              )}
             </div>
             <h1 className="mt-2 text-xl font-bold tracking-tight text-white sm:text-2xl lg:text-[1.75rem]">
               TÜBİTAK 4008 Stratejik Proje Analiz ve İlham Portalı{' '}
