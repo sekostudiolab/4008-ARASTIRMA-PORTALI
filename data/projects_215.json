@@ -1460,9 +1460,9 @@
         "type": "Resmî Kabul Listesi PDF"
       },
       {
-        "label": "TÜBİTAK 4008 Proje Kartı (125B462)",
-        "url": "https://4000.tubitak.gov.tr/4008/125b462",
-        "type": "TÜBİTAK Proje Kartı"
+        "label": "TÜBİTAK 4008 Resmî Proje Arşivi (Filtreleme)",
+        "url": "https://4000.tubitak.gov.tr/arsiv",
+        "type": "TÜBİTAK 4008 Portalı / Arşiv"
       }
     ],
     "id": "T4008-027"
@@ -5803,11 +5803,6 @@
         "label": "TÜBİTAK 4008 Proje Kartı (125B292)",
         "url": "https://4000.tubitak.gov.tr/4008/125b292",
         "type": "TÜBİTAK Proje Kartı"
-      },
-      {
-        "label": "TÜBİTAK 4008 Proje Kartı (124B301)",
-        "url": "https://4000.tubitak.gov.tr/4008/124b301",
-        "type": "TÜBİTAK Proje Kartı"
       }
     ],
     "id": "T4008-108"
@@ -6598,7 +6593,7 @@
     "urls": [
       {
         "label": "Proje Web / Kaynak Bağlantısı",
-        "url": "https://canakkaledemokrat.com/canakkalede-tarim-varsa-birlikte-variz-projesi-95908,",
+        "url": "https://canakkaledemokrat.com/canakkalede-tarim-varsa-birlikte-variz-projesi-95908",
         "type": "Proje Web Sitesi"
       },
       {
@@ -7471,7 +7466,7 @@
       "Yaratıcı Drama, Tiyatro, Sanat & Masal",
       "Klinik / Terapötik Müdahale & Spor/Hareket"
     ],
-    "summary_and_outputs": "(01.09.2025 – 05.09.2025) İyi yetişmiş her çocuk değer yaratmaya adaydır. Bu nedenledir ki yatırımların en etkilisi çocuklar için yapılan yatırımdır.? ilkesiyle çıkılan yolda üçüncüsünün düzenleneceği projenin amacı kırsal bölgelerde eğitim gören sosyal uyum becerisi olan, yönerge alabilen, iletişime ve öğrenmeye açık hafif düzey zihinsel yetersizlik tanısı almış ortaokul öğrencilerine, bazı doğa ve bilim faaliyetlerini ulaştırmaktır. Buna bağlı olarak, öğrencilerin bilimsel olguları fark etmelerini sağlamak; merak duygularını, araştırma, sorgulama, öğrenme isteklerini tetiklemek, bilime karşı tutumlarını ve okul temelli yalnızlık düzeyler...",
+    "summary_and_outputs": "(01.09.2025 – 05.09.2025) Burhaniye BİLSEM yürütücülüğünde kırsal bölgelerde eğitim gören hafif düzey zihinsel yetersizlik tanılı ortaokul öğrencilerine yönelik doğa, bilim, sanat ve yaratıcı drama atölyeleri; bilimsel merakı artırmayı ve okul temelli yalnızlığı azaltmayı hedefleyen serinin 3. aşaması.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,
@@ -9831,7 +9826,7 @@
       "Klinik / Terapötik Müdahale & Spor/Hareket",
       "Yardımcı Teknoloji, 3D/VR, NFC & Dijital Materyal"
     ],
-    "summary_and_outputs": "(18.05.2026 – 14.11.2026) Bu proje, serebral palsili (SP) çocuklar, aileleri ve eğitimciler için öğrenme odaklı ve aktif katılımı esas alan, oyunlaştırılmış solunum ve postür eğitimi temelli erişilebilir bir modelin geliştirilmesi amacıyla planlanmıştır. Mevcut uygulamaların büyük ölçüde klinik merkezli olması, oyun temelli, motivasyon artırıcı ve yaygınlaştırılabilir eğitsel programlara olan ihtiyacı artırmaktadır. Bu doğrultuda proje, solunum ve postür farkındalığını destekleyen egzersizleri dijital teknoloji ile oyunlaştırarak, motivasyonu ve uyumu artıran, kapsayıcı ve sürdürülebilir bir eğitim modeli sunmayı hedeflemektedir. Proje kap...",
+    "summary_and_outputs": "(18.05.2026 – 14.11.2026) Yeditepe Ü. ve TSÇV iş birliğiyle serebral palsili çocuklar, aileleri ve eğitimciler için oyunlaştırılmış solunum (triflo simülasyonu) ve postür farkındalık egzersizlerini dijital teknolojiyle birleştiren kapsayıcı ve sürdürülebilir eğitim modeli.",
     "is_recurring_series": false,
     "series_name": null,
     "has_academic_publication": false,

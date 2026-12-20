@@ -139,8 +139,8 @@ export function AiLabTab({
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={yearlyTrendData} margin={{ top: 24, right: 16, left: 0, bottom: 8 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
-                <XAxis dataKey="call" tick={{ fontSize: 12, fill: '#334155' }} />
-                <YAxis allowDecimals={false} tick={{ fontSize: 12, fill: '#334155' }} />
+                <XAxis dataKey="call" tick={{ fontSize: 12, fill: 'var(--text-primary)' }} />
+                <YAxis allowDecimals={false} tick={{ fontSize: 12, fill: 'var(--text-primary)' }} />
                 <Tooltip
                   formatter={(value: number) => [`${value} proje`, 'YZ Merkezli']}
                   contentStyle={{ borderRadius: '0.75rem', borderColor: '#CBD5E1' }}
@@ -155,7 +155,7 @@ export function AiLabTab({
                   <LabelList
                     dataKey="count"
                     position="top"
-                    style={{ fill: '#0F172A', fontWeight: 700, fontSize: 13 }}
+                    style={{ fill: 'var(--text-primary)', fontWeight: 700, fontSize: 13 }}
                   />
                 </Bar>
               </BarChart>
@@ -181,12 +181,12 @@ export function AiLabTab({
                 margin={{ top: 10, right: 32, left: 10, bottom: 10 }}
               >
                 <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
-                <XAxis type="number" allowDecimals={false} tick={{ fontSize: 12, fill: '#334155' }} />
+                <XAxis type="number" allowDecimals={false} tick={{ fontSize: 12, fill: 'var(--text-primary)' }} />
                 <YAxis
                   type="category"
                   dataKey="shortLabel"
-                  width={145}
-                  tick={{ fontSize: 12, fill: '#0F172A', fontWeight: 600 }}
+                  width={155}
+                  tick={{ fontSize: 12, fill: 'var(--text-primary)', fontWeight: 600 }}
                 />
                 <Tooltip
                   formatter={(value: number, _name, item) => [
@@ -218,7 +218,7 @@ export function AiLabTab({
                   <LabelList
                     dataKey="count"
                     position="right"
-                    style={{ fill: '#0F172A', fontWeight: 700, fontSize: 13 }}
+                    style={{ fill: 'var(--text-primary)', fontWeight: 700, fontSize: 13 }}
                   />
                 </Bar>
               </BarChart>

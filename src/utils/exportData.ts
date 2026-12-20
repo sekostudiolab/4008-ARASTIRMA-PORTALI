@@ -163,41 +163,95 @@ export function buildAutoSuggestionFromProject(project: Project): ComparisonNote
   return { inspiredBy, uniqueDiff };
 }
 
+function trimToWords(text: string, maxWords: number): string {
+  const words = text.trim().split(/\s+/).filter(Boolean);
+  if (words.length <= maxWords) return text.trim();
+  if (maxWords <= 0) return '';
+  const sliced = words.slice(0, maxWords).join(' ').replace(/[,;:–-]+$/, '');
+  return sliced.endsWith('.') ? sliced : `${sliced}.`;
+}
+
 export function generatePbsProjectsDraft(
   projects: Project[],
   notes: Record<string, ComparisonNote>,
+  mode: 'compact' | 'detailed' = 'compact',
 ): string {
   if (projects.length === 0) {
     return '';
   }
 
+  if (mode === 'detailed') {
+    const intro =
+      'Bu proje tasarlanırken TÜBİTAK 4008 kapsamında 2022–2025 yılları arasında desteklenen ve doğrulanmış arşiv kayıtlarından incelenen benzer/komşu projelerin kapsamı, hedef kitlesi, teknolojik araçları ve ölçme tasarımları sistematik olarak analiz edilmiştir. Aşağıdaki karşılaştırma, C.1.h özgünlük ölçütü doğrultusunda incelenen çalışmaların katkısını ve önerilen projenin ölçülebilir farklılaşma alanlarını ortaya koymaktadır:';
+
+    const items = projects.map((project, index) => {
+      const code = getDisplayCode(project.project_code, project.id);
+      const note = notes[project.id];
+      const groups = project.disability_groups.join(', ');
+      const methods = project.implementation_methods.join(', ');
+
+      const inspiredText = note?.inspiredBy?.trim()
+        ? note.inspiredBy.trim()
+        : `${groups} hedef kitlesinde ${methods} yöntemini kullanan yapı ve saha deneyimi (${project.summary_and_outputs}).`;
+
+      const diffText = note?.uniqueDiff?.trim()
+        ? note.uniqueDiff.trim()
+        : `Önerilen projemiz, bu çalışmanın kapsamından farklı olarak ücretsiz/Türkçe erişilebilir yapay zekâ araçlarını UDL 3.0 ilkeleriyle doğrudan bağımsız yaşam görevlerine bağlamakta, en az 4 tam günlük uygulama ve 0–3 bağımsızlık performans kontrol listesi ile ölçülebilir gelişim hedeflemektedir.`;
+
+      const pubClause =
+        project.has_academic_publication && project.publication_note
+          ? ` İlgili akademik çıktı (${project.publication_note}) ölçme yaklaşımına kaynaklık etmiştir.`
+          : '';
+
+      return `${index + 1}) ${project.title} (${code}, ${project.call_period}, ${project.city}): ${project.lead_and_institution} tarafından yürütülen bu projeden ${inspiredText}${pubClause} Bizim projemizin ölçülebilir özgün farkı: ${diffText}`;
+    });
+
+    const closing =
+      'Özetle, incelenen projelerin birikiminden yararlanılmakla birlikte önerilen çalışma; tekrar düşmeyen özgün kurgusu, 2026 yılı 5. Çağrı mevzuatına tam uyumlu süresi (azami 7 ay, her dönem en az 4 tam gün), KVKK/ÜYZ Rehberi (2026) güvenlik protokolleri ve nicel ölçme-değerlendirme eşikleriyle alana özgün katkı sunmayı hedeflemektedir.';
+
+    return [intro, '', ...items, '', closing].join('\n\n');
+  }
+
+  // Compact mode: dynamically budgeted to stay in the ideal 510–575 word band (strictly <= 600)
   const intro =
-    'Bu proje tasarlanırken TÜBİTAK 4008 kapsamında 2022–2025 yılları arasında desteklenen ve doğrulanmış arşiv kayıtlarından incelenen benzer/komşu projelerin kapsamı, hedef kitlesi, teknolojik araçları ve ölçme tasarımları sistematik olarak analiz edilmiştir. Aşağıdaki karşılaştırma, C.1.h özgünlük ölçütü doğrultusunda incelenen çalışmaların katkısını ve önerilen projenin ölçülebilir farklılaşma alanlarını ortaya koymaktadır:';
+    'Bu proje tasarlanırken TÜBİTAK 4008 kapsamında 2022–2025 döneminde desteklenen benzer çalışmalar C.1.h özgünlük ölçütü doğrultusunda incelenmiş; yararlanılan yönler ve önerilen projenin ölçülebilir farkları aşağıda özetlenmiştir:';
+  const closing =
+    'Özetle önerilen çalışma; incelenen projelerin birikimini tekrara düşmeden 2026 mevzuatına (azami 7 ay, en az 4 tam gün), KVKK/ÜYZ Rehberi (2026) ilkelerine ve nicel ölçme eşiklerine bağlamaktadır.';
+
+  const targetTotalWords = 550;
+  const fixedWords =
+    intro.split(/\s+/).length + closing.split(/\s+/).length;
+  const perProjectBudget = Math.max(
+    36,
+    Math.floor((targetTotalWords - fixedWords) / projects.length),
+  );
 
   const items = projects.map((project, index) => {
-    const code = getDisplayCode(project.project_code, project.id);
+    const code = project.project_code?.trim() || project.id;
     const note = notes[project.id];
-    const groups = project.disability_groups.join(', ');
-    const methods = project.implementation_methods.join(', ');
+    const shortTitle = trimToWords(project.title, 7).replace(/\.$/, '');
+    const primaryGroup = project.disability_groups[0] ?? 'ÖG bireyler';
+    const primaryMethod = project.implementation_methods[0] ?? 'uygulamalı atölye';
+    const header = `${index + 1}) ${code} – ${shortTitle} (${project.call_year}, ${project.city}):`;
+    const headerWords = header.split(/\s+/).length;
+    const remaining = Math.max(20, perProjectBudget - headerWords);
+    const inspiredBudget = Math.max(10, Math.floor(remaining * 0.48));
+    const diffBudget = Math.max(10, remaining - inspiredBudget);
 
-    const inspiredText = note?.inspiredBy?.trim()
+    const rawInspired = note?.inspiredBy?.trim()
       ? note.inspiredBy.trim()
-      : `${groups} hedef kitlesinde ${methods} yöntemini kullanan yapı ve saha deneyimi (${project.summary_and_outputs}).`;
-
-    const diffText = note?.uniqueDiff?.trim()
+      : `${primaryGroup} grubunda ${primaryMethod} yaklaşımı referans alındı.`;
+    const rawDiff = note?.uniqueDiff?.trim()
       ? note.uniqueDiff.trim()
-      : `Önerilen projemiz, bu çalışmanın kapsamından farklı olarak ücretsiz/Türkçe erişilebilir yapay zekâ araçlarını UDL 3.0 ilkeleriyle doğrudan bağımsız yaşam görevlerine bağlamakta, en az 4 tam günlük uygulama ve 0–3 bağımsızlık performans kontrol listesi ile ölçülebilir gelişim hedeflemektedir.`;
+      : project.is_ai_focused
+        ? 'Fark: ücretsiz/Türkçe YZ araçları UDL 3.0 ve 0–3 bağımsızlık listesiyle günlük yaşama transfer ediliyor.'
+        : 'Fark: Türkçe erişilebilir YZ, en az 4 gün uygulama ve nicel Wilcoxon ölçümü ekleniyor.';
 
-    const pubClause =
-      project.has_academic_publication && project.publication_note
-        ? ` İlgili akademik çıktı (${project.publication_note}) ölçme yaklaşımına kaynaklık etmiştir.`
-        : '';
-
-    return `${index + 1}) ${project.title} (${code}, ${project.call_period}, ${project.city}): ${project.lead_and_institution} tarafından yürütülen bu projeden ${inspiredText}${pubClause} Bizim projemizin ölçülebilir özgün farkı: ${diffText}`;
+    return `${header} İlham: ${trimToWords(rawInspired, inspiredBudget)} ${trimToWords(rawDiff, diffBudget)}`;
   });
 
-  const closing =
-    'Özetle, incelenen projelerin birikiminden yararlanılmakla birlikte önerilen çalışma; tekrar düşmeyen özgün kurgusu, 2026 yılı 5. Çağrı mevzuatına tam uyumlu süresi (azami 7 ay, her dönem en az 4 tam gün), KVKK/ÜYZ Rehberi (2026) güvenlik protokolleri ve nicel ölçme-değerlendirme eşikleriyle alana özgün katkı sunmayı hedeflemektedir.';
-
-  return [intro, '', ...items, '', closing].join('\n\n');
+  const draft = [intro, '', ...items, '', closing].join('\n\n');
+  const totalWords = draft.trim().split(/\s+/).filter(Boolean).length;
+  if (totalWords <= 575) return draft;
+  return trimToWords(draft, 570);
 }

@@ -61,6 +61,7 @@ export function ComparisonPbsTab({
 }: ComparisonPbsTabProps) {
   const [quickAddQuery, setQuickAddQuery] = useState('');
   const [draftText, setDraftText] = useState('');
+  const [draftMode, setDraftMode] = useState<'compact' | 'detailed'>('compact');
   const [confirmClear, setConfirmClear] = useState(false);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
@@ -137,10 +138,12 @@ export function ComparisonPbsTab({
       onNotify('Taslak üretmek için önce en az bir proje ekleyin.');
       return;
     }
-    const generated = generatePbsProjectsDraft(basketProjects, comparisonNotes);
+    const generated = generatePbsProjectsDraft(basketProjects, comparisonNotes, draftMode);
     setDraftText(generated);
     const wc = countWords(generated);
-    onNotify(`Karşılaştırmalı PBS taslağı oluşturuldu (${wc} / ${PBS_WORD_LIMIT} kelime).`);
+    onNotify(
+      `Karşılaştırmalı PBS taslağı (${draftMode === 'compact' ? 'kompakt' : 'detaylı'}) oluşturuldu (${wc} / ${PBS_WORD_LIMIT} kelime).`,
+    );
   };
 
   const handleCopy = async (format: 'text' | 'markdown') => {
@@ -563,14 +566,46 @@ export function ComparisonPbsTab({
                   <strong>510–575 kelime</strong>.
                 </p>
               </div>
-              <button
-                type="button"
-                onClick={handleGenerateDraft}
-                className="inline-flex min-h-[42px] items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 cursor-pointer shrink-0"
-              >
-                <Wand2 className="h-4 w-4" aria-hidden="true" />
-                Karşılaştırmalı PBS Taslağı Oluştur
-              </button>
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                <div
+                  className="inline-flex rounded-lg border border-slate-300 bg-slate-100 p-0.5"
+                  role="group"
+                  aria-label="PBS taslak uzunluk modu"
+                >
+                  <button
+                    type="button"
+                    aria-pressed={draftMode === 'compact'}
+                    onClick={() => setDraftMode('compact')}
+                    className={`rounded-md px-2.5 py-1.5 text-xs font-semibold cursor-pointer ${
+                      draftMode === 'compact'
+                        ? 'bg-white text-slate-900 shadow-xs'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    Kompakt (510–575)
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed={draftMode === 'detailed'}
+                    onClick={() => setDraftMode('detailed')}
+                    className={`rounded-md px-2.5 py-1.5 text-xs font-semibold cursor-pointer ${
+                      draftMode === 'detailed'
+                        ? 'bg-white text-slate-900 shadow-xs'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    Detaylı
+                  </button>
+                </div>
+                <button
+                  type="button"
+                  onClick={handleGenerateDraft}
+                  className="inline-flex min-h-[42px] items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 cursor-pointer shrink-0"
+                >
+                  <Wand2 className="h-4 w-4" aria-hidden="true" />
+                  Karşılaştırmalı PBS Taslağı Oluştur
+                </button>
+              </div>
             </div>
 
             {/* Live word counter */}

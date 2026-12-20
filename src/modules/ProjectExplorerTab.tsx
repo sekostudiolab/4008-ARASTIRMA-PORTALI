@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   ArrowDown,
   ArrowUp,
@@ -101,6 +101,9 @@ function FilterGroup({
   defaultOpen = false,
 }: FilterGroupProps) {
   const [open, setOpen] = useState(defaultOpen || selected.length > 0);
+  useEffect(() => {
+    if (selected.length > 0) setOpen(true);
+  }, [selected.length]);
   const idPrefix = title.replace(/\s+/g, '-').toLocaleLowerCase('tr-TR');
 
   return (
@@ -663,7 +666,7 @@ export function ProjectExplorerTab({
                 className="inline-flex items-center gap-1 rounded-md px-2 py-1 text-xs font-semibold text-rose-700 hover:bg-rose-50 cursor-pointer"
               >
                 <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
-                Sıfırla
+                Filtreleri Temizle
               </button>
             )}
           </div>

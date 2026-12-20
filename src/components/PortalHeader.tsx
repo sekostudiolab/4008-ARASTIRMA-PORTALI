@@ -36,9 +36,6 @@ export function PortalHeader({
 
   return (
     <header className="portal-header border-b border-slate-800/80 shadow-sm">
-      <a href="#main-content" className="visually-hidden skip-link">
-        Ana içeriğe atla
-      </a>
       <div className="mx-auto max-w-[1600px] px-4 py-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <div className="min-w-0">

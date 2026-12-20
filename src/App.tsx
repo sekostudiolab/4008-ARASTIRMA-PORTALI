@@ -89,6 +89,9 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[var(--bg-page)] text-[var(--text-primary)]">
+      <a href="#main-content" className="visually-hidden skip-link">
+        Ana içeriğe atla
+      </a>
       <PortalHeader
         basketCount={state.basketIds.length}
         highContrast={state.highContrast}

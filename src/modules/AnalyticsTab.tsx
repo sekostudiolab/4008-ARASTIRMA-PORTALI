@@ -121,7 +121,7 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
       }
     }
     return [...map.entries()]
-      .map(([name, count]) => ({ name, short: shortenLabel(name, 28), count }))
+      .map(([name, count]) => ({ name, short: shortenLabel(name, 36), count }))
       .sort((a, b) => b.count - a.count);
   }, []);
 
@@ -133,7 +133,7 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
       }
     }
     return [...map.entries()]
-      .map(([name, count]) => ({ name, short: shortenLabel(name, 26), count }))
+      .map(([name, count]) => ({ name, short: shortenLabel(name, 34), count }))
       .sort((a, b) => b.count - a.count);
   }, []);
 
@@ -143,7 +143,7 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
       map.set(p.institution_type, (map.get(p.institution_type) ?? 0) + 1);
     }
     return [...map.entries()]
-      .map(([name, count]) => ({ name, short: shortenLabel(name, 22), count }))
+      .map(([name, count]) => ({ name, short: shortenLabel(name, 28), count }))
       .sort((a, b) => b.count - a.count);
   }, []);
 
@@ -161,7 +161,7 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
       map.set(p.region, (map.get(p.region) ?? 0) + 1);
     }
     return [...map.entries()]
-      .map(([name, count]) => ({ name, short: shortenLabel(name, 22), count }))
+      .map(([name, count]) => ({ name, short: shortenLabel(name, 28), count }))
       .sort((a, b) => b.count - a.count);
   }, []);
 
@@ -263,10 +263,10 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
                 margin={{ top: 16, right: 16, left: 0, bottom: 8 }}
               >
                 <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
-                <XAxis dataKey="call" tick={{ fontSize: 12, fill: '#334155' }} />
+                <XAxis dataKey="call" tick={{ fontSize: 12, fill: 'var(--text-primary)' }} />
                 <YAxis
                   yAxisId="left"
-                  tick={{ fontSize: 12, fill: '#334155' }}
+                  tick={{ fontSize: 12, fill: 'var(--text-primary)' }}
                   allowDecimals={false}
                 />
                 <YAxis
@@ -350,12 +350,12 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
                 margin={{ top: 6, right: 28, left: 6, bottom: 6 }}
               >
                 <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
-                <XAxis type="number" tick={{ fontSize: 11, fill: '#334155' }} />
+                <XAxis type="number" tick={{ fontSize: 11, fill: 'var(--text-primary)' }} />
                 <YAxis
                   type="category"
                   dataKey="short"
-                  width={185}
-                  tick={{ fontSize: 11, fill: '#0F172A' }}
+                  width={220}
+                  tick={{ fontSize: 11, fill: 'var(--text-primary)' }}
                 />
                 <Tooltip
                   formatter={(v: number, _n, item) => [`${v} proje`, item.payload.name]}
@@ -417,12 +417,12 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
               margin={{ top: 6, right: 32, left: 6, bottom: 6 }}
             >
               <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
-              <XAxis type="number" tick={{ fontSize: 12, fill: '#334155' }} />
+              <XAxis type="number" tick={{ fontSize: 12, fill: 'var(--text-primary)' }} />
               <YAxis
                 type="category"
                 dataKey="short"
-                width={195}
-                tick={{ fontSize: 11, fill: '#0F172A' }}
+                width={225}
+                tick={{ fontSize: 11, fill: 'var(--text-primary)' }}
               />
               <Tooltip
                 formatter={(v: number, _n, item) => [
@@ -476,12 +476,12 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
                 margin={{ top: 6, right: 28, left: 6, bottom: 6 }}
               >
                 <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
-                <XAxis type="number" tick={{ fontSize: 11, fill: '#334155' }} />
+                <XAxis type="number" tick={{ fontSize: 11, fill: 'var(--text-primary)' }} />
                 <YAxis
                   type="category"
                   dataKey="short"
-                  width={165}
-                  tick={{ fontSize: 11, fill: '#0F172A' }}
+                  width={195}
+                  tick={{ fontSize: 11, fill: 'var(--text-primary)' }}
                 />
                 <Tooltip
                   formatter={(v: number, _n, item) => [`${v} proje`, item.payload.name]}
@@ -530,12 +530,12 @@ export function AnalyticsTab({ onApplyCrossFilter }: AnalyticsTabProps) {
                 margin={{ top: 6, right: 28, left: 6, bottom: 6 }}
               >
                 <CartesianGrid strokeDasharray="3 3" stroke="#E2E8F0" />
-                <XAxis type="number" tick={{ fontSize: 11, fill: '#334155' }} />
+                <XAxis type="number" tick={{ fontSize: 11, fill: 'var(--text-primary)' }} />
                 <YAxis
                   type="category"
                   dataKey="short"
-                  width={165}
-                  tick={{ fontSize: 11, fill: '#0F172A' }}
+                  width={195}
+                  tick={{ fontSize: 11, fill: 'var(--text-primary)' }}
                 />
                 <Tooltip
                   formatter={(v: number, _n, item) => [`${v} proje`, item.payload.name]}
