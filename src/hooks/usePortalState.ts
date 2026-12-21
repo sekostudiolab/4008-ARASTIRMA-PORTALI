@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import { PROJECTS_BY_ID } from '@/data/dataset';
+import { PROPOSALS_BY_ID } from '@/data/proposals';
 import type { FontScale, PortalPersistedState } from '@/types/portal';
+import type { ProposalUserScore } from '@/types/proposals';
 
 const STORAGE_KEY = 'tubitak_4008_portal_state_v1';
 
@@ -10,9 +12,17 @@ const INITIAL_STATE: PortalPersistedState = {
   aiNotes: {},
   checkedAlarms: [],
   selectedObjectives: [],
+  proposalCompareIds: [],
+  proposalNotes: {},
+  proposalUserScores: {},
   highContrast: false,
   fontScale: 'normal',
 };
+
+function clampScore(val: unknown): number {
+  const num = typeof val === 'number' && Number.isFinite(val) ? Math.round(val) : 0;
+  return Math.max(0, Math.min(5, num));
+}
 
 function sanitizeState(raw: unknown): PortalPersistedState {
   if (!raw || typeof raw !== 'object') return INITIAL_STATE;
@@ -52,6 +62,40 @@ function sanitizeState(raw: unknown): PortalPersistedState {
     ? [...new Set(obj.selectedObjectives.filter((code): code is string => typeof code === 'string'))]
     : [];
 
+  const proposalCompareIds = Array.isArray(obj.proposalCompareIds)
+    ? [
+        ...new Set(
+          obj.proposalCompareIds.filter(
+            (id): id is string => typeof id === 'string' && PROPOSALS_BY_ID.has(id),
+          ),
+        ),
+      ]
+    : [];
+
+  const proposalNotes: PortalPersistedState['proposalNotes'] = {};
+  if (obj.proposalNotes && typeof obj.proposalNotes === 'object') {
+    for (const [key, val] of Object.entries(obj.proposalNotes)) {
+      if (PROPOSALS_BY_ID.has(key) && typeof val === 'string') {
+        proposalNotes[key] = val;
+      }
+    }
+  }
+
+  const proposalUserScores: PortalPersistedState['proposalUserScores'] = {};
+  if (obj.proposalUserScores && typeof obj.proposalUserScores === 'object') {
+    for (const [key, val] of Object.entries(obj.proposalUserScores)) {
+      if (PROPOSALS_BY_ID.has(key) && val && typeof val === 'object') {
+        const score = val as Partial<ProposalUserScore>;
+        proposalUserScores[key] = {
+          originality: clampScore(score.originality),
+          feasibility: clampScore(score.feasibility),
+          accessAndTeam: clampScore(score.accessAndTeam),
+          impact: clampScore(score.impact),
+        };
+      }
+    }
+  }
+
   const highContrast = Boolean(obj.highContrast);
   const fontScale: FontScale =
     obj.fontScale === 'large' || obj.fontScale === 'xlarge' ? obj.fontScale : 'normal';
@@ -62,6 +106,9 @@ function sanitizeState(raw: unknown): PortalPersistedState {
     aiNotes,
     checkedAlarms,
     selectedObjectives,
+    proposalCompareIds,
+    proposalNotes,
+    proposalUserScores,
     highContrast,
     fontScale,
   };
@@ -176,6 +223,65 @@ export function usePortalState() {
     });
   }, []);
 
+  const toggleProposalCompare = useCallback((proposalId: string) => {
+    if (!PROPOSALS_BY_ID.has(proposalId)) return;
+    setState((prev) => {
+      const exists = prev.proposalCompareIds.includes(proposalId);
+      return {
+        ...prev,
+        proposalCompareIds: exists
+          ? prev.proposalCompareIds.filter((id) => id !== proposalId)
+          : [...prev.proposalCompareIds, proposalId],
+      };
+    });
+  }, []);
+
+  const setProposalCompareIds = useCallback((ids: string[]) => {
+    const valid = [...new Set(ids.filter((id) => PROPOSALS_BY_ID.has(id)))];
+    setState((prev) => ({ ...prev, proposalCompareIds: valid }));
+  }, []);
+
+  const clearProposalCompare = useCallback(() => {
+    setState((prev) => ({ ...prev, proposalCompareIds: [] }));
+  }, []);
+
+  const updateProposalNote = useCallback((proposalId: string, value: string) => {
+    if (!PROPOSALS_BY_ID.has(proposalId)) return;
+    setState((prev) => ({
+      ...prev,
+      proposalNotes: {
+        ...prev.proposalNotes,
+        [proposalId]: value,
+      },
+    }));
+  }, []);
+
+  const updateProposalUserScore = useCallback(
+    (proposalId: string, field: keyof ProposalUserScore, value: number) => {
+      if (!PROPOSALS_BY_ID.has(proposalId)) return;
+      const safe = clampScore(value);
+      setState((prev) => {
+        const existing = prev.proposalUserScores[proposalId] ?? {
+          originality: 0,
+          feasibility: 0,
+          accessAndTeam: 0,
+          impact: 0,
+        };
+        return {
+          ...prev,
+          proposalUserScores: {
+            ...prev.proposalUserScores,
+            [proposalId]: {
+              ...existing,
+              [field]: safe,
+            },
+          },
+        };
+      });
+    },
+    [],
+  );
+
   const toggleHighContrast = useCallback(() => {
     setState((prev) => ({ ...prev, highContrast: !prev.highContrast }));
   }, []);
@@ -230,6 +336,11 @@ export function usePortalState() {
     updateAiNote,
     toggleRedAlarm,
     toggleObjective,
+    toggleProposalCompare,
+    setProposalCompareIds,
+    clearProposalCompare,
+    updateProposalNote,
+    updateProposalUserScore,
     toggleHighContrast,
     setFontScale,
     getBackupJson,

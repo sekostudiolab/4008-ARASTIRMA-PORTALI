@@ -1,3 +1,5 @@
+import type { ProposalUserScore } from '@/types/proposals';
+
 export interface ProjectUrl {
   label: string;
   url: string;
@@ -152,7 +154,8 @@ export type PortalTabId =
   | 'analytics'
   | 'series-pubs'
   | 'comparison'
-  | 'compliance';
+  | 'compliance'
+  | 'ai-proposals';
 
 export type FontScale = 'normal' | 'large' | 'xlarge';
 
@@ -188,6 +191,9 @@ export interface PortalPersistedState {
   aiNotes: Record<string, string>;
   checkedAlarms: string[];
   selectedObjectives: string[];
+  proposalCompareIds: string[];
+  proposalNotes: Record<string, string>;
+  proposalUserScores: Record<string, ProposalUserScore>;
   highContrast: boolean;
   fontScale: FontScale;
 }

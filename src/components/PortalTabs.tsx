@@ -6,6 +6,7 @@ import {
   Scale,
   Search,
   ShieldAlert,
+  Sparkles,
 } from 'lucide-react';
 import type { PortalTabId } from '@/types/portal';
 
@@ -22,6 +23,7 @@ interface PortalTabsProps {
   totalProjects: number;
   aiCount: number;
   basketCount: number;
+  proposalsCount: number;
   alarmDoneCount: number;
   alarmTotalCount: number;
 }
@@ -32,6 +34,7 @@ export function PortalTabs({
   totalProjects,
   aiCount,
   basketCount,
+  proposalsCount,
   alarmDoneCount,
   alarmTotalCount,
 }: PortalTabsProps) {
@@ -71,6 +74,12 @@ export function PortalTabs({
       label: '2026 Mevzuat & OPUS Kalkanı',
       shortBadge: `${alarmDoneCount}/${alarmTotalCount}`,
       Icon: ShieldAlert,
+    },
+    {
+      id: 'ai-proposals',
+      label: 'YZ Proje Önerileri',
+      shortBadge: String(proposalsCount),
+      Icon: Sparkles,
     },
   ];
 

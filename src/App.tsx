@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { CheckCircle2, ExternalLink } from 'lucide-react';
 import {
   AI_PROJECTS,
@@ -6,6 +6,7 @@ import {
   PROGRAM_META,
   PROJECTS,
 } from '@/data/dataset';
+import { ALL_PROPOSALS } from '@/data/proposals';
 import { usePortalState } from '@/hooks/usePortalState';
 import type { ExplorerFilters, PortalTabId, Project } from '@/types/portal';
 import { formatPercentTr } from '@/utils/turkish';
@@ -18,6 +19,7 @@ import { AnalyticsTab } from '@/modules/AnalyticsTab';
 import { SeriesPublicationsTab } from '@/modules/SeriesPublicationsTab';
 import { ComparisonPbsTab } from '@/modules/ComparisonPbsTab';
 import { ComplianceShieldTab } from '@/modules/ComplianceShieldTab';
+import { AiProposalsTab } from '@/modules/AiProposalsTab';
 
 const TAB_TITLES: Record<PortalTabId, string> = {
   explorer: `Proje Kaşifi (${PROJECTS.length})`,
@@ -26,6 +28,7 @@ const TAB_TITLES: Record<PortalTabId, string> = {
   'series-pubs': 'Seri & Akademik Yayınlar',
   comparison: 'Karşılaştırma & PBS Üretici',
   compliance: '2026 Mevzuat & OPUS Kalkanı',
+  'ai-proposals': `YZ Proje Önerileri (${ALL_PROPOSALS.length})`,
 };
 
 export default function App() {
@@ -38,6 +41,11 @@ export default function App() {
     updateAiNote,
     toggleRedAlarm,
     toggleObjective,
+    toggleProposalCompare,
+    setProposalCompareIds,
+    clearProposalCompare,
+    updateProposalNote,
+    updateProposalUserScore,
     toggleHighContrast,
     setFontScale,
     getBackupJson,
@@ -85,6 +93,33 @@ export default function App() {
     [notify],
   );
 
+  const archiveProjectsByCode = useMemo(() => {
+    const map = new Map<string, Project>();
+    for (const p of PROJECTS) {
+      if (p.project_code) {
+        map.set(p.project_code.trim().toUpperCase(), p);
+      }
+    }
+    return map;
+  }, []);
+
+  const archiveCodeSet = useMemo(
+    () => new Set(archiveProjectsByCode.keys()),
+    [archiveProjectsByCode],
+  );
+
+  const handleOpenArchiveProject = useCallback(
+    (code: string) => {
+      const target = archiveProjectsByCode.get(code.trim().toUpperCase());
+      if (target) {
+        setSelectedProject(target);
+      } else {
+        notify(`${code} arşiv veri setinde bulunamadı.`);
+      }
+    },
+    [archiveProjectsByCode, notify],
+  );
+
   const coverage = PROGRAM_META.dataset_coverage;
 
   return (
@@ -126,6 +161,7 @@ export default function App() {
         totalProjects={PROJECTS.length}
         aiCount={AI_PROJECTS.length}
         basketCount={state.basketIds.length}
+        proposalsCount={ALL_PROPOSALS.length}
         alarmDoneCount={state.checkedAlarms.length}
         alarmTotalCount={PROGRAM_META.six_red_alarms.length}
       />
@@ -196,6 +232,22 @@ export default function App() {
               selectedObjectives={state.selectedObjectives}
               onToggleAlarm={toggleRedAlarm}
               onToggleObjective={toggleObjective}
+              onNotify={notify}
+            />
+          )}
+
+          {activeTab === 'ai-proposals' && (
+            <AiProposalsTab
+              compareIds={state.proposalCompareIds}
+              proposalNotes={state.proposalNotes}
+              proposalUserScores={state.proposalUserScores}
+              archiveCodeSet={archiveCodeSet}
+              onToggleCompare={toggleProposalCompare}
+              onSetCompareIds={setProposalCompareIds}
+              onClearCompare={clearProposalCompare}
+              onUpdateNote={updateProposalNote}
+              onUpdateScore={updateProposalUserScore}
+              onOpenArchiveProject={handleOpenArchiveProject}
               onNotify={notify}
             />
           )}
