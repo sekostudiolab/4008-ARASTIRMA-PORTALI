@@ -176,14 +176,14 @@ export function AiProposalCard({
 
       {/* Embedded Mini Chart */}
       <div className="mt-3 rounded-xl border border-[var(--border-color)] bg-[var(--bg-card)] p-2.5">
-        <div className="flex items-center justify-between gap-2 mb-1">
+        <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 mb-1">
           <span className="text-[11px] font-bold text-[var(--text-secondary)]">
             {isGemini
               ? 'Operasyonel Profil (Kaynak /100 puanı içermez)'
               : 'Ön Değerlendirme Rubriği (% Normalize)'}
           </span>
           {isGemini && proposal.setupEaseLabel && (
-            <span className="text-[10px] font-semibold text-indigo-800 truncate max-w-[140px]">
+            <span className="shrink-0 whitespace-nowrap rounded bg-indigo-50 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-900">
               Kurulum: {proposal.setupEaseLabel.split(' (')[0]}
             </span>
           )}
@@ -205,20 +205,23 @@ export function AiProposalCard({
                 tickLine={false}
               />
               <Tooltip
-                cursor={{ fill: 'rgb(15 23 42 / 0.06)' }}
-                formatter={(_value, _name, item) => [
-                  (item?.payload as { display?: string })?.display ?? '',
-                  '',
-                ]}
-                contentStyle={{
-                  backgroundColor: '#0f172a',
-                  border: 'none',
-                  borderRadius: '8px',
-                  color: '#ffffff',
-                  fontSize: '11px',
-                  padding: '6px 10px',
+                cursor={{ fill: 'rgb(15 23 42 / 0.08)' }}
+                wrapperStyle={{ zIndex: 30, pointerEvents: 'none' }}
+                content={({ active, payload }) => {
+                  if (!active || !payload || payload.length === 0) return null;
+                  const entry = payload[0]?.payload as { name?: string; display?: string; fill?: string } | undefined;
+                  if (!entry?.display) return null;
+                  return (
+                    <div className="rounded-lg border border-slate-700 bg-slate-900 px-2.5 py-1.5 text-[11px] font-semibold text-white shadow-lg">
+                      <span
+                        className="mr-1.5 inline-block h-2 w-2 rounded-full align-middle"
+                        style={{ backgroundColor: entry.fill ?? '#60a5fa' }}
+                        aria-hidden="true"
+                      />
+                      <span className="text-white">{entry.display}</span>
+                    </div>
+                  );
                 }}
-                labelStyle={{ display: 'none' }}
               />
               <Bar dataKey="pct" radius={[0, 4, 4, 0]} barSize={12}>
                 {miniChartData.map((entry) => (

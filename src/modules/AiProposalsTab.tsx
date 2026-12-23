@@ -433,7 +433,17 @@ export function AiProposalsTab({
                     width={165}
                     tick={{ fill: 'var(--text-primary)', fontSize: 11, fontWeight: 600 }}
                   />
-                  <Tooltip />
+                  <Tooltip
+                    contentStyle={{
+                      backgroundColor: '#ffffff',
+                      border: '1px solid #cbd5e1',
+                      borderRadius: '8px',
+                      color: '#0f172a',
+                      fontSize: '12px',
+                      boxShadow: '0 4px 12px rgba(15, 23, 42, 0.12)',
+                    }}
+                    labelStyle={{ color: '#0f172a', fontWeight: 700, marginBottom: '4px' }}
+                  />
                   <Legend wrapperStyle={{ fontSize: '11px' }} />
                   {RUBRIC_CRITERIA.map((c) => (
                     <Bar
@@ -490,6 +500,15 @@ export function AiProposalsTab({
                     tick={{ fill: 'var(--text-primary)', fontSize: 11, fontWeight: 600 }}
                   />
                   <Tooltip
+                    contentStyle={{
+                      backgroundColor: '#ffffff',
+                      border: '1px solid #cbd5e1',
+                      borderRadius: '8px',
+                      color: '#0f172a',
+                      fontSize: '12px',
+                      boxShadow: '0 4px 12px rgba(15, 23, 42, 0.12)',
+                    }}
+                    labelStyle={{ color: '#0f172a', fontWeight: 700, marginBottom: '4px' }}
                     labelFormatter={(_l, payload) =>
                       (payload?.[0]?.payload as { fullGroup?: string })?.fullGroup ?? ''
                     }
@@ -538,6 +557,15 @@ export function AiProposalsTab({
                 />
                 <YAxis tick={{ fill: 'var(--text-primary)', fontSize: 11 }} />
                 <Tooltip
+                  contentStyle={{
+                    backgroundColor: '#ffffff',
+                    border: '1px solid #cbd5e1',
+                    borderRadius: '8px',
+                    color: '#0f172a',
+                    fontSize: '12px',
+                    boxShadow: '0 4px 12px rgba(15, 23, 42, 0.12)',
+                  }}
+                  labelStyle={{ color: '#0f172a', fontWeight: 700, marginBottom: '4px' }}
                   labelFormatter={(_l, payload) => {
                     const p = payload?.[0]?.payload as {
                       id?: string;
@@ -730,7 +758,18 @@ export function AiProposalsTab({
                           domain={[0, 100]}
                           tick={{ fill: 'var(--text-secondary)', fontSize: 10 }}
                         />
-                        <Tooltip formatter={(val) => [`%${val}`, '']} />
+                        <Tooltip
+                          contentStyle={{
+                            backgroundColor: '#ffffff',
+                            border: '1px solid #cbd5e1',
+                            borderRadius: '8px',
+                            color: '#0f172a',
+                            fontSize: '12px',
+                            boxShadow: '0 4px 12px rgba(15, 23, 42, 0.12)',
+                          }}
+                          labelStyle={{ color: '#0f172a', fontWeight: 700, marginBottom: '4px' }}
+                          formatter={(val, name) => [`%${val}`, String(name)]}
+                        />
                         <Legend wrapperStyle={{ fontSize: '11px' }} />
                         {selectedChatGpt.map((p, idx) => (
                           <Radar
@@ -779,7 +818,17 @@ export function AiProposalsTab({
                         tick={{ fill: 'var(--text-primary)', fontSize: 11, fontWeight: 700 }}
                       />
                       <YAxis tick={{ fill: 'var(--text-primary)', fontSize: 11 }} />
-                      <Tooltip />
+                      <Tooltip
+                        contentStyle={{
+                          backgroundColor: '#ffffff',
+                          border: '1px solid #cbd5e1',
+                          borderRadius: '8px',
+                          color: '#0f172a',
+                          fontSize: '12px',
+                          boxShadow: '0 4px 12px rgba(15, 23, 42, 0.12)',
+                        }}
+                        labelStyle={{ color: '#0f172a', fontWeight: 700, marginBottom: '4px' }}
+                      />
                       <Legend wrapperStyle={{ fontSize: '11px' }} />
                       <Bar dataKey="participants" name="Katılımcı" fill="#4f46e5" radius={[4, 4, 0, 0]} />
                       <Bar dataKey="days" name="Toplam Gün" fill="#059669" radius={[4, 4, 0, 0]} />

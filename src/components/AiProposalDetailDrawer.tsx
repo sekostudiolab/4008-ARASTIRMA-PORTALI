@@ -304,6 +304,16 @@ export function AiProposalDetailDrawer({
                         tick={{ fill: 'var(--text-secondary)', fontSize: 10 }}
                       />
                       <Tooltip
+                        contentStyle={{
+                          backgroundColor: '#ffffff',
+                          border: '1px solid #cbd5e1',
+                          borderRadius: '8px',
+                          color: '#0f172a',
+                          fontSize: '12px',
+                          boxShadow: '0 4px 12px rgba(15, 23, 42, 0.12)',
+                        }}
+                        labelStyle={{ color: '#0f172a', fontWeight: 700, marginBottom: '2px' }}
+                        itemStyle={{ color: '#065f46', fontWeight: 600 }}
                         formatter={(_v, _n, item) => [
                           `${(item?.payload as { raw?: string })?.raw} (%${(item?.payload as { pct?: number })?.pct})`,
                           proposal.shortTitle,
@@ -357,10 +367,24 @@ export function AiProposalDetailDrawer({
                         tick={{ fill: 'var(--text-primary)', fontSize: 11, fontWeight: 600 }}
                       />
                       <Tooltip
-                        formatter={(_v, _n, item) => [
-                          (item?.payload as { detail?: string })?.detail ?? '',
-                          'Değer',
-                        ]}
+                        content={({ active, payload }) => {
+                          if (!active || !payload || payload.length === 0) return null;
+                          const row = payload[0]?.payload as { metric?: string; detail?: string; fill?: string } | undefined;
+                          if (!row) return null;
+                          return (
+                            <div className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs text-slate-900 shadow-lg">
+                              <div className="font-bold text-slate-900">{row.metric}</div>
+                              <div className="mt-0.5 flex items-center gap-1.5 font-semibold text-slate-700">
+                                <span
+                                  className="inline-block h-2 w-2 rounded-full"
+                                  style={{ backgroundColor: row.fill ?? '#4f46e5' }}
+                                  aria-hidden="true"
+                                />
+                                <span>{row.detail}</span>
+                              </div>
+                            </div>
+                          );
+                        }}
                       />
                       <Bar dataKey="pct" radius={[0, 6, 6, 0]} barSize={22}>
                         {geminiOpsData.map((d) => (
